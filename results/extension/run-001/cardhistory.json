@@ -1,0 +1,1254 @@
+{
+ "label": "actual local execution, CardHistory-Fraud cohort users, descriptive",
+ "sealed": {
+  "seal": "results/freeze.json",
+  "seal_sha256": "5b314fbff2db171a21f44f7cf14858639f9e28cbd4be8fba4df194fb474ffab1",
+  "protocol_sha256": "16864a853bd2ca39943a64fe80784a97eb48219c8de89abe1d0ed4f584dcefe6",
+  "files_checked": 21
+ },
+ "revision": "71136b34bbb14fc7b6e96de86f3a8dc9c6d9ef2a",
+ "read": {
+  "rows_total": 24937300,
+  "rows_kept": 20122889,
+  "users_total": 2000,
+  "users_kept": 1598
+ },
+ "charge_rows": 19096957,
+ "card_months": 479162,
+ "k": 100,
+ "seed": 20261212,
+ "seed_replicates": 10,
+ "populations": {
+  "n>=10": {
+   "units": 448814,
+   "units_with": {
+    "burst": 767,
+    "fraud": 19331,
+    "ibm_fraud": 4303,
+    "look_alike": 108245
+   },
+   "per_seed": [
+    {
+     "seeds": {
+      "B1": 990697007,
+      "B2": 2057988094
+     },
+     "cpu_s": {
+      "lines": 0.2670840000000041,
+      "A3": 0.007810999999996682,
+      "B1": 2.3746689999999973,
+      "B2 and B3": 2.205109
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.08,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.16125,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.03,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.30666666666666664,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.03,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.225,
+       "burst_r_precision": 0.002607561929595828
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1194398516,
+      "B2": 462496884
+     },
+     "cpu_s": {
+      "lines": 0.26794899999999444,
+      "A3": 0.00906199999999302,
+      "B1": 2.362040999999998,
+      "B2 and B3": 2.246448000000001
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.19,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.05,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.2707142857142857,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.04,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1706752653,
+      "B2": 1031455314
+     },
+     "cpu_s": {
+      "lines": 0.2525679999999966,
+      "A3": 0.009523999999998978,
+      "B1": 2.333978000000002,
+      "B2 and B3": 2.255937000000003
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.08,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.162,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.02,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.31,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.03,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.26,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1052191210,
+      "B2": 18772679
+     },
+     "cpu_s": {
+      "lines": 0.25026100000000184,
+      "A3": 0.009038999999994246,
+      "B1": 2.2961779999999976,
+      "B2 and B3": 2.2084509999999966
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.08,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.21,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.04,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.19,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.04,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.21,
+       "burst_r_precision": 0.002607561929595828
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 861617232,
+      "B2": 463231243
+     },
+     "cpu_s": {
+      "lines": 0.2509379999999979,
+      "A3": 0.009046999999995364,
+      "B1": 2.259584999999994,
+      "B2 and B3": 2.1875209999999967
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.07200000000000001,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.23199999999999998,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.28,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.05,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.29333333333333333,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 364057592,
+      "B2": 1990269346
+     },
+     "cpu_s": {
+      "lines": 0.26998500000000547,
+      "A3": 0.00886800000000676,
+      "B1": 2.3519229999999993,
+      "B2 and B3": 2.209570999999997
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.076,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.23600000000000002,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.05,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.29,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.26,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1036607953,
+      "B2": 530773294
+     },
+     "cpu_s": {
+      "lines": 0.2663430000000062,
+      "A3": 0.009787000000002877,
+      "B1": 2.3320559999999944,
+      "B2 and B3": 2.148961
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.07,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.18,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.26,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.05,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.19,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1011287079,
+      "B2": 258532760
+     },
+     "cpu_s": {
+      "lines": 0.2602539999999891,
+      "A3": 0.009194000000007918,
+      "B1": 2.2870889999999946,
+      "B2 and B3": 2.1582449999999938
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.09,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.2,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0375,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.1575,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.056666666666666664,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.16666666666666663,
+       "burst_r_precision": 0.003911342894393742
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 349037742,
+      "B2": 900415763
+     },
+     "cpu_s": {
+      "lines": 0.2575379999999967,
+      "A3": 0.009588999999991188,
+      "B1": 2.245524000000003,
+      "B2 and B3": 2.174261999999999
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.09,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.2866666666666667,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.07,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.23,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.05,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.19,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 788133959,
+      "B2": 869608222
+     },
+     "cpu_s": {
+      "lines": 0.24761999999999773,
+      "A3": 0.009766999999996528,
+      "B1": 2.236561000000009,
+      "B2 and B3": 2.2351460000000003
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.25,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.19875,
+       "burst_r_precision": 0.002607561929595828
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.2,
+       "burst_r_precision": 0.001303780964797914
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.06,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.18666666666666665,
+       "burst_r_precision": 0.001303780964797914
+      }
+     }
+    }
+   ],
+   "mean_over_seeds": {
+    "A1": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.009999999999999998,
+     "ibm_fraud_share_at_k": 0.009999999999999998,
+     "look_alike_share_at_k": 0.25,
+     "burst_r_precision": 0.0
+    },
+    "A2": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.009999999999999998,
+     "ibm_fraud_share_at_k": 0.009999999999999998,
+     "look_alike_share_at_k": 0.25,
+     "burst_r_precision": 0.0
+    },
+    "A3": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.0,
+     "ibm_fraud_share_at_k": 0.0,
+     "look_alike_share_at_k": 0.31999999999999995,
+     "burst_r_precision": 0.001303780964797914
+    },
+    "B1": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.0758,
+     "ibm_fraud_share_at_k": 0.0,
+     "look_alike_share_at_k": 0.20566666666666666,
+     "burst_r_precision": 0.002346805736636245
+    },
+    "B2": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.04775,
+     "ibm_fraud_share_at_k": 0.002,
+     "look_alike_share_at_k": 0.24948809523809526,
+     "burst_r_precision": 0.0015645371577574965
+    },
+    "B3": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.04666666666666667,
+     "ibm_fraud_share_at_k": 0.001,
+     "look_alike_share_at_k": 0.22316666666666665,
+     "burst_r_precision": 0.001825293350717079
+    }
+   }
+  },
+  "all": {
+   "units": 479162,
+   "units_with": {
+    "burst": 771,
+    "fraud": 19830,
+    "ibm_fraud": 4335,
+    "look_alike": 113047
+   },
+   "per_seed": [
+    {
+     "seeds": {
+      "B1": 990697007,
+      "B2": 2057988094
+     },
+     "cpu_s": {
+      "lines": 0.30823200000000384,
+      "A3": 0.010884000000004335,
+      "B1": 2.3479499999999973,
+      "B2 and B3": 2.206606999999991
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.14,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.016321243523316063,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.08339285714285716,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.22821428571428573,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1194398516,
+      "B2": 462496884
+     },
+     "cpu_s": {
+      "lines": 0.28539499999999407,
+      "A3": 0.008783000000008201,
+      "B1": 2.341331999999994,
+      "B2 and B3": 2.180078000000009
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.033112582781456956,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.27,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.11333333333333334,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.2742857142857143,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.09,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1706752653,
+      "B2": 1031455314
+     },
+     "cpu_s": {
+      "lines": 0.2596109999999925,
+      "A3": 0.010745000000000005,
+      "B1": 2.292467000000002,
+      "B2 and B3": 2.2868349999999964
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.03594080338266385,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.27,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.09,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.27,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1052191210,
+      "B2": 18772679
+     },
+     "cpu_s": {
+      "lines": 0.2685600000000079,
+      "A3": 0.010693000000003394,
+      "B1": 2.355345,
+      "B2 and B3": 2.184184000000002
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.14,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.01604417670682731,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.28296296296296297,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.08222222222222221,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.09,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.185,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 861617232,
+      "B2": 463231243
+     },
+     "cpu_s": {
+      "lines": 0.27112900000000195,
+      "A3": 0.009343000000001211,
+      "B1": 2.337659000000002,
+      "B2 and B3": 2.206429
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.27,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.001968503937007874,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.26615384615384613,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.09,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.08923076923076924,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.19,
+       "burst_r_precision": 0.0012970168612191958
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 364057592,
+      "B2": 1990269346
+     },
+     "cpu_s": {
+      "lines": 0.2786119999999954,
+      "A3": 0.008452000000005455,
+      "B1": 2.3149530000000027,
+      "B2 and B3": 2.235844
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.29333333333333333,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.0,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.2990909090909091,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.08,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.08,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.15,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1036607953,
+      "B2": 530773294
+     },
+     "cpu_s": {
+      "lines": 0.27127799999999525,
+      "A3": 0.007936000000000831,
+      "B1": 2.369844999999998,
+      "B2 and B3": 2.145438999999982
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.3,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.0,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.03,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.36578947368421055,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.03,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.26,
+       "burst_r_precision": 0.0012970168612191958
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 1011287079,
+      "B2": 258532760
+     },
+     "cpu_s": {
+      "lines": 0.2805360000000121,
+      "A3": 0.010635000000007722,
+      "B1": 2.2798959999999795,
+      "B2 and B3": 2.1826110000000085
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.03469387755102041,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.28833333333333333,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.08,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.125,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.13,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 349037742,
+      "B2": 900415763
+     },
+     "cpu_s": {
+      "lines": 0.2749769999999785,
+      "A3": 0.008623999999997523,
+      "B1": 2.3571190000000115,
+      "B2 and B3": 2.1853240000000085
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.27,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.0,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.316,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.07200000000000001,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.23,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.09,
+       "burst_r_precision": 0.0
+      }
+     }
+    },
+    {
+     "seeds": {
+      "B1": 788133959,
+      "B2": 869608222
+     },
+     "cpu_s": {
+      "lines": 0.264805999999993,
+      "A3": 0.008408000000002858,
+      "B1": 2.2776250000000005,
+      "B2 and B3": 2.2411670000000186
+     },
+     "arms": {
+      "A1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.01,
+       "ibm_fraud_share_at_k": 0.01,
+       "look_alike_share_at_k": 0.22,
+       "burst_r_precision": 0.0
+      },
+      "A3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.32,
+       "burst_r_precision": 0.0012970168612191958
+      },
+      "B1": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.0,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.04174698795180722,
+       "burst_r_precision": 0.0
+      },
+      "B2": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.07625,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.26,
+       "burst_r_precision": 0.0
+      },
+      "B3": {
+       "burst_share_at_k": 0.0,
+       "fraud_share_at_k": 0.02,
+       "ibm_fraud_share_at_k": 0.0,
+       "look_alike_share_at_k": 0.324,
+       "burst_r_precision": 0.0012970168612191958
+      }
+     }
+    }
+   ],
+   "mean_over_seeds": {
+    "A1": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.009999999999999998,
+     "ibm_fraud_share_at_k": 0.009999999999999998,
+     "look_alike_share_at_k": 0.22000000000000003,
+     "burst_r_precision": 0.0
+    },
+    "A2": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.009999999999999998,
+     "ibm_fraud_share_at_k": 0.009999999999999998,
+     "look_alike_share_at_k": 0.22000000000000003,
+     "burst_r_precision": 0.0
+    },
+    "A3": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.0,
+     "ibm_fraud_share_at_k": 0.0,
+     "look_alike_share_at_k": 0.31999999999999995,
+     "burst_r_precision": 0.001297016861219196
+    },
+    "B1": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.14133333333333334,
+     "ibm_fraud_share_at_k": 0.0,
+     "look_alike_share_at_k": 0.017982817583409968,
+     "burst_r_precision": 0.0
+    },
+    "B2": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.21821839086839087,
+     "ibm_fraud_share_at_k": 0.0,
+     "look_alike_share_at_k": 0.14615593149540518,
+     "burst_r_precision": 0.0
+    },
+    "B3": {
+     "burst_share_at_k": 0.0,
+     "fraud_share_at_k": 0.09585164835164835,
+     "ibm_fraud_share_at_k": 0.001,
+     "look_alike_share_at_k": 0.19090000000000001,
+     "burst_r_precision": 0.0003891050583657588
+    }
+   }
+  }
+ },
+ "seconds": 191.0
+}

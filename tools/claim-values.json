@@ -1,0 +1,835 @@
+{
+ "C1": [
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ]
+ ],
+ "C2": [
+  [
+   "1,598",
+   "results/extension/cohort-001/cohort.json#/cohort_users",
+   "{:,}"
+  ],
+  [
+   "19,677,620",
+   "results/extension/cohort-001/cohort.json#/cohort_rows",
+   "{:,}"
+  ],
+  [
+   "478,382",
+   "results/extension/cohort-001/cohort.json#/card_months_charges",
+   "{:,}"
+  ],
+  [
+   "444,821",
+   "results/extension/cohort-001/cohort.json#/card_months_charges_n_ge_10",
+   "{:,}"
+  ],
+  [
+   "10",
+   "results/extension/run-001/analysis.json#/primary/population",
+   "text"
+  ]
+ ],
+ "C3": [
+  [
+   "220",
+   "results/extension/run-001/analysis.json#/settings/replicates",
+   "{:,}"
+  ],
+  [
+   "30",
+   "results/extension/run-001/analysis.json#/settings/per_template",
+   "{:.0f}",
+   3
+  ],
+  [
+   "10",
+   "results/extension/run-001/analysis.json#/settings/per_template",
+   "{:,}"
+  ],
+  [
+   "6,600",
+   "results/extension/run-001/analysis.json#/primary/planted_units",
+   "{:,}"
+  ]
+ ],
+ "C5": [
+  [
+   "63.4%",
+   "results/extension/run-001/analysis.json#/primary/recall_first_points",
+   "{:.1f}%"
+  ],
+  [
+   "6,600",
+   "results/extension/run-001/analysis.json#/primary/planted_units",
+   "{:,}"
+  ],
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "53.9%",
+   "results/extension/run-001/analysis.json#/primary/recall_second_points",
+   "{:.1f}%"
+  ]
+ ],
+ "C6": [
+  [
+   "9.5",
+   "results/extension/run-001/analysis.json#/primary/delta_points",
+   "{:.1f}"
+  ],
+  [
+   "95%",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ],
+  [
+   "7.3",
+   "results/extension/run-001/analysis.json#/primary/ci95/0",
+   "{:.1f}"
+  ],
+  [
+   "11.8",
+   "results/extension/run-001/analysis.json#/primary/ci95/1",
+   "{:.1f}"
+  ],
+  [
+   "220",
+   "results/extension/run-001/analysis.json#/primary/replicates",
+   "{:,}"
+  ],
+  [
+   "5",
+   "results/extension/run-001/analysis.json#/decision_rule/margin_points",
+   "{:.0f}"
+  ],
+  [
+   "0",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ]
+ ],
+ "C7": [
+  [
+   "100,000",
+   "results/extension/run-001/analysis.json#/decision_rule/sign_flips",
+   "{:,}"
+  ],
+  [
+   "1/100,001",
+   "results/extension/run-001/analysis.json#/primary/p_sign_flip",
+   "recip"
+  ],
+  [
+   "1,154",
+   "results/extension/run-001/analysis.json#/primary/discordant",
+   "{:,}"
+  ],
+  [
+   "890",
+   "results/extension/run-001/analysis.json#/primary/only_first",
+   "{:,}"
+  ],
+  [
+   "264",
+   "results/extension/run-001/analysis.json#/primary/only_second",
+   "{:,}"
+  ]
+ ],
+ "C8": [
+  [
+   "3,294",
+   "results/findings/tables.json#/first_run/lockstep_primary/A1_vs_B2_found/both",
+   "{:,}"
+  ],
+  [
+   "6,600",
+   "results/findings/tables.json#/first_run/lockstep_primary/planted",
+   "{:,}"
+  ],
+  [
+   "2,152",
+   "results/findings/tables.json#/first_run/lockstep_primary/A1_vs_B2_found/neither",
+   "{:,}"
+  ]
+ ],
+ "C9": [
+  [
+   "1,154",
+   "results/extension/run-001/analysis.json#/primary/discordant",
+   "{:,}"
+  ],
+  [
+   "20",
+   "results/extension/run-001/analysis.json#/decision_rule/discordant_floor",
+   "{:,}"
+  ],
+  [
+   "95%",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ],
+  [
+   "5",
+   "results/extension/run-001/analysis.json#/decision_rule/margin_points",
+   "{:.0f}"
+  ]
+ ],
+ "C10": [
+  [
+   "66.7%",
+   "results/extension/run-001/analysis.json#/secondary/B3 vs B2/recall_first_points",
+   "{:.1f}%"
+  ],
+  [
+   "12.7",
+   "results/extension/run-001/analysis.json#/secondary/B3 vs B2/delta_points",
+   "{:.1f}"
+  ],
+  [
+   "95%",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ],
+  [
+   "10.8",
+   "results/extension/run-001/analysis.json#/secondary/B3 vs B2/ci95/0",
+   "{:.1f}"
+  ],
+  [
+   "14.9",
+   "results/extension/run-001/analysis.json#/secondary/B3 vs B2/ci95/1",
+   "{:.1f}"
+  ]
+ ],
+ "C11": [
+  [
+   "841",
+   "results/extension/run-001/analysis.json#/secondary/B3 vs B2/only_first",
+   "{:,}"
+  ]
+ ],
+ "C14": [
+  [
+   "5",
+   "results/extension/run-001/analysis.json#/decision_rule/margin_points",
+   "{:.0f}"
+  ],
+  [
+   "3.3",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B3/delta_points",
+   "{:.1f}",
+   -1
+  ],
+  [
+   "95%",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ],
+  [
+   "2.4",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B3/ci95/1",
+   "{:.1f}",
+   -1
+  ],
+  [
+   "4.1",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B3/ci95/0",
+   "{:.1f}",
+   -1
+  ]
+ ],
+ "C15": [
+  [
+   "2.9",
+   "results/extension/run-001/analysis.json#/secondary/A3 vs A1/delta_points",
+   "{:.1f}"
+  ],
+  [
+   "95%",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ],
+  [
+   "2.5",
+   "results/extension/run-001/analysis.json#/secondary/A3 vs A1/ci95/0",
+   "{:.1f}"
+  ],
+  [
+   "3.4",
+   "results/extension/run-001/analysis.json#/secondary/A3 vs A1/ci95/1",
+   "{:.1f}"
+  ]
+ ],
+ "C16": [
+  [
+   "0.06%",
+   "results/extension/run-001/analysis.json#/secondary/B2 vs B1/recall_second_points",
+   "{:.2f}%"
+  ],
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "53.8",
+   "results/extension/run-001/analysis.json#/secondary/B2 vs B1/delta_points",
+   "{:.1f}"
+  ],
+  [
+   "95%",
+   "PROTOCOL.md#Primary endpoint",
+   "text"
+  ],
+  [
+   "51.5",
+   "results/extension/run-001/analysis.json#/secondary/B2 vs B1/ci95/0",
+   "{:.1f}"
+  ],
+  [
+   "56.0",
+   "results/extension/run-001/analysis.json#/secondary/B2 vs B1/ci95/1",
+   "{:.1f}"
+  ]
+ ],
+ "C17": [
+  [
+   "10",
+   "results/extension/run-001/analysis.json#/primary/population",
+   "text"
+  ],
+  [
+   "60",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/replicates",
+   "{:,}"
+  ],
+  [
+   "1,800",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/planted_units",
+   "{:,}"
+  ],
+  [
+   "57.8%",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/recall_first_points",
+   "{:.1f}%"
+  ],
+  [
+   "13.8%",
+   "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/recall_second_points",
+   "{:.1f}%"
+  ],
+  [
+   "94.3%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, all/composition_mean/B2/n_le_3",
+   "{:.1f}%",
+   100
+  ],
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "3",
+   "PROTOCOL.md#Secondary measures",
+   "text"
+  ]
+ ],
+ "C18": [
+  [
+   "23",
+   "results/dev/run-002/design-check.json#/budget",
+   "{:,}"
+  ],
+  [
+   "10.3%",
+   "results/dev/run-002/design-check.json#/evaluations/lockstep, card-month, all/recall_points/B2/recall_points",
+   "{:.1f}%"
+  ],
+  [
+   "44.7%",
+   "results/dev/run-002/design-check.json#/evaluations/lockstep, card-month, n>=10/recall_points/B2/recall_points",
+   "{:.1f}%"
+  ]
+ ],
+ "C19": [
+  [
+   "99th",
+   "PROTOCOL.md#Secondary measures",
+   "text"
+  ],
+  [
+   "75.2%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/A1/n_ge_p99",
+   "{:.1f}%",
+   100
+  ],
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "82.6%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/B2/n_ge_p99",
+   "{:.1f}%",
+   100
+  ],
+  [
+   "25.5%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/A3/n_ge_p99",
+   "{:.1f}%",
+   100
+  ]
+ ],
+ "C20": [
+  [
+   "0.67%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/B2/above_MG-t_line",
+   "{:.2f}%",
+   100
+  ],
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "0.67",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/B2/above_MG-t_line",
+   "{:.2f}",
+   100
+  ],
+  [
+   "2.85",
+   "results/extension/run-001/analysis.json#/primary/delta_points",
+   "{:.2f}",
+   0.3
+  ]
+ ],
+ "C21": [
+  [
+   "87.5%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/A1/T1",
+   "{:.1f}%"
+  ],
+  [
+   "93522",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "90.1%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/A1/T2",
+   "{:.1f}%"
+  ],
+  [
+   "6269035",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "12.5%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/A1/T3",
+   "{:.1f}%"
+  ],
+  [
+   "5653936",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "86.6%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/B2/T1",
+   "{:.1f}%"
+  ],
+  [
+   "73.2%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/B2/T2",
+   "{:.1f}%"
+  ],
+  [
+   "1.9%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/B2/T3",
+   "{:.1f}%"
+  ]
+ ],
+ "C22": [
+  [
+   "16",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "5653936",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "12.5%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/*/T3",
+   "{:.1f}%",
+   1,
+   "max"
+  ]
+ ],
+ "C23": [
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "93522",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "71.8%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/venn/T1/paper_label_share",
+   "{:.1f}%",
+   100
+  ],
+  [
+   "6269035",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "0%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/venn/T2/paper_label_share",
+   "{:.0f}%",
+   100
+  ],
+  [
+   "5653936",
+   "PROTOCOL.md#Plants",
+   "text"
+  ],
+  [
+   "12.5%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/venn/T3/paper_label_share",
+   "{:.1f}%",
+   100
+  ]
+ ],
+ "C24": [
+  [
+   "27.7%",
+   "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/recall_points/A1/recall_points",
+   "{:.1f}%"
+  ],
+  [
+   "1,200",
+   "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/planted_units",
+   "{:,}"
+  ],
+  [
+   "63.4%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_points/A1/recall_points",
+   "{:.1f}%"
+  ],
+  [
+   "35.7%",
+   "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/recall_points/A3/recall_points",
+   "{:.1f}%"
+  ],
+  [
+   "66.3%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_points/A3/recall_points",
+   "{:.1f}%"
+  ]
+ ],
+ "C25": [
+  [
+   "64.5%",
+   "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/recall_points/B3/recall_points",
+   "{:.1f}%"
+  ],
+  [
+   "66.7%",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_points/B3/recall_points",
+   "{:.1f}%"
+  ]
+ ],
+ "C26": [
+  [
+   "767",
+   "results/extension/run-001/cardhistory.json#/populations/n>=10/units_with/burst",
+   "{:,}"
+  ],
+  [
+   "448,814",
+   "results/extension/run-001/cardhistory.json#/populations/n>=10/units",
+   "{:,}"
+  ],
+  [
+   "10",
+   "results/extension/run-001/cardhistory.json#/seed_replicates",
+   "{:,}"
+  ],
+  [
+   "3",
+   "PROTOCOL.md#Secondary measures",
+   "text"
+  ],
+  [
+   "7",
+   "PROTOCOL.md#Secondary measures",
+   "text"
+  ],
+  [
+   "100",
+   "results/extension/run-001/cardhistory.json#/k",
+   "{:,}"
+  ]
+ ],
+ "C27": [
+  [
+   "4.3%",
+   "results/findings/tables.json#/cardhistory_unit_shares/n>=10/fraud",
+   "{:.1f}%",
+   100
+  ],
+  [
+   "10",
+   "PROTOCOL.md#Inclusion and exclusion",
+   "text"
+  ],
+  [
+   "1.0%",
+   "results/extension/run-001/cardhistory.json#/populations/n>=10/mean_over_seeds/A1/fraud_share_at_k",
+   "{:.1f}%",
+   100
+  ],
+  [
+   "100",
+   "results/extension/run-001/cardhistory.json#/k",
+   "{:,}"
+  ],
+  [
+   "4.8%",
+   "results/extension/run-001/cardhistory.json#/populations/n>=10/mean_over_seeds/B2/fraud_share_at_k",
+   "{:.1f}%",
+   100
+  ]
+ ],
+ "C28": [
+  [
+   "53",
+   "results/extension-validation.json#/checks",
+   "len"
+  ],
+  [
+   "16",
+   "results/extension-validation.json#/corruption_tests",
+   "len"
+  ]
+ ],
+ "C30": [
+  [
+   "1,460,443",
+   "results/rerun.json#/values_compared",
+   "sum"
+  ],
+  [
+   "0",
+   "results/rerun.json#/differences",
+   "len"
+  ]
+ ],
+ "C33": [
+  [
+   "402",
+   "results/baseline/run-001/dev-slice.json#/dev_users",
+   "{:,}"
+  ],
+  [
+   "27",
+   "BASELINE_FIDELITY.md#Verdict",
+   "text"
+  ],
+  [
+   "6",
+   "results/baseline/run-001/baseline.json#/shapes/card-month, charges only (primary)/criteria",
+   "len"
+  ],
+  [
+   "8",
+   "BASELINE_FIDELITY.md#Verdict",
+   "text"
+  ]
+ ],
+ "C34": [
+  [
+   "73",
+   "results/baseline/run-001/baseline.json#/placement_criteria/0/share",
+   "{:.0f}",
+   100
+  ],
+  [
+   "0",
+   "results/baseline/run-001/baseline.json#/placement_criteria/1/share",
+   "{:.0f}",
+   100
+  ],
+  [
+   "6",
+   "results/baseline/run-001/baseline.json#/placement_criteria/2/share",
+   "{:.0f}",
+   100
+  ],
+  [
+   "100",
+   "results/baseline/run-001/baseline.json#/plants_per_template",
+   "{:,}"
+  ],
+  [
+   "80",
+   "results/baseline/run-001/baseline.json#/placement_criteria/0/criterion",
+   "text"
+  ],
+  [
+   "1.39",
+   "results/baseline/run-001/scaling.json#/loglog_slope_cpu_min",
+   "{:.2f}"
+  ],
+  [
+   "1.35",
+   "results/baseline/run-001/scaling.json#/criteria/0/criterion",
+   "text"
+  ]
+ ],
+ "C35": [
+  [
+   "3.2",
+   "results/baseline/run-001/scaling.json#/sizes/3",
+   "{:.1f}",
+   1e-06
+  ],
+  [
+   "5.6",
+   "results/baseline/run-001/scaling.json#/per_size/3200000/cpu_min_s",
+   "{:.1f}"
+  ],
+  [
+   "5",
+   "results/baseline/run-001/scaling.json#/repeats",
+   "{:,}"
+  ]
+ ],
+ "C36": [
+  [
+   "0.14",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/cpu_s_mean/lines",
+   "{:.2f}"
+  ],
+  [
+   "444,800",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/units_mean",
+   "hundreds"
+  ],
+  [
+   "1.47",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/cpu_s_mean/B1",
+   "{:.2f}"
+  ],
+  [
+   "1.37",
+   "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/cpu_s_mean/B2 and B3",
+   "{:.2f}"
+  ]
+ ],
+ "C38": [
+  [
+   "2509.15493v2",
+   "SOURCES.md#The paper",
+   "text"
+  ]
+ ],
+ "C40": [
+  [
+   "93522",
+   "GAP.md#Demonstrated",
+   "text"
+  ],
+  [
+   "66",
+   "GAP.md#Demonstrated",
+   "text"
+  ],
+  [
+   "6269035",
+   "GAP.md#Demonstrated",
+   "text"
+  ],
+  [
+   "65",
+   "GAP.md#Demonstrated",
+   "text"
+  ],
+  [
+   "5653936",
+   "GAP.md#Demonstrated",
+   "text"
+  ],
+  [
+   "16",
+   "GAP.md#Demonstrated",
+   "text"
+  ]
+ ],
+ "C42": [
+  [
+   "10",
+   "BASELINE_FIDELITY.md#Reported",
+   "text"
+  ],
+  [
+   "3.2",
+   "BASELINE_FIDELITY.md#Reported",
+   "text"
+  ]
+ ],
+ "C46": [
+  [
+   "6,600",
+   "results/extension/run-001/analysis.json#/a1_vs_a2_structural/planted_units",
+   "{:,}"
+  ]
+ ],
+ "C47": [
+  [
+   "63.4%",
+   "results/extension/run-001/analysis.json#/primary/recall_first_points",
+   "{:.1f}%"
+  ],
+  [
+   "6,600",
+   "results/extension/run-001/analysis.json#/primary/planted_units",
+   "{:,}"
+  ],
+  [
+   "100",
+   "results/extension/run-001/analysis.json#/settings/k",
+   "{:,}"
+  ],
+  [
+   "53.9%",
+   "results/extension/run-001/analysis.json#/primary/recall_second_points",
+   "{:.1f}%"
+  ],
+  [
+   "66.7%",
+   "results/extension/run-001/analysis.json#/secondary/B3 vs B2/recall_first_points",
+   "{:.1f}%"
+  ]
+ ]
+}

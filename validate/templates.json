@@ -1,0 +1,30 @@
+{
+ "source": "FRAUDGUESS, arXiv 2509.15493v2 (PDF sha256 3ea8bb70943bd15cc1c29d0ea39ba1b56442c61da869a1f96dec750ed7f36745); spreadsheets of Figures 1b, 4b and 5b, read by the validator's author from FIG/dmg_example.png, FIG/ph_example.png and FIG/bp_example.png of the arXiv source at full resolution",
+ "note": "Each gap equals the difference of the printed timestamps above it, except the last row, which follows an ellipsis and is read from its own cell.",
+ "templates": {
+  "T1": {
+   "card": "93522",
+   "figure": "1b",
+   "label": "Double Machine-gun",
+   "transactions": 66,
+   "amounts": [0.42, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99],
+   "gaps_s": [809, 453, 105, 45, 101, 1423, 799, 180, 200, 92, 132, 150, 141]
+  },
+  "T2": {
+   "card": "6269035",
+   "figure": "4b",
+   "label": "Penny Hunter",
+   "transactions": 65,
+   "amounts": [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 1.76, 1.5, 1.5, 1.0, 2.5, 2.58, 2.5, 1.0],
+   "gaps_s": [23, 11, 19, 11, 22, 39, 17, 19, 13688, 22, 16, 13, 11]
+  },
+  "T3": {
+   "card": "5653936",
+   "figure": "5b",
+   "label": "Bursty Poster",
+   "transactions": 16,
+   "amounts": [16.92, 1.0, 18.23, 1.0, 6.33, 1.0, 6.92, 1.0, 49.48, 1.24, 21.53, 28.81, 1.0, 2.09],
+   "gaps_s": [1, 1, 2, 1, 0, 1, 2, 1, 1, 1, 1, 0, 1]
+  }
+ }
+}

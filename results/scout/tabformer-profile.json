@@ -1,0 +1,43 @@
+{
+ "archive": "transactions.tgz",
+ "archive_sha256": "e9f589a0958f40d60f81b1a2e8428db86e00c05755caf44fb055827976c0efa2",
+ "member": "card_transaction.v1.csv",
+ "member_bytes": 2354626737,
+ "header": [
+  "User",
+  "Card",
+  "Year",
+  "Month",
+  "Day",
+  "Time",
+  "Amount",
+  "Use Chip",
+  "Merchant Name",
+  "Merchant City",
+  "Merchant State",
+  "Zip",
+  "MCC",
+  "Errors?",
+  "Is Fraud?"
+ ],
+ "rows": 24386900,
+ "users": 2000,
+ "cards": 6139,
+ "merchants": 100343,
+ "year_min": 1991,
+ "year_max": 2020,
+ "time_hhmm_rows": 24386900,
+ "negative_amount_rows": 1244689,
+ "fraud_rows": 29757,
+ "fraud_cards": 2752,
+ "card_months": 590698,
+ "fraud_card_months": 5398,
+ "txns_per_card_month": {
+  "p50": 32,
+  "p90": 81,
+  "p99": 162,
+  "p100": 465
+ },
+ "seconds": 43.4,
+ "python": "3.14.6"
+}

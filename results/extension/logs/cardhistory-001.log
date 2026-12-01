@@ -1,0 +1,25 @@
+# cardhistory-001 started 2026-12-01T03:53:00+05:30
+# cmd: environment/.venv/bin/python scripts/run_cardhistory.py --inputs environment/inputs.json --out results/extension/run-001
+n>=10 seed replicate 0 done (52 s)
+n>=10 seed replicate 1 done (63 s)
+n>=10 seed replicate 2 done (71 s)
+n>=10 seed replicate 3 done (79 s)
+n>=10 seed replicate 4 done (86 s)
+n>=10 seed replicate 5 done (96 s)
+n>=10 seed replicate 6 done (102 s)
+n>=10 seed replicate 7 done (110 s)
+n>=10 seed replicate 8 done (117 s)
+n>=10 seed replicate 9 done (124 s)
+all seed replicate 0 done (131 s)
+all seed replicate 1 done (138 s)
+all seed replicate 2 done (146 s)
+all seed replicate 3 done (153 s)
+all seed replicate 4 done (160 s)
+all seed replicate 5 done (166 s)
+all seed replicate 6 done (172 s)
+all seed replicate 7 done (179 s)
+all seed replicate 8 done (185 s)
+all seed replicate 9 done (191 s)
+n>=10 {"A1": 0.0, "A2": 0.0, "A3": 0.0, "B1": 0.0, "B2": 0.0, "B3": 0.0}
+all {"A1": 0.0, "A2": 0.0, "A3": 0.0, "B1": 0.0, "B2": 0.0, "B3": 0.0}
+# exit 0 at 2026-12-01T03:56:12+05:30

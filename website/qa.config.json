@@ -1,0 +1,36 @@
+{
+  "base": "/study/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "loadingSelector": "[aria-busy='true']",
+  "notFoundSelector": "main",
+  "storageKeys": ["fgd-desk-v1"],
+  "expand": ["details"],
+  "colorSchemes": ["light", "dark"],
+  "minTabStops": 14,
+  "tabStops": 30,
+  "steps": [
+    {"name": "choose the outcome B2 only", "actions": [{"click": "#outcome-B2-only"}], "expect": [{"text": ["#case-title", "replicate 0, plant 3"]}, {"count": ["#inspector .decision-rows li", 6]}]},
+    {"name": "choose another case", "actions": [{"click": "#case-r1p1"}], "expect": [{"text": ["#case-title", "replicate 1, plant 1"]}]},
+    {"name": "arrow keys move through the cases", "actions": [{"focus": "#case-r1p1"}, {"press": "ArrowDown"}], "expect": [{"text": ["#case-title", "replicate 1, plant 4"]}]},
+    {"name": "step through the burst", "actions": [{"click": "#reset"}, {"click": "#step-forward"}, {"click": "#step-forward"}], "expect": [{"text": ["#playstate", "paused at charge 3 of 66"]}]},
+    {"name": "step slider with the keyboard", "actions": [{"focus": "#step-range"}, {"press": "End"}], "expect": [{"text": ["#playstate", "paused at charge 66 of 66"]}]},
+    {"name": "open the other arms", "actions": [{"click": "#inspector .decisions details summary"}], "expect": [{"visible": "#inspector .decisions details .decision-rows"}]},
+    {"name": "open the statement rows", "actions": [{"click": "#inspector .statement-details summary"}], "expect": [{"visible": "#inspector .statement-details table.statement"}]},
+    {"name": "write a note", "actions": [{"fill": ["#note", "Gaps repeat at 0 and 1 min"]}], "expect": [{"text": ["#note-left", "characters left"]}]},
+    {"name": "open a study disclosure", "actions": [{"click": "#test details summary"}], "expect": [{"visible": "[data-claim=C10]"}]},
+    {"name": "open the saved example in the desk", "actions": [{"click": ".example-open"}], "expect": [{"text": ["#case-title", "replicate 1, plant 2"]}]},
+    {"name": "choose a card-5653936 case", "actions": [{"click": "#outcome-neither"}, {"click": "#case-r0p22"}], "expect": [{"text": ["#case-title", "card '5653936'"]}]}
+  ],
+  "motion": {
+    "reducedExpect": [{"hidden": "#play"}, {"text": ["#playstate", "reduced motion is on"]}],
+    "play": "#play",
+    "pausedExpect": [{"text": ["#playstate", "paused"]}]
+  },
+  "export": {
+    "before": [{"fill": ["#note", "Exported by the QA run"]}],
+    "trigger": "#export",
+    "checker": "python3 tools/check_review_packet.py {file}"
+  }
+}

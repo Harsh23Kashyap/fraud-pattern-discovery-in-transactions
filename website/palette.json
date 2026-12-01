@@ -1,0 +1,280 @@
+{
+ "pairs": [
+  {
+   "name": "light: ink on page",
+   "fg": "#1d2421",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light: ink on sheet",
+   "fg": "#1d2421",
+   "bg": "#f8f9f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: ink on inset",
+   "fg": "#1d2421",
+   "bg": "#e2e6e0",
+   "kind": "text"
+  },
+  {
+   "name": "light: secondary text on page",
+   "fg": "#46504b",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light: secondary text on sheet",
+   "fg": "#46504b",
+   "bg": "#f8f9f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: secondary text on inset",
+   "fg": "#46504b",
+   "bg": "#e2e6e0",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted caption on page",
+   "fg": "#58625d",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted caption on sheet",
+   "fg": "#58625d",
+   "bg": "#f8f9f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted caption on inset",
+   "fg": "#58625d",
+   "bg": "#e2e6e0",
+   "kind": "text"
+  },
+  {
+   "name": "light: mulberry accent text on page",
+   "fg": "#8a2153",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light: mulberry accent text on sheet",
+   "fg": "#8a2153",
+   "bg": "#f8f9f6",
+   "kind": "text"
+  },
+  {
+   "name": "light: mulberry accent text on inset",
+   "fg": "#8a2153",
+   "bg": "#e2e6e0",
+   "kind": "text"
+  },
+  {
+   "name": "light: primary button text on mulberry fill",
+   "fg": "#ffffff",
+   "bg": "#8a2153",
+   "kind": "text"
+  },
+  {
+   "name": "light: ink on highlighter band",
+   "fg": "#1d2421",
+   "bg": "#f1d68a",
+   "kind": "text"
+  },
+  {
+   "name": "light: secondary text on highlighter band",
+   "fg": "#46504b",
+   "bg": "#f1d68a",
+   "kind": "text"
+  },
+  {
+   "name": "light: rule (control borders, axes, fitted line) on page",
+   "fg": "#6c7570",
+   "bg": "#eef0ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light: rule (control borders, axes, fitted line) on sheet",
+   "fg": "#6c7570",
+   "bg": "#f8f9f6",
+   "kind": "ui"
+  },
+  {
+   "name": "light: rule (control borders, axes, fitted line) on inset",
+   "fg": "#6c7570",
+   "bg": "#e2e6e0",
+   "kind": "ui"
+  },
+  {
+   "name": "light: mulberry focus ring and case mark on page",
+   "fg": "#8a2153",
+   "bg": "#eef0ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light: mulberry focus ring and case mark on sheet",
+   "fg": "#8a2153",
+   "bg": "#f8f9f6",
+   "kind": "ui"
+  },
+  {
+   "name": "light: mulberry focus ring and case mark on inset",
+   "fg": "#8a2153",
+   "bg": "#e2e6e0",
+   "kind": "ui"
+  },
+  {
+   "name": "light: ink comb ticks on sheet",
+   "fg": "#1d2421",
+   "bg": "#f8f9f6",
+   "kind": "ui"
+  },
+  {
+   "name": "light: ink tally columns on highlighter band",
+   "fg": "#1d2421",
+   "bg": "#f1d68a",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: ink on page",
+   "fg": "#e6ebe8",
+   "bg": "#141917",
+   "kind": "text"
+  },
+  {
+   "name": "dark: ink on sheet",
+   "fg": "#e6ebe8",
+   "bg": "#1b211f",
+   "kind": "text"
+  },
+  {
+   "name": "dark: ink on inset",
+   "fg": "#e6ebe8",
+   "bg": "#252c29",
+   "kind": "text"
+  },
+  {
+   "name": "dark: secondary text on page",
+   "fg": "#b5beb9",
+   "bg": "#141917",
+   "kind": "text"
+  },
+  {
+   "name": "dark: secondary text on sheet",
+   "fg": "#b5beb9",
+   "bg": "#1b211f",
+   "kind": "text"
+  },
+  {
+   "name": "dark: secondary text on inset",
+   "fg": "#b5beb9",
+   "bg": "#252c29",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted caption on page",
+   "fg": "#959f9a",
+   "bg": "#141917",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted caption on sheet",
+   "fg": "#959f9a",
+   "bg": "#1b211f",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted caption on inset",
+   "fg": "#959f9a",
+   "bg": "#252c29",
+   "kind": "text"
+  },
+  {
+   "name": "dark: mulberry accent text on page",
+   "fg": "#eaaecb",
+   "bg": "#141917",
+   "kind": "text"
+  },
+  {
+   "name": "dark: mulberry accent text on sheet",
+   "fg": "#eaaecb",
+   "bg": "#1b211f",
+   "kind": "text"
+  },
+  {
+   "name": "dark: mulberry accent text on inset",
+   "fg": "#eaaecb",
+   "bg": "#252c29",
+   "kind": "text"
+  },
+  {
+   "name": "dark: primary button text on mulberry fill",
+   "fg": "#141917",
+   "bg": "#eaaecb",
+   "kind": "text"
+  },
+  {
+   "name": "dark: ink on highlighter band",
+   "fg": "#e6ebe8",
+   "bg": "#5c4413",
+   "kind": "text"
+  },
+  {
+   "name": "dark: secondary text on highlighter band",
+   "fg": "#b5beb9",
+   "bg": "#5c4413",
+   "kind": "text"
+  },
+  {
+   "name": "dark: rule (control borders, axes, fitted line) on page",
+   "fg": "#7f8984",
+   "bg": "#141917",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: rule (control borders, axes, fitted line) on sheet",
+   "fg": "#7f8984",
+   "bg": "#1b211f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: rule (control borders, axes, fitted line) on inset",
+   "fg": "#7f8984",
+   "bg": "#252c29",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: mulberry focus ring and case mark on page",
+   "fg": "#eaaecb",
+   "bg": "#141917",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: mulberry focus ring and case mark on sheet",
+   "fg": "#eaaecb",
+   "bg": "#1b211f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: mulberry focus ring and case mark on inset",
+   "fg": "#eaaecb",
+   "bg": "#252c29",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: ink comb ticks on sheet",
+   "fg": "#e6ebe8",
+   "bg": "#1b211f",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: ink tally columns on highlighter band",
+   "fg": "#e6ebe8",
+   "bg": "#5c4413",
+   "kind": "ui"
+  }
+ ]
+}

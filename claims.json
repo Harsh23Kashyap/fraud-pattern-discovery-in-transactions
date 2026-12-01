@@ -1,0 +1,779 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Does Isolation Forest, the automation FRAUDGUESS names for its manual heatmap step, put as many planted lockstep card-months in a top-100 review list as an automatic version of the analyst's one-sided reading?",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Question",
+    "results/freeze.json#/files/PROTOCOL.md",
+    "results/extension/run-001/analysis.json#/settings/k"
+   ],
+   "display_values": [
+    "100"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The test bed is IBM's synthetic TabFormer transactions: 1,598 held-out users with 19,677,620 transactions in 478,382 card-months, 444,821 of them with at least 10 charges.",
+   "label": "actual local execution; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/cohort-001/cohort.json#/cohort_users",
+    "results/extension/cohort-001/cohort.json#/cohort_rows",
+    "results/extension/cohort-001/cohort.json#/card_months_charges",
+    "results/extension/cohort-001/cohort.json#/card_months_charges_n_ge_10",
+    "results/extension/run-001/analysis.json#/primary/population",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "1,598",
+    "19,677,620",
+    "478,382",
+    "444,821",
+    "10"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Each of 220 replicates plants 30 bursts into card-months drawn at random, 10 built from each of the paper's three printed case cards and cut to TabFormer's one-minute clock, for 6,600 planted card-months in all.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/settings/replicates",
+    "results/extension/run-001/analysis.json#/settings/per_template",
+    "results/extension/run-001/analysis.json#/primary/planted_units",
+    "PROTOCOL.md#Plants",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "220",
+    "30",
+    "10",
+    "6,600"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "A1 scores each card-month by how far it lies below the fitted line of the MG-t heatmap, using OddBall's out-line score on one side only. B2, the control, is Isolation Forest at scikit-learn's defaults on the paper's four features plus two ratio features.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Arms",
+    "PROTOCOL.md#Control",
+    "results/freeze.json#/files/PROTOCOL.md"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C5",
+   "text": "A1 placed 63.4% of 6,600 planted card-months in its top 100. Isolation Forest (B2) placed 53.9%.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/primary/recall_first_points",
+    "results/extension/run-001/analysis.json#/primary/recall_second_points",
+    "results/extension/run-001/analysis.json#/primary/planted_units",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "results/extension-validation.json#/recomputed/primary",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "63.4%",
+    "6,600",
+    "100",
+    "53.9%"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "A1 minus B2 was 9.5 points, with a 95% interval of 7.3 to 11.8 over 220 replicates, which meets the protocol's target of at least 5 points with the interval above 0.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/primary/delta_points",
+    "results/extension/run-001/analysis.json#/primary/ci95",
+    "results/extension/run-001/analysis.json#/primary/replicates",
+    "results/extension/run-001/analysis.json#/primary/category",
+    "results/extension/run-001/analysis.json#/decision_rule/margin_points",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/primary",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "9.5",
+    "95%",
+    "7.3",
+    "11.8",
+    "220",
+    "5",
+    "0"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "None of 100,000 random sign flips of the replicate means reached the observed difference (p = 1/100,001), and 1,154 planted card-months were found by one arm only, 890 by A1 and 264 by B2.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/decision_rule/sign_flips",
+    "results/extension/run-001/analysis.json#/primary/p_sign_flip",
+    "results/extension/run-001/analysis.json#/primary/discordant",
+    "results/extension/run-001/analysis.json#/primary/only_first",
+    "results/extension/run-001/analysis.json#/primary/only_second",
+    "results/extension-validation.json#/recomputed/primary/flips_at_least_observed",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "100,000",
+    "1/100,001",
+    "1,154",
+    "890",
+    "264"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Both arms found 3,294 of the 6,600 planted card-months, and neither found 2,152.",
+   "label": "actual local execution; authored diagnostic; clean rerun",
+   "evidence": [
+    "results/findings/tables.json#/first_run/lockstep_primary/A1_vs_B2_found",
+    "results/findings/tables.json#/first_run/lockstep_primary/planted",
+    "results/findings/tables.json#/rerun_equal"
+   ],
+   "display_values": [
+    "3,294",
+    "6,600",
+    "2,152"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "With 1,154 discordant card-months against a floor of 20, and the whole 95% interval above the 5-point margin, the result clears the protocol's precision floor.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/primary/discordant",
+    "results/extension/run-001/analysis.json#/primary/ci95",
+    "results/extension/run-001/analysis.json#/decision_rule/discordant_floor",
+    "results/extension/run-001/analysis.json#/decision_rule/margin_points",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/primary",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "1,154",
+    "20",
+    "95%",
+    "5"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Made one-sided on its two ratio features with the path length of Lenz and van Leeuwen (B3), the forest placed 66.7%, 12.7 points above B2 (95% interval 10.8 to 14.9).",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/recall_first_points",
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/delta_points",
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/ci95",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/secondary/B3 vs B2",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "66.7%",
+    "12.7",
+    "95%",
+    "10.8",
+    "14.9"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "B3 found all 841 planted card-months on which it and B2 disagreed.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/discordant",
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/only_first",
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/only_second",
+    "results/extension-validation.json#/recomputed/secondary/B3 vs B2",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "841"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "With A1 and B3 both ahead of B2, the protocol's mechanism table attributes Isolation Forest's deficit to the one-sided reading it lacks.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/mechanism_reading",
+    "results/extension/run-001/analysis.json#/primary/category",
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/category",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/mechanism_reading",
+    "results/rerun.json#/categories/rerun/mechanism_reading"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C13",
+   "text": "B3 is one-sided on both ratios, transactions to distinct gaps and transactions to distinct amounts, so this result does not show whether the gap ratio, the amount ratio or both account for the gain.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Arms",
+    "results/freeze.json#/files/PROTOCOL.md"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C14",
+   "text": "B3 and A1 tie under the protocol's 5-point margin, though B3's recall was 3.3 points higher (95% interval 2.4 to 4.1).",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B3/delta_points",
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B3/ci95",
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B3/category",
+    "results/extension/run-001/analysis.json#/decision_rule/margin_points",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/secondary/A1 vs B3",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "5",
+    "3.3",
+    "95%",
+    "2.4",
+    "4.1"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "A3, which compares each card-month with the distinct gaps that random timing gives at a one-minute clock, also tied A1, with a recall 2.9 points higher (95% interval 2.5 to 3.4).",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/secondary/A3 vs A1/delta_points",
+    "results/extension/run-001/analysis.json#/secondary/A3 vs A1/ci95",
+    "results/extension/run-001/analysis.json#/secondary/A3 vs A1/category",
+    "PROTOCOL.md#Arms",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/secondary/A3 vs A1",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "2.9",
+    "95%",
+    "2.5",
+    "3.4"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "On the four features alone, Isolation Forest (B1) placed 0.06% of planted card-months in its top 100, and adding the two ratio features raised it by 53.8 points (95% interval 51.5 to 56.0).",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/secondary/B2 vs B1/recall_second_points",
+    "results/extension/run-001/analysis.json#/secondary/B2 vs B1/delta_points",
+    "results/extension/run-001/analysis.json#/secondary/B2 vs B1/ci95",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "PROTOCOL.md#Primary endpoint",
+    "results/extension-validation.json#/recomputed/secondary/B2 vs B1",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "0.06%",
+    "100",
+    "53.8",
+    "95%",
+    "51.5",
+    "56.0"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "Without the floor of 10 charges, on all card-months over 60 replicates (1,800 planted card-months), A1 placed 57.8% and B2 13.8%, and 94.3% of B2's top 100 had 3 or fewer transactions.",
+   "label": "actual local execution; authored diagnostic; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/recall_first_points",
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/recall_second_points",
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/replicates",
+    "results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/planted_units",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, all/composition_mean/B2/n_le_3",
+    "results/extension/run-001/analysis.json#/primary/population",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "PROTOCOL.md#Secondary measures",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "10",
+    "60",
+    "1,800",
+    "57.8%",
+    "13.8%",
+    "94.3%",
+    "100",
+    "3"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "The floor was set on the development slice before the seal, where at the slice's budget of 23 it raised B2 from 10.3% to 44.7% of planted card-months.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/dev/run-002/design-check.json#/budget",
+    "results/dev/run-002/design-check.json#/evaluations/lockstep, card-month, all/recall_points/B2/recall_points",
+    "results/dev/run-002/design-check.json#/evaluations/lockstep, card-month, n>=10/recall_points/B2/recall_points",
+    "PROTOCOL.md#Design check and changes before the seal"
+   ],
+   "display_values": [
+    "23",
+    "10.3%",
+    "44.7%"
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "The busiest card-months took most places in A1's and B2's lists: card-months at or above the 99th percentile of transactions made up 75.2% of A1's top 100 and 82.6% of B2's, against 25.5% of A3's.",
+   "label": "actual local execution; authored diagnostic; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/A1/n_ge_p99",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/B2/n_ge_p99",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/A3/n_ge_p99",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "PROTOCOL.md#Secondary measures",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "99th",
+    "75.2%",
+    "100",
+    "82.6%",
+    "25.5%"
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "Card-months above the MG-t line, with more distinct gaps than the line predicts for their size, made up 0.67% of B2's top 100, so they can explain at most 0.67 of the 2.85 planted card-months per replicate by which B2 trailed A1.",
+   "label": "actual local execution; authored diagnostic; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/composition_mean/B2/above_MG-t_line",
+    "results/extension/run-001/analysis.json#/primary/delta_points",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "results/extension/run-001/analysis.json#/settings/per_template",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "0.67%",
+    "100",
+    "0.67",
+    "2.85"
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "By card, A1 found 87.5% of the bursts built from card '93522', 90.1% of those from card '6269035' and 12.5% of those from card '5653936'. B2 found 86.6%, 73.2% and 1.9%.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/A1",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points/B2",
+    "PROTOCOL.md#Plants",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "87.5%",
+    "93522",
+    "90.1%",
+    "6269035",
+    "12.5%",
+    "5653936",
+    "86.6%",
+    "73.2%",
+    "1.9%"
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "No arm found more of the bursts built from the 16-transaction card '5653936' than A1 and A2, which each found 12.5%.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_by_template_points",
+    "PROTOCOL.md#Plants",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "16",
+    "5653936",
+    "12.5%"
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "With the paper's Venn rule and a fixed top-100 marking rule, bursts from card '93522' got its paper label, Double Machine-gun, in 71.8% of plants, those from card '6269035' its label, Penny Hunter, in 0% and those from card '5653936' its label, Bursty Poster, in 12.5%.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/venn",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "PROTOCOL.md#Plants",
+    "PROTOCOL.md#Arms",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "100",
+    "93522",
+    "71.8%",
+    "6269035",
+    "0%",
+    "5653936",
+    "12.5%"
+   ]
+  },
+  {
+   "id": "C24",
+   "text": "Bursts with random timing, the same sizes and the host's own amounts were found less often by the two arms that read only transactions and gaps: A1 found 27.7% of 1,200 such bursts against 63.4% of lockstep ones, and A3 35.7% against 66.3%.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/recall_points/A1",
+    "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/recall_points/A3",
+    "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/planted_units",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_points/A1",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_points/A3",
+    "PROTOCOL.md#Plants",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "27.7%",
+    "1,200",
+    "63.4%",
+    "35.7%",
+    "66.3%"
+   ]
+  },
+  {
+   "id": "C25",
+   "text": "B3 found random-timing bursts almost as often as lockstep ones, 64.5% against 66.7%. Those bursts reuse the host's amounts, which raises the ratio of transactions to distinct amounts that B3 also reads, so this comparison does not isolate timing for B3.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/random, card-month, n>=10/recall_points/B3",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/recall_points/B3",
+    "PROTOCOL.md#Plants",
+    "PROTOCOL.md#Arms",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "64.5%",
+    "66.7%"
+   ]
+  },
+  {
+   "id": "C26",
+   "text": "On CardHistory-Fraud, an independent benchmark built from the same IBM file, 767 of 448,814 card-months with at least 10 charges hold a card-testing burst of 3 to 7 probes and a purchase, and no arm placed any of them in its top 100, averaged over 10 forest seeds.",
+   "label": "actual local execution; clean rerun",
+   "evidence": [
+    "results/extension/run-001/cardhistory.json#/populations/n>=10/units",
+    "results/extension/run-001/cardhistory.json#/populations/n>=10/units_with/burst",
+    "results/extension/run-001/cardhistory.json#/populations/n>=10/mean_over_seeds",
+    "results/extension/run-001/cardhistory.json#/seed_replicates",
+    "results/extension/run-001/cardhistory.json#/k",
+    "PROTOCOL.md#Secondary measures",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "767",
+    "448,814",
+    "10",
+    "3",
+    "7",
+    "100"
+   ]
+  },
+  {
+   "id": "C27",
+   "text": "In that benchmark, card-months with any fraud row made up 4.3% of the card-months with at least 10 charges, 1.0% of A1's top 100 and 4.8% of B2's.",
+   "label": "actual local execution; clean rerun",
+   "evidence": [
+    "results/findings/tables.json#/cardhistory_unit_shares/n>=10/fraud",
+    "results/extension/run-001/cardhistory.json#/populations/n>=10/mean_over_seeds/A1/fraud_share_at_k",
+    "results/extension/run-001/cardhistory.json#/populations/n>=10/mean_over_seeds/B2/fraud_share_at_k",
+    "results/extension/run-001/cardhistory.json#/k",
+    "PROTOCOL.md#Inclusion and exclusion",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "4.3%",
+    "10",
+    "1.0%",
+    "100",
+    "4.8%"
+   ]
+  },
+  {
+   "id": "C28",
+   "text": "A separately written validator, which imports none of the study's code, recomputed the primary and secondary results from the raw records: 53 of 53 checks passed and 16 of 16 planted corruptions were caught.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/passed",
+    "results/extension-validation.json#/checks",
+    "results/extension-validation.json#/corruption_tests",
+    "results/extension-validation.json#/recomputed",
+    "results/extension-validation.json#/independence"
+   ],
+   "display_values": [
+    "53",
+    "16"
+   ]
+  },
+  {
+   "id": "C29",
+   "text": "The validator is separate context, not independent replication: it was written within the same project, and its author had read the headline numbers.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/independence"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C30",
+   "text": "A clean rerun in a fresh environment with caches disabled matched every compared value of the first run exactly: 1,460,443 values, 0 differences.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched",
+    "results/rerun.json#/values_compared",
+    "results/rerun.json#/differences",
+    "results/rerun.json#/environment"
+   ],
+   "display_values": [
+    "1,460,443",
+    "0"
+   ]
+  },
+  {
+   "id": "C31",
+   "text": "The rerun used the same machine and the same locked library versions, so it does not test the protocol's tolerances for another machine.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/tolerances",
+    "results/rerun.json#/environment",
+    "PROTOCOL.md#Rerun tolerance"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C32",
+   "text": "The protocol, code, tests and environment files were sealed by hash before any feature, label or method output was computed for the evaluation cohort on its own; before that, its rows had entered only counts over the whole archive.",
+   "label": "locally frozen",
+   "evidence": [
+    "results/freeze.json#/sealed_at",
+    "results/freeze.json#/files",
+    "results/exposure-ledger.md"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C33",
+   "text": "On a development slice of 402 users, the features, heatmaps and Venn rule met the tolerances written before the baseline ran: all 27 unit tests passed, the hand-computed feature cases among them, the heatmaps met 6 of 6 shape rules and the Venn rule was exact on all 8 combinations of marks.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/run-001/dev-slice.json#/dev_users",
+    "results/baseline/run-001/baseline.json#/shapes/card-month, charges only (primary)/criteria",
+    "BASELINE_FIDELITY.md#Verdict",
+    "BASELINE_FIDELITY.md#Tolerance",
+    "results/preflight/logs/pytest-003.log"
+   ],
+   "display_values": [
+    "402",
+    "27",
+    "6",
+    "8"
+   ]
+  },
+  {
+   "id": "C34",
+   "text": "Two checks fell outside tolerance: the paper's case-card labels came out for 73, 0 and 6 of 100 planted bursts where 80 were needed, and run time grew with a log-log slope of 1.39 against an upper bound of 1.35.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/run-001/baseline.json#/placement_criteria",
+    "results/baseline/run-001/baseline.json#/plants_per_template",
+    "results/baseline/run-001/scaling.json#/loglog_slope_cpu_min",
+    "results/baseline/run-001/scaling.json#/criteria",
+    "BASELINE_FIDELITY.md#Verdict"
+   ],
+   "display_values": [
+    "73",
+    "0",
+    "6",
+    "100",
+    "80",
+    "1.39",
+    "1.35"
+   ]
+  },
+  {
+   "id": "C35",
+   "text": "Computing the heatmap features for 3.2 million transactions took 5.6 s of CPU on the study's laptop, the fastest of 5 runs. Reading the data was not timed, and the paper does not say what its time covers, so the two times cannot be compared.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/run-001/scaling.json#/sizes",
+    "results/baseline/run-001/scaling.json#/per_size/3200000/cpu_min_s",
+    "results/baseline/run-001/scaling.json#/repeats",
+    "BASELINE_FIDELITY.md#Verdict",
+    "BASELINE_FIDELITY.md#Ours"
+   ],
+   "display_values": [
+    "3.2",
+    "5.6",
+    "5"
+   ]
+  },
+  {
+   "id": "C36",
+   "text": "The three line fits and their scores took 0.14 s of CPU per evaluation of about 444,800 card-months, against 1.47 s for Isolation Forest on four features (B1) and 1.37 s for B2 and B3 together.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/cpu_s_mean",
+    "results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n>=10/units_mean"
+   ],
+   "display_values": [
+    "0.14",
+    "444,800",
+    "1.47",
+    "1.37"
+   ]
+  },
+  {
+   "id": "C37",
+   "text": "TabFormer records time to the minute, and at that clock the busiest card-months have fewer distinct gaps than the fitted MG-t line predicts.",
+   "label": "actual local execution",
+   "evidence": [
+    "BASELINE_FIDELITY.md#Verdict",
+    "results/baseline/investigation-001/investigation.json"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C38",
+   "text": "FRAUDGUESS (Cordeiro, Lee and Faloutsos, arXiv 2509.15493v2) computes four features per card, draws three heatmaps of them against the number of transactions, and has an analyst mark the cards in the top-left corner of each.",
+   "label": "unrun",
+   "evidence": [
+    "SOURCES.md#The paper",
+    "GAP.md#Demonstrated"
+   ],
+   "display_values": [
+    "2509.15493v2"
+   ]
+  },
+  {
+   "id": "C39",
+   "text": "The paper names Isolation Forest and gen2Out as the planned automation of that manual step.",
+   "label": "unrun",
+   "evidence": [
+    "GAP.md#Weakness"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C40",
+   "text": "It reports three new behaviors in a private dataset from an anonymous financial institution, each shown on the heatmaps and through one card studied in depth: card '93522' with 66 transactions, card '6269035' with 65 and card '5653936' with 16.",
+   "label": "unrun",
+   "evidence": [
+    "GAP.md#Demonstrated",
+    "SELECTION.md"
+   ],
+   "display_values": [
+    "93522",
+    "66",
+    "6269035",
+    "65",
+    "5653936",
+    "16"
+   ]
+  },
+  {
+   "id": "C41",
+   "text": "The paper's code and data are not released, so its three discoveries cannot be checked outside the institution.",
+   "label": "unrun",
+   "evidence": [
+    "SOURCES.md#The paper",
+    "GAP.md#Reproducible here"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C42",
+   "text": "The paper reports that FRAUDGUESS runs in under 10 minutes on 3.2 million transactions on a stock CPU server.",
+   "label": "unrun",
+   "evidence": [
+    "BASELINE_FIDELITY.md#Reported",
+    "GAP.md#Demonstrated"
+   ],
+   "display_values": [
+    "10",
+    "3.2"
+   ]
+  },
+  {
+   "id": "C43",
+   "text": "Everything here is measured on synthetic transactions with planted bursts, and none of it is a statement about real fraud or the institution's data.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "PROTOCOL.md#Application and publication boundary",
+    "SOURCES.md#Papers read for context"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C44",
+   "text": "gen2Out, the paper's second named method, was not tested, because its code has no license and does not fit the compute budget.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md#Unrun",
+    "SOURCES.md#Code read"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C45",
+   "text": "Isolation Forest ran only at library defaults, and tuned settings, other review budgets and finer clocks were not run.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md#Arms",
+    "FINDINGS.md#Unrun"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C46",
+   "text": "A2, A1's score counted on both sides of the line, never differed from A1 on any of the 6,600 planted card-months, so the line rules cannot separate the side of the line from the line itself.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/a1_vs_a2_structural",
+    "results/extension-validation.json#/checks",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "6,600"
+   ]
+  },
+  {
+   "id": "C47",
+   "text": "On bursts built from the paper's three printed cards and planted into IBM's synthetic transactions, an automatic one-sided reading of the MG-t heatmap placed 63.4% of 6,600 planted card-months in a top-100 list, against 53.9% for Isolation Forest on the paper's four features plus two ratios, and a one-sided path length raised the forest to 66.7%.",
+   "label": "actual local execution; authored diagnostic; separately implemented local validation; clean rerun",
+   "evidence": [
+    "results/extension/run-001/analysis.json#/primary/recall_first_points",
+    "results/extension/run-001/analysis.json#/primary/recall_second_points",
+    "results/extension/run-001/analysis.json#/primary/planted_units",
+    "results/extension/run-001/analysis.json#/secondary/B3 vs B2/recall_first_points",
+    "results/extension/run-001/analysis.json#/settings/k",
+    "results/extension-validation.json#/recomputed",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "63.4%",
+    "6,600",
+    "100",
+    "53.9%",
+    "66.7%"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,692 @@
+{
+ "validator": "validate/validate_extension.py",
+ "validator_sha256": {
+  "validate/validate_extension.py": "c19a7a3a69405040daae1de1565c22436e9182f5bca614f6a4e3a6c2c36c7388",
+  "validate/vlib.py": "a82c399dcc71512d9b8bd9a1a6fcca36b74637d9dfa414ee8ac758e44802a6a6",
+  "validate/templates.json": "ad0a6f7585857181c1b67acab09038bd1cab8ad24c0fd5e505a81bd45d93db1a"
+ },
+ "label": "separately implemented local validation",
+ "independence": "Written from PROTOCOL.md, the raw outputs of stage 9, the paper's Section 3.3 and Figures 1b, 2b, 4b and 5b. It imports no producer module (fgd), and its author never read the code under src/fgd. Before its code was frozen the author had read the README files of src/, scripts/ and tests/ and three sealed orchestration scripts (run_extension_chain.sh, with_receipt.py, check_seal.py), and read the four sealed runners and parts of tests/test_runners.py only after that. The author had also read CONTINUATION.md, which quotes stage 9's headline numbers, so the validation is not blind to them. Separate context, not independent replication.",
+ "inputs": {
+  "results/extension/run-001/replicates.jsonl": "5cc17e553fec59112ceeaa103e6f68d88c01b586717a9bdef3399ada4a792792",
+  "results/extension/run-001/extension.json": "3bfb027f1efcf5f31ebf87cc1e197c3ecd45eb8eea82dcac3bfdf02e43da7417",
+  "results/extension/run-001/analysis.json": "965bb21b27928d71800ea3f9e25516f036a09ed34ea8a7f3bc5620e5f2e464ae",
+  "results/extension/cohort-001/cohort.json": "3d312c5c0af2098d7ebb6d641687e35e15a4f6ce6bd4b9545b8dfabf9f047b12",
+  "work/extension-cohort.npz": "542f241ac503c91eb38af37c2cbccec5c9120502870d745a8a328f95fd15c578",
+  "results/freeze.json": "5b314fbff2db171a21f44f7cf14858639f9e28cbd4be8fba4df194fb474ffab1",
+  "PROTOCOL.md": "16864a853bd2ca39943a64fe80784a97eb48219c8de89abe1d0ed4f584dcefe6",
+  "environment/inputs.json": "3aba6ebb12ae0d6f04894f9b76710688de903533649904b94b49f6edb895ade3",
+  "results/baseline/run-001/dev-slice.json": "511a912e40958e03614dfface95a4be65e715133b848ec422e0d637c09a3fc50",
+  "../../cache/tabformer/transactions.tgz": "e9f589a0958f40d60f81b1a2e8428db86e00c05755caf44fb055827976c0efa2",
+  "results/extension/receipts/build-cohort-001.json.gz": "6fc2bc653318e0d420eae6556b2cad6ffa8e33f31ff1efd5d1bd9fdbde731d31",
+  "results/extension/receipts/extension-001.json.gz": "b79e380b2c4f79fd1d04839d4b918e5bc7cc9fcde841fb9f03f99f9fc013976b",
+  "results/extension/receipts/analysis-001.json.gz": "0739de2bda4db49f66e5d1942fe410cadf15db711d88dfeed4479e8d818335fb"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "stage 9 receipts exited 0",
+   "ok": true,
+   "detail": "5 receipts read; failed: none",
+   "layer": "hash"
+  },
+  {
+   "name": "file hashes match the receipts and records",
+   "ok": true,
+   "detail": "replicates.jsonl 5cc17e553fec; extension.json 3bfb027f1efc; analysis.json 965bb21b2792; cohort.json 3d312c5c0af2; extension-cohort.npz 542f241ac503; mismatched: none",
+   "layer": "hash"
+  },
+  {
+   "name": "archive equals the protocol's pin",
+   "ok": true,
+   "detail": "transactions.tgz sha256 e9f589a0958f40d60f81b1a2e8428db86e00c05755caf44fb055827976c0efa2",
+   "layer": "hash"
+  },
+  {
+   "name": "seal intact and named by every output",
+   "ok": true,
+   "detail": "53 sealed files rehashed, changed: none; freeze.json 5b314fbff2db, PROTOCOL.md 16864a853bd2 in cohort.json, extension.json and analysis.json",
+   "layer": "hash"
+  },
+  {
+   "name": "receipts ran the sealed code",
+   "ok": true,
+   "detail": "39 sealed paths appear in the receipts' code hashes; differing: none",
+   "layer": "hash"
+  },
+  {
+   "name": "cohort arrays hash is the same value in cohort.json and extension.json",
+   "ok": true,
+   "detail": "2f58fef09ce9; its definition lives in producer code, so the value is not recomputed here; the npz file hash above and the archive comparison below stand in for it",
+   "layer": "hash"
+  },
+  {
+   "name": "archive member streamed and hashed",
+   "ok": true,
+   "detail": "card_transaction.v1.csv: 2,354,626,737 bytes, 24,386,900 rows, sha256 68c438319cf2",
+   "layer": "content"
+  },
+  {
+   "name": "split rule recomputed for every user in the archive",
+   "ok": true,
+   "detail": "2,000 users; buckets 20 to 99 give 1,598 cohort users (cohort.json lists 1,598), buckets 0 to 19 give 402 (dev-slice.json lists 402)",
+   "layer": "content"
+  },
+  {
+   "name": "no development user in the cohort or its arrays",
+   "ok": true,
+   "detail": "development users in cohort.json's list: 0; users in the npz: 1,598, equal to the recomputed cohort: True",
+   "layer": "content"
+  },
+  {
+   "name": "cohort arrays equal an independent parse of the archive",
+   "ok": true,
+   "detail": "19,677,620 cohort rows in file order, 11 columns compared value by value (ts_min as minutes since 1970-01-01); differing: none",
+   "layer": "content"
+  },
+  {
+   "name": "development slice row count",
+   "ok": true,
+   "detail": "4,709,280 rows of 402 development users; dev-slice.json says 4,709,280",
+   "layer": "content"
+  },
+  {
+   "name": "cohort.json counts recomputed",
+   "ok": true,
+   "detail": "14 counts, e.g. 19,677,620 rows, 478,382 card-months, 444,821 with at least 10 charges; differing: none",
+   "layer": "content"
+  },
+  {
+   "name": "settings equal PROTOCOL.md",
+   "ok": true,
+   "detail": "extension and analysis settings {'seed': 20261210, 'k': 100, 'per_template': 10, 'replicates': 220, 'all_units_replicates': 60, 'card_day_replicates': 0, 'random_replicates': 40}, decision rule {'margin_points': 5.0, 'discordant_floor': 20, 'alpha': 0.05, 'bootstrap_draws': 10000, 'sign_flips': 100000, 'seed': 20261211}, deviations recorded: none",
+   "layer": "content"
+  },
+  {
+   "name": "extension.json and analysis.json name the same run and cohort",
+   "ok": true,
+   "detail": "units {'card-month': 478382}, cohort summary results/extension/cohort-001/cohort.json, run results/extension/run-001",
+   "layer": "content"
+  },
+  {
+   "name": "schedule equals PROTOCOL.md",
+   "ok": true,
+   "detail": "220 lockstep replicates, the first 60 also on all card-months, then 40 random-timing replicates",
+   "layer": "content"
+  },
+  {
+   "name": "replicates appear once each, in schedule order",
+   "ok": true,
+   "detail": "260 records; first out of place: none",
+   "layer": "content"
+  },
+  {
+   "name": "totals",
+   "ok": true,
+   "detail": "7,800 plants, 320 evaluations, planted units per block {('lockstep', 'n>=10'): 6600, ('lockstep', 'all'): 1800, ('random', 'n>=10'): 1200}",
+   "layer": "content"
+  },
+  {
+   "name": "forest seeds recomputed",
+   "ok": true,
+   "detail": "260 of 260 pass",
+   "layer": "content"
+  },
+  {
+   "name": "plants per replicate and template order",
+   "ok": true,
+   "detail": "260 of 260 pass",
+   "layer": "content"
+  },
+  {
+   "name": "hosts exist with the recorded charge count",
+   "ok": true,
+   "detail": "7,800 of 7,800 pass",
+   "layer": "content"
+  },
+  {
+   "name": "keys, day and month agree",
+   "ok": true,
+   "detail": "7,800 of 7,800 pass",
+   "layer": "content"
+  },
+  {
+   "name": "burst sizes match the templates",
+   "ok": true,
+   "detail": "7,800 of 7,800 pass",
+   "layer": "content"
+  },
+  {
+   "name": "burst times in order and inside the burst's day",
+   "ok": true,
+   "detail": "7,800 of 7,800 pass",
+   "layer": "content"
+  },
+  {
+   "name": "lockstep amounts are printed amounts",
+   "ok": true,
+   "detail": "6,600 of 6,600 pass",
+   "layer": "content"
+  },
+  {
+   "name": "lockstep minute gaps feasible from the printed gaps",
+   "ok": true,
+   "detail": "6,600 of 6,600 pass",
+   "layer": "content"
+  },
+  {
+   "name": "host keys present in the unit table",
+   "ok": true,
+   "detail": "260 of 260 pass",
+   "layer": "content"
+  },
+  {
+   "name": "population sizes",
+   "ok": true,
+   "detail": "320 of 320 pass",
+   "layer": "content"
+  },
+  {
+   "name": "99th percentile of n",
+   "ok": true,
+   "detail": "320 of 320 pass",
+   "layer": "content"
+  },
+  {
+   "name": "planted features rebuilt from host charges and burst rows",
+   "ok": true,
+   "detail": "9,600 of 9,600 pass",
+   "layer": "content"
+  },
+  {
+   "name": "line fits recomputed from all units",
+   "ok": true,
+   "detail": "960 of 960 pass; largest difference 0",
+   "layer": "content"
+  },
+  {
+   "name": "line-arm top 100 recomputed from all units",
+   "ok": true,
+   "detail": "1,600 of 1,600 pass; largest difference 0",
+   "layer": "content"
+  },
+  {
+   "name": "line-arm scores at planted units",
+   "ok": true,
+   "detail": "1,600 of 1,600 pass; largest difference 0",
+   "layer": "content"
+  },
+  {
+   "name": "line-arm rank counts recomputed from all units",
+   "ok": true,
+   "detail": "1,600 of 1,600 pass",
+   "layer": "content"
+  },
+  {
+   "name": "top-100 make-up recomputed",
+   "ok": true,
+   "detail": "1,920 of 1,920 pass; readings: expected 1,917, tie order 3",
+   "layer": "content"
+  },
+  {
+   "name": "forest-arm top lists sorted and consistent",
+   "ok": true,
+   "detail": "960 of 960 pass",
+   "layer": "content"
+  },
+  {
+   "name": "forest-arm plant records agree with the top lists",
+   "ok": true,
+   "detail": "28,800 of 28,800 pass",
+   "layer": "content"
+  },
+  {
+   "name": "top-100 probabilities recomputed",
+   "ok": true,
+   "detail": "2,560 of 2,560 pass; largest difference 0",
+   "layer": "content"
+  },
+  {
+   "name": "Venn marks and labels",
+   "ok": true,
+   "detail": "9,600 of 9,600 pass",
+   "layer": "content"
+  },
+  {
+   "name": "random-timing amounts come from the host's charges",
+   "ok": true,
+   "detail": "1,200 of 1,200 pass",
+   "layer": "content"
+  },
+  {
+   "name": "lockstep T1 amounts drawn from the 14 printed rows",
+   "ok": true,
+   "detail": "145,200 amounts; chi-square p 0.128 against the printed multiplicities; values outside the set: 0",
+   "layer": "content"
+  },
+  {
+   "name": "lockstep T2 amounts drawn from the 14 printed rows",
+   "ok": true,
+   "detail": "143,000 amounts; chi-square p 0.36 against the printed multiplicities; values outside the set: 0",
+   "layer": "content"
+  },
+  {
+   "name": "lockstep T3 amounts drawn from the 14 printed rows",
+   "ok": true,
+   "detail": "35,200 amounts; chi-square p 0.437 against the printed multiplicities; values outside the set: 0",
+   "layer": "content"
+  },
+  {
+   "name": "hosts drawn uniformly from all card-months",
+   "ok": true,
+   "detail": "556 of 7,800 hosts have fewer than 10 charges, against 0.0702 of card-months; binomial p 0.69",
+   "layer": "content"
+  },
+  {
+   "name": "burst start uniform over the starts that keep the burst in its day",
+   "ok": true,
+   "detail": "7,800 bursts; start minute over (1440 minus span) in tenths [736, 754, 770, 803, 803, 791, 823, 776, 753, 791]; chi-square p 0.488. PROTOCOL.md says 'a start second uniform on the day'; no recorded burst crosses midnight",
+   "layer": "content"
+  },
+  {
+   "name": "burst day uniform over the host's month",
+   "ok": true,
+   "detail": "quarters of the month [1957, 2002, 2088, 1753] against [2035.2, 1940.8, 2028.0, 1796.1]; chi-square p 0.0515",
+   "layer": "content"
+  },
+  {
+   "name": "primary endpoint recomputed",
+   "ok": true,
+   "detail": "A1 minus B2 9.4848 points over 220 replicates and 6,600 planted card-months, 95% interval 7.3178 to 11.7879, sign-flip p 1e-05 (0 of 100,000 flips reached it), discordant 1154 (890 A1 only, 264 B2 only), category 'first better'; differing: none",
+   "layer": "content"
+  },
+  {
+   "name": "secondary comparisons recomputed with Holm",
+   "ok": true,
+   "detail": "B3 vs B2 +12.74 (10.82 to 14.88) Holm p 5e-05 first better; A1 vs B3 -3.26 (-4.08 to -2.41) Holm p 5e-05 tie; A3 vs A1 +2.94 (2.49 to 3.41) Holm p 5e-05 tie; B2 vs B1 +53.85 (51.50 to 56.05) Holm p 5e-05 first better; A1 vs B2, all units +44.06 (38.72 to 49.11) Holm p 5e-05 first better; differing: none",
+   "layer": "content"
+  },
+  {
+   "name": "mechanism reading",
+   "ok": true,
+   "detail": "primary 'first better' with S1 'first better' gives 'one-sided reading'; analysis.json says 'one-sided reading'",
+   "layer": "content"
+  },
+  {
+   "name": "A1 against A2",
+   "ok": true,
+   "detail": "0 discordant planted card-months, difference 0.0, p 1.0; differing: none",
+   "layer": "content"
+  },
+  {
+   "name": "card-day blocks empty, as the protocol dropped that window",
+   "ok": true,
+   "detail": "card_day_a1_vs_b2 and the card-day block are null",
+   "layer": "content"
+  },
+  {
+   "name": "sign-flip p does not depend on how the signs are drawn",
+   "ok": true,
+   "detail": "PROTOCOL.md fixes the generator, not the call; flips reaching the observed mean with integers, choice and uniform draws: [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]",
+   "layer": "content"
+  },
+  {
+   "name": "descriptive measures recomputed",
+   "ok": true,
+   "detail": "lockstep, card-month, n>=10: 220 replicates, 6,600 planted; lockstep, card-month, all: 60 replicates, 1,800 planted; random, card-month, n>=10: 40 replicates, 1,200 planted; recall with intervals, recall by template, share below the MG-t line, Venn shares, unit counts, top-100 make-up, CPU and wall-time means; differing: none",
+   "layer": "content"
+  },
+  {
+   "name": "A3 curve plausible against a separate simulation",
+   "ok": true,
+   "detail": "387 values cover n up to 386 (largest planted n 360); largest gap to 2000 simulations per n with another seed is 2.81 standard errors (bound 5)",
+   "layer": "content"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "two replicate lines swapped (reorder)",
+   "rejected": true,
+   "failed_checks": [
+    "replicates appear once each, in schedule order",
+    "primary endpoint recomputed",
+    "secondary comparisons recomputed with Holm",
+    "descriptive measures recomputed"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "two replicates' contents swapped, indices kept (reorder)",
+   "rejected": true,
+   "failed_checks": [
+    "forest seeds recomputed",
+    "secondary comparisons recomputed with Holm",
+    "descriptive measures recomputed"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one A1 score changed by one part in a million (score change)",
+   "rejected": true,
+   "failed_checks": [
+    "line-arm scores at planted units"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one B2 score of a found plant changed by 1e-9 (score change)",
+   "rejected": true,
+   "failed_checks": [
+    "forest-arm plant records agree with the top lists"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one plant dropped from a replicate (membership change)",
+   "rejected": true,
+   "failed_checks": [
+    "totals",
+    "plants per replicate and template order",
+    "line fits recomputed from all units",
+    "line-arm top 100 recomputed from all units",
+    "line-arm rank counts recomputed from all units",
+    "top-100 make-up recomputed",
+    "statistics checks ran"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one host swapped for another card-month of the same month and size (membership change)",
+   "rejected": true,
+   "failed_checks": [
+    "planted features rebuilt from host charges and burst rows",
+    "line fits recomputed from all units",
+    "line-arm top 100 recomputed from all units",
+    "line-arm scores at planted units",
+    "line-arm rank counts recomputed from all units"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one development user put in the cohort list (membership change)",
+   "rejected": true,
+   "failed_checks": [
+    "split rule recomputed for every user in the archive",
+    "no development user in the cohort or its arrays",
+    "cohort.json counts recomputed"
+   ],
+   "inputs_touched": [
+    "cohort"
+   ]
+  },
+  {
+   "name": "one template label flipped from T1 to T2 (label flip)",
+   "rejected": true,
+   "failed_checks": [
+    "plants per replicate and template order",
+    "burst sizes match the templates",
+    "lockstep amounts are printed amounts",
+    "lockstep minute gaps feasible from the printed gaps",
+    "lockstep T2 amounts drawn from the 14 printed rows",
+    "descriptive measures recomputed"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one Venn label removed (label flip)",
+   "rejected": true,
+   "failed_checks": [
+    "Venn marks and labels"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "primary category flipped to tie in analysis.json (label flip)",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed"
+   ],
+   "inputs_touched": [
+    "analysis"
+   ]
+  },
+  {
+   "name": "one top-100 probability changed from 1 to 0",
+   "rejected": true,
+   "failed_checks": [
+    "top-100 probabilities recomputed"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "primary difference in analysis.json shifted by 0.01 points",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed"
+   ],
+   "inputs_touched": [
+    "analysis"
+   ]
+  },
+  {
+   "name": "one burst amount changed to an unprinted value",
+   "rejected": true,
+   "failed_checks": [
+    "lockstep amounts are printed amounts",
+    "planted features rebuilt from host charges and burst rows",
+    "line-arm top 100 recomputed from all units",
+    "line-arm scores at planted units",
+    "line-arm rank counts recomputed from all units",
+    "lockstep T1 amounts drawn from the 14 printed rows"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "one host charge in the cohort arrays changed by one cent",
+   "rejected": true,
+   "failed_checks": [
+    "cohort arrays equal an independent parse of the archive"
+   ],
+   "inputs_touched": [
+    "arrays"
+   ]
+  },
+  {
+   "name": "one recorded MG-t line constant changed by 0.1%",
+   "rejected": true,
+   "failed_checks": [
+    "line fits recomputed from all units",
+    "line-arm top 100 recomputed from all units",
+    "line-arm scores at planted units",
+    "line-arm rank counts recomputed from all units"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  },
+  {
+   "name": "two adjacent B2 top-100 scores swapped (reorder)",
+   "rejected": true,
+   "failed_checks": [
+    "forest-arm top lists sorted and consistent"
+   ],
+   "inputs_touched": [
+    "records"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 9.484848484848484,
+  "primary": {
+   "delta_points": 9.484848484848484,
+   "ci95": [
+    7.31780303030303,
+    11.787878787878787
+   ],
+   "p_sign_flip": 9.99990000099999e-06,
+   "flips_at_least_observed": 0,
+   "replicates": 220,
+   "planted_units": 6600,
+   "recall_first_points": 63.39393939393939,
+   "recall_second_points": 53.9090909090909,
+   "sd_replicate_means_points": 17.17009165423374,
+   "discordant": 1154,
+   "only_first": 890,
+   "only_second": 264,
+   "p_mcnemar_exact": 1.0863771263442286e-79,
+   "category": "first better"
+  },
+  "secondary": {
+   "B3 vs B2": {
+    "delta_points": 12.74242424242424,
+    "ci95": [
+     10.81780303030303,
+     14.878787878787879
+    ],
+    "p_sign_flip": 9.99990000099999e-06,
+    "flips_at_least_observed": 0,
+    "replicates": 220,
+    "planted_units": 6600,
+    "recall_first_points": 66.65151515151514,
+    "recall_second_points": 53.9090909090909,
+    "sd_replicate_means_points": 15.425779097435562,
+    "discordant": 841,
+    "only_first": 841,
+    "only_second": 0,
+    "p_mcnemar_exact": 1.3639663065038175e-253,
+    "p_holm": 4.9999500004999955e-05,
+    "category": "first better"
+   },
+   "A1 vs B3": {
+    "delta_points": -3.2575757575757573,
+    "ci95": [
+     -4.075757575757575,
+     -2.409090909090909
+    ],
+    "p_sign_flip": 9.99990000099999e-06,
+    "flips_at_least_observed": 0,
+    "replicates": 220,
+    "planted_units": 6600,
+    "recall_first_points": 63.39393939393939,
+    "recall_second_points": 66.65151515151514,
+    "sd_replicate_means_points": 6.398274610604997,
+    "discordant": 679,
+    "only_first": 232,
+    "only_second": 447,
+    "p_mcnemar_exact": 1.2105890653762203e-16,
+    "p_holm": 4.9999500004999955e-05,
+    "category": "tie"
+   },
+   "A3 vs A1": {
+    "delta_points": 2.941919191919192,
+    "ci95": [
+     2.4873106060606056,
+     3.409090909090909
+    ],
+    "p_sign_flip": 9.99990000099999e-06,
+    "flips_at_least_observed": 0,
+    "replicates": 220,
+    "planted_units": 6600,
+    "recall_first_points": 66.33585858585857,
+    "recall_second_points": 63.39393939393939,
+    "sd_replicate_means_points": 3.568524091251682,
+    "discordant": 313,
+    "only_first": 254,
+    "only_second": 59,
+    "p_mcnemar_exact": 5.619101129807653e-30,
+    "p_holm": 4.9999500004999955e-05,
+    "category": "tie"
+   },
+   "B2 vs B1": {
+    "delta_points": 53.84848484848484,
+    "ci95": [
+     51.5,
+     56.04545454545454
+    ],
+    "p_sign_flip": 9.99990000099999e-06,
+    "flips_at_least_observed": 0,
+    "replicates": 220,
+    "planted_units": 6600,
+    "recall_first_points": 53.9090909090909,
+    "recall_second_points": 0.06060606060606061,
+    "sd_replicate_means_points": 17.35525112116543,
+    "discordant": 3556,
+    "only_first": 3555,
+    "only_second": 1,
+    "p_mcnemar_exact": 0.0,
+    "p_holm": 4.9999500004999955e-05,
+    "category": "first better"
+   },
+   "A1 vs B2, all units": {
+    "delta_points": 44.05555555555555,
+    "ci95": [
+     38.722222222222214,
+     49.11111111111111
+    ],
+    "p_sign_flip": 9.99990000099999e-06,
+    "flips_at_least_observed": 0,
+    "replicates": 60,
+    "planted_units": 1800,
+    "recall_first_points": 57.83333333333333,
+    "recall_second_points": 13.777777777777777,
+    "sd_replicate_means_points": 20.704100112208973,
+    "discordant": 839,
+    "only_first": 816,
+    "only_second": 23,
+    "p_mcnemar_exact": 2.825736926266023e-208,
+    "p_holm": 4.9999500004999955e-05,
+    "category": "first better"
+   }
+  },
+  "mechanism_reading": "one-sided reading"
+ },
+ "tolerances": {
+  "relative, scores and lines": 1e-09,
+  "absolute, points and shares": 1e-09,
+  "absolute, probabilities": 1e-12,
+  "distribution checks, alpha": 1e-06,
+  "counts, categories, ranks, seeds, sign-flip p": "exact"
+ },
+ "corruption_method": "Each corruption changes a deep copy of the parsed inputs. Every content check group that reads a touched input runs again; groups that read none keep their clean result. A corruption counts as rejected when at least one content check fails; the on-disk hash checks are not used for it.",
+ "not_checked": [
+  "Isolation Forest path lengths: B1, B2 and B3 scores are taken as recorded (PROTOCOL.md, Validation scope); only their consistency with the top-100 lists, their probabilities and the statistics built on them are checked, so a changed forest score that stays below the 100th place and leaves its probability at 0 cannot be seen.",
+  "The top-100 make-up of B1, B2 and B3 apart from the planted share, which needs every unit's forest score.",
+  "The cohort arrays' content hash value, whose definition is in producer code; the npz file hash and the archive comparison stand in for it.",
+  "cardhistory.json, outside the validation scope.",
+  "Gap draws of random-timing bursts, which leave no constraint beyond order and the one-day span."
+ ],
+ "environment": {
+  "python": "3.13.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pyarrow": "26.0.1"
+ },
+ "seconds": {
+  "hash layer": 0.3,
+  "archive parse": 11.9,
+  "clock simulation": 5.1,
+  "content checks": 90.4,
+  "corruption tests": 130.5,
+  "total": 239.8
+ }
+}

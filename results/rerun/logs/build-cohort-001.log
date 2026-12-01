@@ -1,0 +1,50 @@
+# build-cohort-001 started 2026-12-01T06:52:20+05:30
+# cmd: environment/.venv/bin/python scripts/build_cohort.py --archive ../../cache/tabformer/transactions.tgz --npz work/rerun-cohort.npz --out results/rerun/cohort-001
+{
+ "sealed": {
+  "seal": "results/freeze.json",
+  "seal_sha256": "5b314fbff2db171a21f44f7cf14858639f9e28cbd4be8fba4df194fb474ffab1",
+  "protocol_sha256": "16864a853bd2ca39943a64fe80784a97eb48219c8de89abe1d0ed4f584dcefe6",
+  "files_checked": 21
+ },
+ "rule": {
+  "salt": "fgd-tabformer-split-v1",
+  "cohort_buckets_of_100": "20 to 99"
+ },
+ "archive_sha256": "e9f589a0958f40d60f81b1a2e8428db86e00c05755caf44fb055827976c0efa2",
+ "member": "card_transaction.v1.csv",
+ "rows_in_file": 24386900,
+ "users_in_file": 2000,
+ "cohort_users": 1598,
+ "dev_users_in_cohort": 0,
+ "cohort_rows": 19677620,
+ "cohort_cards": 4965,
+ "refund_rows": 1029304,
+ "charge_rows": 18648316,
+ "card_months_all_rows": 478382,
+ "card_months_charges": 478382,
+ "card_months_charges_n_ge_10": 444821,
+ "card_days_charges": 9093518,
+ "card_days_charges_n_ge_10": 14428,
+ "max_n": {
+  "card-month": 320,
+  "card-day": 21
+ },
+ "npz": "work/rerun-cohort.npz",
+ "arrays_sha256": "2f58fef09ce9d6adb295f8281a404ca0c5907001a9b7efc1f2c0c63cf91d36ae",
+ "columns": [
+  "amount_cents",
+  "card",
+  "day",
+  "line",
+  "mcc",
+  "merchant",
+  "minute",
+  "month",
+  "ts_min",
+  "user",
+  "year"
+ ],
+ "parse_seconds": 79.6
+}
+# exit 0 at 2026-12-01T06:56:16+05:30

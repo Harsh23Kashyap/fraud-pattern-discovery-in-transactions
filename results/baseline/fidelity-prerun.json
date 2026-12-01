@@ -1,0 +1,8 @@
+{
+ "file": "BASELINE_FIDELITY.md",
+ "recorded_at": "2026-12-01T00:55:22+05:30",
+ "prefix_through_verdict_heading_sha256": "93b1d6292806fde2e6efdedcb5c7c88ee049a0eb3844cd2ba7ea90eb9714a26a",
+ "prefix_bytes": 7945,
+ "whole_file_sha256_at_record": "69baec5ea84e5adb2a5ffcc06e4ff4ade878e62f3c1e936859801618d94672f7",
+ "note": "Written before any baseline run. After the runs only text after the Verdict heading may change; recompute the prefix hash to check."
+}

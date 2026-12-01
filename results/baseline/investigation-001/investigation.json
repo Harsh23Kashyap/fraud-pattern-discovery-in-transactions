@@ -1,0 +1,1582 @@
+{
+ "budget": 23,
+ "seed": 20261203,
+ "run_time": {
+  "sizes": [
+   200000,
+   400000,
+   800000,
+   1600000,
+   3200000,
+   4400000
+  ],
+  "parts": {
+   "keys": {
+    "cpu_min_s": [
+     0.000536000000000092,
+     0.0010569999999994195,
+     0.002126999999999768,
+     0.004277999999999338,
+     0.008529999999993265,
+     0.011778999999989992
+    ],
+    "slope_0.4M_to_3.2M": 1.004582754367221,
+    "slope_all_sizes": 1.001049380087454
+   },
+   "sort_rows": {
+    "cpu_min_s": [
+     0.03984399999999999,
+     0.09995699999999985,
+     0.28446399999999983,
+     0.6563799999999986,
+     2.9611989999999935,
+     4.116821000000016
+    ],
+    "slope_0.4M_to_3.2M": 1.587247529584248,
+    "slope_all_sizes": 1.5257885653675285
+   },
+   "gaps_amounts_median": {
+    "cpu_min_s": [
+     0.07984499999999972,
+     0.18320299999999978,
+     0.4633320000000012,
+     1.2932800000000029,
+     1.7019460000000066,
+     4.898943999999972
+    ],
+    "slope_0.4M_to_3.2M": 1.1127927117579577,
+    "slope_all_sizes": 1.252104560445473
+   },
+   "cells": {
+    "cpu_min_s": [
+     0.004026999999999781,
+     0.009901999999999411,
+     0.022487999999999175,
+     0.04633799999999866,
+     0.1049329999999884,
+     0.149550999999974
+    ],
+    "slope_0.4M_to_3.2M": 1.1259854511473724,
+    "slope_all_sizes": 1.1568354007802097
+   },
+   "whole_step": {
+    "cpu_min_s": [
+     0.3691819999999999,
+     0.8748560000000003,
+     2.0408919999999995,
+     5.433085999999989,
+     15.705024999999978,
+     28.22291899999999
+    ],
+    "slope_0.4M_to_3.2M": 1.391068261860844,
+    "slope_all_sizes": 1.3928474000334565
+   },
+   "numpy_argsort_random": {
+    "cpu_min_s": [
+     0.01936300000000024,
+     0.045827999999998426,
+     0.1073859999999982,
+     0.23460000000000036,
+     0.7972050000000195,
+     1.340861000000018
+    ],
+    "slope_0.4M_to_3.2M": 1.3489345676374407,
+    "slope_all_sizes": 1.3574527737164925
+   },
+   "numpy_lexsort_random_pair": {
+    "cpu_min_s": [
+     0.04566099999999995,
+     0.11053000000000068,
+     0.2553280000000022,
+     0.8507390000000044,
+     2.7246889999999837,
+     4.173062000000016
+    ],
+    "slope_0.4M_to_3.2M": 1.5607109829296968,
+    "slope_all_sizes": 1.4895911853546742
+   }
+  }
+ },
+ "clock": [
+  {
+   "n": 10,
+   "simulated_median_ratio": {
+    "uniform": 1.0,
+    "slice time of day": 1.0
+   },
+   "slice_units": 5666,
+   "slice_median_ratio": 1.0
+  },
+  {
+   "n": 20,
+   "simulated_median_ratio": {
+    "uniform": 1.0,
+    "slice time of day": 1.0
+   },
+   "slice_units": 11517,
+   "slice_median_ratio": 1.0
+  },
+  {
+   "n": 40,
+   "simulated_median_ratio": {
+    "uniform": 1.0,
+    "slice time of day": 1.0
+   },
+   "slice_units": 12848,
+   "slice_median_ratio": 1.0
+  },
+  {
+   "n": 80,
+   "simulated_median_ratio": {
+    "uniform": 0.9620253164556962,
+    "slice time of day": 0.9620253164556962
+   },
+   "slice_units": 6945,
+   "slice_median_ratio": 0.9473684210526315
+  },
+  {
+   "n": 120,
+   "simulated_median_ratio": {
+    "uniform": 0.9243697478991597,
+    "slice time of day": 0.9159663865546218
+   },
+   "slice_units": 2071,
+   "slice_median_ratio": 0.8983050847457628
+  },
+  {
+   "n": 160,
+   "simulated_median_ratio": {
+    "uniform": 0.8679245283018868,
+    "slice time of day": 0.8553459119496856
+   },
+   "slice_units": 945,
+   "slice_median_ratio": 0.8402777777777778
+  },
+  {
+   "n": 240,
+   "simulated_median_ratio": {
+    "uniform": 0.7489539748953975,
+    "slice time of day": 0.7238493723849372
+   },
+   "slice_units": 141,
+   "slice_median_ratio": 0.6546184738955824
+  },
+  {
+   "n": 320,
+   "simulated_median_ratio": {
+    "uniform": 0.6206896551724138,
+    "slice time of day": 0.5924764890282131
+   },
+   "slice_units": 52,
+   "slice_median_ratio": 0.5602305701513607
+  },
+  {
+   "n": 400,
+   "simulated_median_ratio": {
+    "uniform": 0.5112781954887218,
+    "slice time of day": 0.48872180451127817
+   },
+   "slice_units": 0,
+   "slice_median_ratio": null
+  }
+ ],
+ "marking": {
+  "as in the baseline": {
+   "T1": {
+    "card-month": {
+     "share_paper_label": 0.75,
+     "share_marked": {
+      "MG-t": 0.75,
+      "MG-$": 0.96,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 1.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.0
+     }
+    }
+   },
+   "T2": {
+    "card-month": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 0.86,
+      "MG-$": 0.96,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.0
+     }
+    }
+   },
+   "T3": {
+    "card-month": {
+     "share_paper_label": 0.05,
+     "share_marked": {
+      "MG-t": 0.05,
+      "MG-$": 0.0,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.0
+     }
+    }
+   }
+  },
+  "Small-$ marked only among units with n >= 10": {
+   "T1": {
+    "card-month": {
+     "share_paper_label": 0.75,
+     "share_marked": {
+      "MG-t": 0.75,
+      "MG-$": 0.96,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 1.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 1.0
+     }
+    }
+   },
+   "T2": {
+    "card-month": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 0.86,
+      "MG-$": 0.96,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 1.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 1.0
+     }
+    }
+   },
+   "T3": {
+    "card-month": {
+     "share_paper_label": 0.05,
+     "share_marked": {
+      "MG-t": 0.05,
+      "MG-$": 0.0,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.38
+     }
+    }
+   }
+  },
+  "amounts use each printed value once first": {
+   "T1": {
+    "card-month": {
+     "share_paper_label": 0.75,
+     "share_marked": {
+      "MG-t": 0.75,
+      "MG-$": 0.96,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 1.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.0
+     }
+    }
+   },
+   "T2": {
+    "card-month": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 0.82,
+      "MG-$": 0.89,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.0
+     }
+    }
+   },
+   "T3": {
+    "card-month": {
+     "share_paper_label": 0.02,
+     "share_marked": {
+      "MG-t": 0.02,
+      "MG-$": 0.0,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.0
+     }
+    }
+   }
+  },
+  "both changes": {
+   "T1": {
+    "card-month": {
+     "share_paper_label": 0.75,
+     "share_marked": {
+      "MG-t": 0.75,
+      "MG-$": 0.96,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 1.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 1.0
+     }
+    }
+   },
+   "T2": {
+    "card-month": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 0.82,
+      "MG-$": 0.89,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 1.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 1.0
+     }
+    }
+   },
+   "T3": {
+    "card-month": {
+     "share_paper_label": 0.02,
+     "share_marked": {
+      "MG-t": 0.02,
+      "MG-$": 0.0,
+      "Small-$": 0.0
+     }
+    },
+    "card-day": {
+     "share_paper_label": 0.0,
+     "share_marked": {
+      "MG-t": 1.0,
+      "MG-$": 1.0,
+      "Small-$": 0.32
+     }
+    }
+   }
+  }
+ },
+ "arm_tops": {
+  "card-month": {
+   "matches_recorded_replicate_0": true,
+   "n_p99": 150.0,
+   "arms": {
+    "A1": {
+     "planted_in_top": 5,
+     "natural_units": [
+      {
+       "n": 357,
+       "dg": 174,
+       "da": 286,
+       "median": 62.0
+      },
+      {
+       "n": 355,
+       "dg": 175,
+       "da": 286,
+       "median": 61.53
+      },
+      {
+       "n": 351,
+       "dg": 175,
+       "da": 288,
+       "median": 64.0
+      },
+      {
+       "n": 330,
+       "dg": 170,
+       "da": 265,
+       "median": 60.555
+      },
+      {
+       "n": 316,
+       "dg": 163,
+       "da": 257,
+       "median": 63.0
+      },
+      {
+       "n": 324,
+       "dg": 168,
+       "da": 268,
+       "median": 60.0
+      },
+      {
+       "n": 309,
+       "dg": 160,
+       "da": 248,
+       "median": 62.0
+      },
+      {
+       "n": 310,
+       "dg": 161,
+       "da": 253,
+       "median": 62.47
+      },
+      {
+       "n": 319,
+       "dg": 168,
+       "da": 260,
+       "median": 60.18
+      },
+      {
+       "n": 320,
+       "dg": 169,
+       "da": 259,
+       "median": 62.06
+      },
+      {
+       "n": 323,
+       "dg": 171,
+       "da": 257,
+       "median": 60.0
+      },
+      {
+       "n": 329,
+       "dg": 175,
+       "da": 264,
+       "median": 61.0
+      },
+      {
+       "n": 304,
+       "dg": 161,
+       "da": 247,
+       "median": 60.82
+      },
+      {
+       "n": 298,
+       "dg": 158,
+       "da": 245,
+       "median": 61.895
+      },
+      {
+       "n": 296,
+       "dg": 158,
+       "da": 244,
+       "median": 62.975
+      },
+      {
+       "n": 326,
+       "dg": 176,
+       "da": 261,
+       "median": 58.62
+      },
+      {
+       "n": 288,
+       "dg": 155,
+       "da": 233,
+       "median": 57.075
+      },
+      {
+       "n": 310,
+       "dg": 168,
+       "da": 255,
+       "median": 62.01
+      }
+     ],
+     "natural_n_median": 319.5,
+     "natural_median_amount_median": 61.712500000000006,
+     "natural_share_n_ge_p99": 1.0,
+     "natural_share_n_le_3": 0.0
+    },
+    "A2": {
+     "planted_in_top": 5,
+     "natural_units": [
+      {
+       "n": 357,
+       "dg": 174,
+       "da": 286,
+       "median": 62.0
+      },
+      {
+       "n": 355,
+       "dg": 175,
+       "da": 286,
+       "median": 61.53
+      },
+      {
+       "n": 351,
+       "dg": 175,
+       "da": 288,
+       "median": 64.0
+      },
+      {
+       "n": 330,
+       "dg": 170,
+       "da": 265,
+       "median": 60.555
+      },
+      {
+       "n": 316,
+       "dg": 163,
+       "da": 257,
+       "median": 63.0
+      },
+      {
+       "n": 324,
+       "dg": 168,
+       "da": 268,
+       "median": 60.0
+      },
+      {
+       "n": 309,
+       "dg": 160,
+       "da": 248,
+       "median": 62.0
+      },
+      {
+       "n": 310,
+       "dg": 161,
+       "da": 253,
+       "median": 62.47
+      },
+      {
+       "n": 319,
+       "dg": 168,
+       "da": 260,
+       "median": 60.18
+      },
+      {
+       "n": 320,
+       "dg": 169,
+       "da": 259,
+       "median": 62.06
+      },
+      {
+       "n": 323,
+       "dg": 171,
+       "da": 257,
+       "median": 60.0
+      },
+      {
+       "n": 329,
+       "dg": 175,
+       "da": 264,
+       "median": 61.0
+      },
+      {
+       "n": 304,
+       "dg": 161,
+       "da": 247,
+       "median": 60.82
+      },
+      {
+       "n": 298,
+       "dg": 158,
+       "da": 245,
+       "median": 61.895
+      },
+      {
+       "n": 296,
+       "dg": 158,
+       "da": 244,
+       "median": 62.975
+      },
+      {
+       "n": 326,
+       "dg": 176,
+       "da": 261,
+       "median": 58.62
+      },
+      {
+       "n": 288,
+       "dg": 155,
+       "da": 233,
+       "median": 57.075
+      },
+      {
+       "n": 310,
+       "dg": 168,
+       "da": 255,
+       "median": 62.01
+      }
+     ],
+     "natural_n_median": 319.5,
+     "natural_median_amount_median": 61.712500000000006,
+     "natural_share_n_ge_p99": 1.0,
+     "natural_share_n_le_3": 0.0
+    },
+    "B1": {
+     "planted_in_top": 0,
+     "natural_units": [
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.11
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.15
+      },
+      {
+       "n": 1,
+       "dg": 0,
+       "da": 1,
+       "median": 0.11
+      }
+     ],
+     "natural_n_median": 1.0,
+     "natural_median_amount_median": 0.0,
+     "natural_share_n_ge_p99": 0.0,
+     "natural_share_n_le_3": 1.0
+    },
+    "B2": {
+     "planted_in_top": 6,
+     "natural_units": [
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 0.545
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 0.685
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 0.715
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 0.795
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 0.8
+      },
+      {
+       "n": 3,
+       "dg": 2,
+       "da": 2,
+       "median": 80.0
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 1.645
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 2.645
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 3.175
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 814.425
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 640.5
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 1017.685
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 898.345
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 695.33
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 815.41
+      },
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 2,
+       "median": 595.56
+      }
+     ],
+     "natural_n_median": 2.0,
+     "natural_median_amount_median": 3.175,
+     "natural_share_n_ge_p99": 0.0,
+     "natural_share_n_le_3": 1.0
+    },
+    "B3": {
+     "planted_in_top": 6,
+     "natural_units": [
+      {
+       "n": 2,
+       "dg": 1,
+       "da": 1,
+       "median": 0.0
+      },
+      {
+       "n": 3,
+       "dg": 2,
+       "da": 2,
+       "median": 80.0
+      },
+      {
+       "n": 329,
+       "dg": 175,
+       "da": 264,
+       "median": 61.0
+      },
+      {
+       "n": 3,
+       "dg": 2,
+       "da": 2,
+       "median": 18.7
+      },
+      {
+       "n": 309,
+       "dg": 160,
+       "da": 248,
+       "median": 62.0
+      },
+      {
+       "n": 357,
+       "dg": 174,
+       "da": 286,
+       "median": 62.0
+      },
+      {
+       "n": 330,
+       "dg": 170,
+       "da": 265,
+       "median": 60.555
+      },
+      {
+       "n": 355,
+       "dg": 175,
+       "da": 286,
+       "median": 61.53
+      },
+      {
+       "n": 323,
+       "dg": 171,
+       "da": 257,
+       "median": 60.0
+      },
+      {
+       "n": 351,
+       "dg": 175,
+       "da": 288,
+       "median": 64.0
+      },
+      {
+       "n": 316,
+       "dg": 163,
+       "da": 257,
+       "median": 63.0
+      },
+      {
+       "n": 310,
+       "dg": 161,
+       "da": 253,
+       "median": 62.47
+      },
+      {
+       "n": 319,
+       "dg": 168,
+       "da": 260,
+       "median": 60.18
+      },
+      {
+       "n": 320,
+       "dg": 169,
+       "da": 259,
+       "median": 62.06
+      },
+      {
+       "n": 304,
+       "dg": 161,
+       "da": 247,
+       "median": 60.82
+      },
+      {
+       "n": 326,
+       "dg": 176,
+       "da": 261,
+       "median": 58.62
+      },
+      {
+       "n": 298,
+       "dg": 158,
+       "da": 245,
+       "median": 61.895
+      }
+     ],
+     "natural_n_median": 319.0,
+     "natural_median_amount_median": 61.53,
+     "natural_share_n_ge_p99": 0.8235294117647058,
+     "natural_share_n_le_3": 0.17647058823529413
+    }
+   }
+  },
+  "card-day": {
+   "matches_recorded_replicate_0": true,
+   "n_p99": 7.0,
+   "arms": {
+    "A1": {
+     "planted_in_top": 9,
+     "natural_units": [
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 52.63
+      },
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 68.92
+      },
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 42.705
+      },
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 51.41
+      },
+      {
+       "n": 7,
+       "dg": 3,
+       "da": 7,
+       "median": 63.0
+      },
+      {
+       "n": 16,
+       "dg": 10,
+       "da": 16,
+       "median": 76.845
+      },
+      {
+       "n": 8,
+       "dg": 4,
+       "da": 8,
+       "median": 58.91
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 62.17
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 64.66
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 66.0
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 99.0
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 5,
+       "median": 27.39
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 3,
+       "median": 14.04
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 70.77
+      }
+     ],
+     "natural_n_median": 5.0,
+     "natural_median_amount_median": 62.585,
+     "natural_share_n_ge_p99": 0.21428571428571427,
+     "natural_share_n_le_3": 0.0
+    },
+    "A2": {
+     "planted_in_top": 9,
+     "natural_units": [
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 52.63
+      },
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 68.92
+      },
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 42.705
+      },
+      {
+       "n": 4,
+       "dg": 1,
+       "da": 3,
+       "median": 51.41
+      },
+      {
+       "n": 7,
+       "dg": 3,
+       "da": 7,
+       "median": 63.0
+      },
+      {
+       "n": 16,
+       "dg": 10,
+       "da": 16,
+       "median": 76.845
+      },
+      {
+       "n": 8,
+       "dg": 4,
+       "da": 8,
+       "median": 58.91
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 62.17
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 64.66
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 66.0
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 99.0
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 5,
+       "median": 27.39
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 3,
+       "median": 14.04
+      },
+      {
+       "n": 5,
+       "dg": 2,
+       "da": 4,
+       "median": 70.77
+      }
+     ],
+     "natural_n_median": 5.0,
+     "natural_median_amount_median": 62.585,
+     "natural_share_n_ge_p99": 0.21428571428571427,
+     "natural_share_n_le_3": 0.0
+    },
+    "B1": {
+     "planted_in_top": 0,
+     "natural_units": [
+      {
+       "n": 14,
+       "dg": 12,
+       "da": 14,
+       "median": 2.23
+      },
+      {
+       "n": 12,
+       "dg": 10,
+       "da": 12,
+       "median": 149.75
+      },
+      {
+       "n": 9,
+       "dg": 8,
+       "da": 9,
+       "median": 0.47
+      },
+      {
+       "n": 14,
+       "dg": 12,
+       "da": 14,
+       "median": 95.89
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 12,
+       "median": 3.72
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 2.54
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 12,
+       "median": 7.365
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 12,
+       "median": 7.385
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 2.19
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 1.92
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 1.97
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 12,
+       "median": 112.54
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 3.53
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 3.44
+      },
+      {
+       "n": 12,
+       "dg": 10,
+       "da": 12,
+       "median": 8.985
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 8.02
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 11,
+       "median": 2.54
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 11,
+       "median": 2.61
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 7.41
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 6.92
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 126.0
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 11,
+       "median": 99.73
+      },
+      {
+       "n": 16,
+       "dg": 14,
+       "da": 16,
+       "median": 85.255
+      }
+     ],
+     "natural_n_median": 11.0,
+     "natural_median_amount_median": 6.92,
+     "natural_share_n_ge_p99": 1.0,
+     "natural_share_n_le_3": 0.0
+    },
+    "B2": {
+     "planted_in_top": 3,
+     "natural_units": [
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 10,
+       "median": 1.93
+      },
+      {
+       "n": 15,
+       "dg": 13,
+       "da": 13,
+       "median": 74.65
+      },
+      {
+       "n": 10,
+       "dg": 8,
+       "da": 9,
+       "median": 2.24
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 10,
+       "median": 60.52
+      },
+      {
+       "n": 15,
+       "dg": 13,
+       "da": 13,
+       "median": 56.65
+      },
+      {
+       "n": 13,
+       "dg": 12,
+       "da": 11,
+       "median": 54.0
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 11,
+       "median": 78.0
+      },
+      {
+       "n": 16,
+       "dg": 14,
+       "da": 14,
+       "median": 52.26
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 9,
+       "median": 62.0
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 9,
+       "median": 60.0
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 9,
+       "median": 58.0
+      },
+      {
+       "n": 16,
+       "dg": 15,
+       "da": 14,
+       "median": 45.22
+      },
+      {
+       "n": 12,
+       "dg": 11,
+       "da": 11,
+       "median": 70.65
+      },
+      {
+       "n": 16,
+       "dg": 13,
+       "da": 13,
+       "median": 48.39
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 10,
+       "median": 78.0
+      },
+      {
+       "n": 11,
+       "dg": 10,
+       "da": 10,
+       "median": 86.51
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 11,
+       "median": 2.54
+      },
+      {
+       "n": 14,
+       "dg": 12,
+       "da": 14,
+       "median": 2.23
+      },
+      {
+       "n": 10,
+       "dg": 9,
+       "da": 9,
+       "median": 3.485
+      },
+      {
+       "n": 9,
+       "dg": 8,
+       "da": 8,
+       "median": 2.12
+      }
+     ],
+     "natural_n_median": 11.5,
+     "natural_median_amount_median": 55.325,
+     "natural_share_n_ge_p99": 1.0,
+     "natural_share_n_le_3": 0.0
+    },
+    "B3": {
+     "planted_in_top": 9,
+     "natural_units": [
+      {
+       "n": 15,
+       "dg": 12,
+       "da": 12,
+       "median": 67.26
+      },
+      {
+       "n": 16,
+       "dg": 13,
+       "da": 13,
+       "median": 48.39
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 10,
+       "median": 1.93
+      },
+      {
+       "n": 16,
+       "dg": 12,
+       "da": 14,
+       "median": 74.98
+      },
+      {
+       "n": 16,
+       "dg": 11,
+       "da": 14,
+       "median": 66.335
+      },
+      {
+       "n": 14,
+       "dg": 10,
+       "da": 12,
+       "median": 49.47
+      },
+      {
+       "n": 17,
+       "dg": 13,
+       "da": 15,
+       "median": 56.69
+      },
+      {
+       "n": 10,
+       "dg": 8,
+       "da": 9,
+       "median": 2.24
+      },
+      {
+       "n": 12,
+       "dg": 10,
+       "da": 10,
+       "median": 56.97
+      },
+      {
+       "n": 15,
+       "dg": 13,
+       "da": 13,
+       "median": 74.65
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 9,
+       "median": 74.19
+      },
+      {
+       "n": 15,
+       "dg": 13,
+       "da": 13,
+       "median": 56.65
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 9,
+       "median": 55.33
+      },
+      {
+       "n": 11,
+       "dg": 9,
+       "da": 8,
+       "median": 44.09
+      }
+     ],
+     "natural_n_median": 14.5,
+     "natural_median_amount_median": 56.67,
+     "natural_share_n_ge_p99": 1.0,
+     "natural_share_n_le_3": 0.0
+    }
+   }
+  }
+ },
+ "seconds": 530.3
+}

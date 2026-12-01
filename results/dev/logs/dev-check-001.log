@@ -1,0 +1,35 @@
+# dev-check-001 started 2026-12-01T01:26:04+05:30
+# cmd: environment/.venv/bin/python scripts/run_dev_check.py --npz work/dev_slice.npz --summary results/baseline/run-001/dev-slice.json --out results/dev/run-001 --replicates 20 --per-template 3 --seed 20261202
+replicate 0 done at 64.3 s
+replicate 1 done at 98.6 s
+replicate 2 done at 128.6 s
+replicate 3 done at 159.0 s
+replicate 4 done at 178.5 s
+replicate 5 done at 197.8 s
+replicate 6 done at 217.3 s
+replicate 7 done at 236.7 s
+replicate 8 done at 256.2 s
+replicate 9 done at 275.5 s
+replicate 10 done at 294.8 s
+replicate 11 done at 314.2 s
+replicate 12 done at 333.7 s
+replicate 13 done at 353.0 s
+replicate 14 done at 372.0 s
+replicate 15 done at 391.3 s
+replicate 16 done at 410.8 s
+replicate 17 done at 430.1 s
+replicate 18 done at 449.5 s
+replicate 19 done at 468.9 s
+card-month recall at 23 {"A1": 0.533, "A2": 0.533, "B1": 0.0, "B2": 0.117, "B3": 0.689}
+  [ok] no ceiling: not every arm finds at least 95% of planted units
+  [ok] no floor: at least one arm finds 5% or more
+  [ok] A1 and B2 disagree on enough units: projected discordant pairs at 900 planted units at least 20
+  [ok] planted units sit below the MG-t line (top-left) in at least 90% of cases
+  [ok] paper's ordering under A1: T1 and T2 recalled at least as often as T3
+card-day recall at 23 {"A1": 1.0, "A2": 1.0, "B1": 0.039, "B2": 0.589, "B3": 0.889}
+  [ok] no ceiling: not every arm finds at least 95% of planted units
+  [ok] no floor: at least one arm finds 5% or more
+  [ok] A1 and B2 disagree on enough units: projected discordant pairs at 900 planted units at least 20
+  [ok] planted units sit below the MG-t line (top-left) in at least 90% of cases
+  [ok] paper's ordering under A1: T1 and T2 recalled at least as often as T3
+# exit 0 at 2026-12-01T01:33:56+05:30

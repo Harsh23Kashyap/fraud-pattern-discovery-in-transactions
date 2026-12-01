@@ -1,0 +1,177 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh venv, caches disabled: environment/.venv was moved aside and rebuilt from environment/uv.lock with UV_NO_CACHE=1 uv sync --frozen (every wheel downloaded again, no uv cache); the bytecode caches under src/fgd and the matplotlib cache folder were moved aside; the cohort arrays were rebuilt from the archive into work/rerun-cohort.npz; the chain ran in the package sandbox with PYTHONDONTWRITEBYTECODE=1 and pytest's cache provider off",
+ "commands": [
+  {
+   "step": "manifest of the first run environment",
+   "cmd": "python3 validate/env_manifest.py environment/.venv results/rerun-environment/venv-first-run.json",
+   "cwd": "package root",
+   "exit": 0,
+   "started": "2026-12-01T05:45:00+0530",
+   "ended": "2026-12-01T05:45:05+0530"
+  },
+  {
+   "step": "move the first environment and the caches aside",
+   "cmd": "mv environment/.venv work/rerun-setup/venv-first-run && mv src/fgd/__pycache__ work/rerun-setup/fgd-pycache-first-run && mv work/mplconfig work/rerun-setup/mplconfig-first-run",
+   "cwd": "package root",
+   "exit": 0,
+   "started": "2026-12-01T05:45:16+0530",
+   "ended": "2026-12-01T05:45:16+0530"
+  },
+  {
+   "step": "rebuild environment/.venv from the lock with the uv cache disabled",
+   "cmd": "cd environment && TMPDIR=<package>/work/tmp UV_NO_CACHE=1 uv sync --frozen",
+   "cwd": "environment",
+   "uv": "uv 0.11.31 (Homebrew 2026-07-22 aarch64-apple-darwin)",
+   "log": "results/rerun-environment/uv-sync.log",
+   "exit": 0,
+   "started": "2026-12-01T05:45:27+0530",
+   "ended": "2026-12-01T05:45:41+0530"
+  },
+  {
+   "step": "manifest of the rebuilt environment",
+   "cmd": "python3 validate/env_manifest.py environment/.venv results/rerun-environment/venv-fresh.json",
+   "cwd": "package root",
+   "exit": 0,
+   "started": "2026-12-01T05:45:53+0530",
+   "ended": "2026-12-01T05:45:56+0530"
+  },
+  {
+   "step": "versions in the rebuilt environment",
+   "cmd": "PYTHONDONTWRITEBYTECODE=1 environment/.venv/bin/python -c \"import sys, numpy, scipy, sklearn, pyarrow, matplotlib, pytest; print(versions)\"",
+   "cwd": "package root",
+   "output": "3.13.14 2.5.5 1.18.1 1.9.1 26.0.1 3.11.2 9.2.0",
+   "exit": 0,
+   "started": "2026-12-01T05:46:06+0530",
+   "ended": "2026-12-01T05:46:29+0530"
+  },
+  {
+   "step": "rename the moved environment so that folder scans skip it",
+   "cmd": "mv work/rerun-setup/venv-first-run work/rerun-setup/first-run/.venv",
+   "cwd": "package root",
+   "exit": 0
+  },
+  {
+   "step": "first request for the rerun chain, cancelled while it waited in the heavy queue's flock; no step ran",
+   "cmd": "cd toolkit && PYTHONDONTWRITEBYTECODE=1 python3 -m prt heavy -- /bin/bash ../projects/fraud-pattern-discovery-in-transactions/scripts/run_extension_chain.sh 001 rerun",
+   "cwd": "toolkit",
+   "exit": 143,
+   "started": "2026-12-01T05:47:01+0530",
+   "ended": "2026-12-01T06:51:05+0530",
+   "log": "results/chain/rerun-001.log"
+  },
+  {
+   "step": "clean rerun chain: seal check, tests, cohort build, 260 replicates, analysis, CardHistory-Fraud, seal check",
+   "cmd": "cd toolkit && PYTHONDONTWRITEBYTECODE=1 python3 -m prt heavy -- /bin/bash ../projects/fraud-pattern-discovery-in-transactions/scripts/run_extension_chain.sh 001 rerun",
+   "cwd": "toolkit",
+   "exit": 0,
+   "started": "2026-12-01T06:51:16+0530",
+   "ended": "2026-12-01T07:19:46+0530",
+   "log": "results/chain/rerun-001.log"
+  }
+ ],
+ "compared": [
+  "results/rerun/cohort-001/cohort.json against results/extension/cohort-001/cohort.json: 1,633 values, every field except ['cpu_s', 'npz', 'parse_seconds', 'seconds', 'setup_s', 'wall_s']",
+  "results/rerun/run-001/extension.json against results/extension/run-001/extension.json: 1,561 values, every field except ['cohort_summary', 'cpu_s', 'parse_seconds', 'replicates_file', 'replicates_sha256', 'seconds', 'setup_s', 'wall_s']",
+  "results/rerun/run-001/analysis.json against results/extension/run-001/analysis.json: 447 values, every field except ['cpu_s', 'cpu_s_mean', 'parse_seconds', 'replicates_sha256', 'run', 'seconds', 'setup_s', 'wall_s', 'wall_s_per_replicate_mean']",
+  "results/rerun/run-001/cardhistory.json against results/extension/run-001/cardhistory.json: 725 values, every field except ['cpu_s', 'parse_seconds', 'seconds', 'setup_s', 'wall_s']",
+  "results/rerun/run-001/replicates.jsonl against results/extension/run-001/replicates.jsonl: 260 records, 1,456,077 values, every field except ['cpu_s', 'wall_s']",
+  "work/rerun-cohort.npz against work/extension-cohort.npz: 11 arrays of 19,677,620 rows, value by value",
+  "receipts of the five steps: exit codes, the hashes of every code file run and the sandbox profile; pytest's pass and skip counts",
+  "environment/.venv rebuilt against the first run's: 6,854 files by sha256, bytecode caches left out"
+ ],
+ "excluded_fields": [
+  "timings, at any depth: cpu_s, parse_seconds, seconds, setup_s, wall_s",
+  "receipt times and memory",
+  "paths of the rerun's own output files and their sha256: cohort.json npz, extension.json cohort_summary, replicates_file, replicates_sha256, analysis.json replicates_sha256, run",
+  "analysis.json cpu_s_mean and wall_s_per_replicate_mean, which are means of the timings"
+ ],
+ "tolerances": {
+  "this machine, locked versions": "exact in every compared field (PROTOCOL.md, Rerun tolerance)",
+  "categories": "identical"
+ },
+ "matched": true,
+ "differences": [],
+ "values_compared": {
+  "cohort.json": 1633,
+  "extension.json": 1561,
+  "analysis.json": 447,
+  "cardhistory.json": 725,
+  "replicates.jsonl": 1456077
+ },
+ "categories": {
+  "first": {
+   "primary": "first better",
+   "mechanism_reading": "one-sided reading",
+   "B3 vs B2": "first better",
+   "A1 vs B3": "tie",
+   "A3 vs A1": "tie",
+   "B2 vs B1": "first better",
+   "A1 vs B2, all units": "first better"
+  },
+  "rerun": {
+   "primary": "first better",
+   "mechanism_reading": "one-sided reading",
+   "B3 vs B2": "first better",
+   "A1 vs B3": "tie",
+   "A3 vs A1": "tie",
+   "B2 vs B1": "first better",
+   "A1 vs B2, all units": "first better"
+  }
+ },
+ "steps": {
+  "pytest": {
+   "returncode": 0,
+   "seconds": 62.885,
+   "child_max_rss_bytes": 210354176,
+   "first_run_seconds": 15.853,
+   "summary": "49 passed, 1 skipped in 61.52s (0:01:01)"
+  },
+  "build-cohort": {
+   "returncode": 0,
+   "seconds": 235.966,
+   "child_max_rss_bytes": 6810337280,
+   "first_run_seconds": 145.411
+  },
+  "extension": {
+   "returncode": 0,
+   "seconds": 1302.39,
+   "child_max_rss_bytes": 6886293504,
+   "first_run_seconds": 1092.337
+  },
+  "analysis": {
+   "returncode": 0,
+   "seconds": 3.842,
+   "child_max_rss_bytes": 288636928,
+   "first_run_seconds": 2.758
+  },
+  "cardhistory": {
+   "returncode": 0,
+   "seconds": 103.123,
+   "child_max_rss_bytes": 4638097408,
+   "first_run_seconds": 192.724
+  }
+ },
+ "environment_check": {
+  "files_first_run": 7889,
+  "files_fresh": 6854,
+  "bytecode_files_first_run": 1035,
+  "bytecode_files_fresh": 0,
+  "differing_files_outside_bytecode": []
+ },
+ "seal_checks_in_chain_log": [
+  "PASS seal (27 required files covered)",
+  "\"sealed\": {",
+  "\"seal\": \"results/freeze.json\",",
+  "\"seal_sha256\": \"5b314fbff2db171a21f44f7cf14858639f9e28cbd4be8fba4df194fb474ffab1\",",
+  "PASS seal (27 required files covered)"
+ ],
+ "files": {
+  "results/rerun/run-001/replicates.jsonl": "e24e57b798948e0caf86fe79eaca42b6257af0306616cae0649a60592bd9c199",
+  "results/rerun/run-001/extension.json": "5b12a8d60feb960b4c043ff0ee2dccf5fa915f72619d7ede957b77887fab520b",
+  "results/rerun/run-001/analysis.json": "1648249dacc30cf0165354f0c58e3c2337ff4478c542c3f7b2940d5c4648ece3",
+  "results/rerun/run-001/cardhistory.json": "fc5406aa91ddd090c0999de4e6fae0523374d4e66e0b115366857df9b0a67db7",
+  "results/rerun/cohort-001/cohort.json": "a5524ea8f9805c118cab1d0df0be401e3d0817e62508482081e7f662e7b6f4a4",
+  "work/rerun-cohort.npz": "542f241ac503c91eb38af37c2cbccec5c9120502870d745a8a328f95fd15c578"
+ }
+}

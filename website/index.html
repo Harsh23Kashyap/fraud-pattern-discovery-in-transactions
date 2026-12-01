@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Can Isolation Forest stand in for the FRAUDGUESS analyst?</title>
+  <meta name="description" content="An independent test, on planted bursts in IBM's synthetic card transactions, of the automation that FRAUDGUESS plans for its manual heatmap step.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/red-hat-text/red-hat-text-normal-300-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="wordmark"><a href="#main"><svg viewBox="0 0 28 16" aria-hidden="true" focusable="false"><path d="M1 15V9M5 15V3M7 15V3M9 15V3M13 15V7M17 15V3M19 15V3M21 15V3M27 15V10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>Isolation Forest and the FRAUDGUESS analyst</a></p>
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#desk">Case desk</a></li>
+          <li><a href="#test">Our test</a></li>
+          <li><a href="#paper">The paper</a></li>
+          <li><a href="#limits">Limits</a></li>
+          <li><a href="#evidence">Evidence</a></li>
+          <li><a href="#sources">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="lede" aria-labelledby="lede-title">
+      <div class="wrap">
+        <div class="lede-text">
+          <p class="kicker">An independent test of FRAUDGUESS (Cordeiro, Lee and Faloutsos) and of the automation it plans for its manual step</p>
+          <h1 id="lede-title">Can Isolation Forest stand in for the analyst who marks FRAUDGUESS's heatmaps?</h1>
+          <div class="finding">
+            <p class="finding-label" id="finding-label">Planted lockstep card-months placed in a top-100 review list</p>
+            <dl class="figures" aria-labelledby="finding-label">
+              <div class="figure-row is-lead">
+                <dt>A1, an automatic one-sided reading of the MG-t heatmap</dt>
+                <dd><span class="figure" data-value="C5:0"></span><span class="share" aria-hidden="true"><span data-share="C5:0"></span></span></dd>
+              </div>
+              <div class="figure-row">
+                <dt>B2, Isolation Forest on the paper's four features plus two ratios, the control</dt>
+                <dd><span class="figure" data-value="C5:3"></span><span class="share" aria-hidden="true"><span data-share="C5:3"></span></span></dd>
+              </div>
+            </dl>
+            <p data-claim="C5"></p>
+            <p data-claim="C6"></p>
+            <p class="limit"><span class="limit-label">Limit</span><span data-claim="C43"></span></p>
+          </div>
+          <p class="actions"><a class="button primary" href="#desk">Open the case desk</a><a href="#test">How the test was run</a></p>
+        </div>
+
+        <figure class="example" aria-labelledby="example-title">
+          <figcaption>
+            <span class="example-title" id="example-title">A saved case that A1 found and B2 missed</span>
+            <span class="example-sub" id="example-sub">One planted card-month from the extension run, with the first rows of its burst</span>
+          </figcaption>
+          <div class="example-body">
+            <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+            <div id="error" class="error" hidden>
+              <p><strong>The saved results did not load.</strong> <span id="error-detail">The file could not be read.</span></p>
+              <button id="retry" type="button" class="button">Retry</button>
+            </div>
+            <div id="example" hidden></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="desk" aria-labelledby="desk-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="desk-title">Case desk</h2>
+          <p>A replay of saved run records. Each case is one planted card-month from the extension run, shown with the ranks and decisions that run recorded for it; your browser only draws them. Pick an outcome, pick a case, replay its burst, compare the three decisions and download a review packet.</p>
+          <p class="small">The cases come from a fixed rule: for each of the paper's three printed cards and each outcome of A1 against B2, the first three planted card-months in replicate order, all from card-months with at least 10 charges.</p>
+        </div>
+        <p class="desk-wait" id="desk-wait">The case desk opens once the saved results have loaded.</p>
+        <div id="app" class="desk" hidden></div>
+      </div>
+    </section>
+
+    <section id="test" aria-labelledby="test-title">
+      <div class="wrap">
+        <h2 id="test-title">Our test: the planned automation against the analyst's one-sided reading</h2>
+        <p class="lead" data-claim="C1"></p>
+        <dl class="pair-list setup">
+          <dt>Test bed</dt><dd data-claim="C2"></dd>
+          <dt>Planted bursts</dt><dd data-claim="C3"></dd>
+          <dt>The two arms</dt><dd data-claim="C4"></dd>
+        </dl>
+
+        <div class="result-grid">
+          <figure class="recall" aria-labelledby="recall-title">
+            <p class="h4" id="recall-title">Share of planted card-months in each arm's top 100</p>
+            <div id="recall-chart"><p class="small">The chart draws once the saved results have loaded; the sentences beside it give the same numbers.</p></div>
+            <figcaption>Card-months with at least 10 charges, lockstep bursts. A1 and B2 are the primary comparison; B3 and A3 are the secondary arms described below, and B1 is Isolation Forest on the paper's four features alone. A2 is A1 scored on both sides of the line.</figcaption>
+          </figure>
+          <div class="result-text">
+            <p data-claim="C7"></p>
+            <p data-claim="C8"></p>
+            <p data-claim="C9"></p>
+          </div>
+        </div>
+
+        <details>
+          <summary>Why the forest falls short, and what that reading cannot tell</summary>
+          <div class="details-body">
+            <p data-claim="C10"></p>
+            <p data-claim="C11"></p>
+            <p data-claim="C12"></p>
+            <p class="beside-limit" data-claim="C13"></p>
+            <p data-claim="C14"></p>
+            <p data-claim="C15"></p>
+            <p data-claim="C16"></p>
+            <p data-claim="C17"></p>
+            <p data-claim="C18"></p>
+            <p data-claim="C19"></p>
+            <p data-claim="C20"></p>
+          </div>
+        </details>
+        <details>
+          <summary>By printed card</summary>
+          <div class="details-body">
+            <p data-claim="C21"></p>
+            <p data-claim="C22"></p>
+            <p data-claim="C23"></p>
+          </div>
+        </details>
+        <details>
+          <summary>Bursts with random timing</summary>
+          <div class="details-body">
+            <p data-claim="C24"></p>
+            <p class="beside-limit" data-claim="C25"></p>
+          </div>
+        </details>
+        <details>
+          <summary>An independent benchmark: CardHistory-Fraud</summary>
+          <div class="details-body">
+            <p data-claim="C26"></p>
+            <p class="beside-limit" data-claim="C27"></p>
+          </div>
+        </details>
+        <details>
+          <summary>The line rule scored on both sides</summary>
+          <div class="details-body">
+            <p data-claim="C46"></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="paper" aria-labelledby="paper-title">
+      <div class="wrap">
+        <h2 id="paper-title">The paper, and what we reproduced</h2>
+        <div class="two-col">
+          <div>
+            <h3>What FRAUDGUESS set out to do</h3>
+            <p data-claim="C38"></p>
+            <p>In plain terms: for every card the method counts its transactions, the different time gaps between them and the different amounts, and takes the median amount. It plots each of the last three against the number of transactions, with log axes. Most cards fall in a dense band. A card that makes many charges with few different gaps or amounts lands in the top-left corner, and the analyst marks those by drawing an ellipse. The plots that mark a card give it a name.</p>
+            <p data-claim="C40"></p>
+            <p data-claim="C39"></p>
+            <p data-claim="C41"></p>
+          </div>
+          <figure class="method" aria-labelledby="method-title">
+            <p class="h4" id="method-title">The manual step, drawn as a schematic</p>
+            <div class="method-plots">
+              <div class="method-plot">
+                <svg class="schematic" viewBox="0 0 120 100" role="img" aria-label="MG-t plot: transactions up, distinct gaps across, the top-left corner marked">
+                  <path class="band" d="M14 86 L30 86 L106 14 L88 14 Z"/>
+                  <ellipse class="loop" cx="34" cy="30" rx="22" ry="14" transform="rotate(-30 34 30)"/>
+                  <path class="axis" d="M14 8 V86 H112"/>
+                  <text x="20" y="62">marked</text>
+                  <text x="14" y="98">distinct gaps</text>
+                </svg>
+                <p>MG-t: few distinct gaps for the number of transactions</p>
+              </div>
+              <div class="method-plot">
+                <svg class="schematic" viewBox="0 0 120 100" role="img" aria-label="MG-dollar plot: transactions up, distinct amounts across, the top-left corner marked">
+                  <path class="band" d="M14 86 L32 86 L106 14 L86 14 Z"/>
+                  <ellipse class="loop" cx="34" cy="30" rx="22" ry="14" transform="rotate(-30 34 30)"/>
+                  <path class="axis" d="M14 8 V86 H112"/>
+                  <text x="20" y="62">marked</text>
+                  <text x="14" y="98">distinct amounts</text>
+                </svg>
+                <p>MG-$: few distinct amounts for the number of transactions</p>
+              </div>
+              <div class="method-plot">
+                <svg class="schematic" viewBox="0 0 120 100" role="img" aria-label="Small-dollar plot: transactions up, median amount across, the top-left corner marked">
+                  <path class="band" d="M44 86 L86 86 L84 14 L56 14 Z"/>
+                  <ellipse class="loop" cx="28" cy="28" rx="11" ry="17"/>
+                  <path class="axis" d="M14 8 V86 H112"/>
+                  <text x="16" y="62">marked</text>
+                  <text x="14" y="98">median amount</text>
+                </svg>
+                <p>Small-$: a small median amount for the number of transactions</p>
+              </div>
+            </div>
+            <table class="venn">
+              <caption class="small">Names given by the Venn rule of the paper's Figure 2b; every name needs MG-t</caption>
+              <thead><tr><th scope="col">Marked on</th><th scope="col">Name</th></tr></thead>
+              <tbody>
+                <tr><td>MG-t and MG-$</td><td>Double Machine-gun</td></tr>
+                <tr><td>MG-t and Small-$</td><td>Penny Hunter</td></tr>
+                <tr><td>MG-t alone</td><td>Bursty Poster</td></tr>
+              </tbody>
+            </table>
+            <figcaption>A schematic of the procedure, not data. The bands and loops are drawn by hand for this page; every chart on the page that shows data is drawn from this study's own saved results.</figcaption>
+          </figure>
+        </div>
+
+        <h3>What we reproduced, and how close it came</h3>
+        <div class="two-col">
+          <div>
+            <p>An independent reimplementation (reproduction mode R2) of the four features, the three heatmaps and the Venn rule, on IBM TabFormer, because the paper's code and data are not released.</p>
+            <p data-claim="C33"></p>
+            <p class="beside-limit" data-claim="C34"></p>
+            <p data-claim="C37"></p>
+          </div>
+          <div>
+            <div class="pairing">
+              <p><span class="who">The paper</span><span data-claim="C42"></span></p>
+              <p><span class="who">Here</span><span data-claim="C35"></span></p>
+            </div>
+            <p data-claim="C36"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits" aria-labelledby="limits-title">
+      <div class="wrap">
+        <h2 id="limits-title">Limits</h2>
+        <ul class="limits-list">
+          <li data-claim="C43"></li>
+          <li data-claim="C44"></li>
+          <li data-claim="C45"></li>
+          <li data-claim="C31"></li>
+          <li data-claim="C29"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="evidence" aria-labelledby="evidence-title">
+      <div class="wrap">
+        <h2 id="evidence-title">Evidence and checks</h2>
+        <div class="evidence-claims">
+          <p data-claim="C32"></p>
+          <p data-claim="C28"></p>
+          <p data-claim="C30"></p>
+        </div>
+        <p class="small">Every sentence on this page that states a result comes word for word from the study's claims file, and every number in it is one of that claim's checked values. The labels say how each claim is known: actual local execution, separately implemented local validation, clean rerun, locally frozen, an authored diagnostic for the planted bursts, and unrun for statements about the paper that this study could not check.</p>
+        <details class="drawer">
+          <summary>Evidence drawer: each claim on this page, its labels and the files behind it</summary>
+          <div class="details-body">
+            <div class="scroll-region" role="region" aria-label="Evidence for each claim" tabindex="0">
+              <table class="evidence">
+                <thead><tr><th scope="col">Claim</th><th scope="col">Evidence labels</th><th scope="col">Files and fields</th></tr></thead>
+                <tbody data-evidence-rows></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="sources" aria-labelledby="sources-title">
+      <div class="wrap">
+        <h2 id="sources-title">Sources and licenses</h2>
+        <ul class="sources-list">
+          <li><a href="https://arxiv.org/abs/2509.15493v2">FRAUDGUESS: Spotting and Explaining New Types of Fraud in Million-Scale Financial Data</a>, by Robson L. F. Cordeiro, Meng-Chieh Lee and Christos Faloutsos, arXiv v2. Read in full; no text or figure of it is copied here.</li>
+          <li><a href="https://github.com/IBM/TabFormer">IBM TabFormer</a> card transactions, synthetic data from a simulator, Apache-2.0. The data are not copied into this site.</li>
+          <li><a href="https://huggingface.co/datasets/toloka/CardHistory-Fraud">CardHistory-Fraud</a> by Toloka, built from the same IBM file, Apache-2.0. Not copied into this site.</li>
+          <li>Isolation Forest as implemented in <a href="https://scikit-learn.org/">scikit-learn</a>, BSD-3-Clause, run at the library's defaults.</li>
+          <li>OddBall's out-line score, from "OddBall: Spotting Anomalies in Weighted Graphs" by Leman Akoglu, Mary McGlohon and Christos Faloutsos (<a href="https://doi.org/10.1007/978-3-642-13672-6_40">publisher page</a>).</li>
+          <li>The one-sided path length of Lenz and van Leeuwen, "Monotonic anomaly detection" (<a href="https://arxiv.org/abs/2410.23158">arXiv</a>).</li>
+          <li>Type: Red Hat Text and Red Hat Mono by MCKL, SIL Open Font License, served from this site with their license files. Icons: Lucide, ISC license; the download icon comes from Feather, MIT license.</li>
+          <li>The design review used Unslop by Damir Sokolovsky, Creative Commons Attribution license; the full notices are in the source archive's THIRD_PARTY_NOTICES.md.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by Harsh Kashyap.</p>
+      <p>An independent study of FRAUDGUESS (arXiv 2509.15493v2); not affiliated with or endorsed by its authors.</p>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Can Isolation Forest stand in for the FRAUDGUESS analyst?</title>
+  <meta name="description" content="An independent test, on planted bursts in IBM's synthetic card transactions, of the automation that FRAUDGUESS plans for its manual heatmap step.">
+  <link rel="icon" href="/fraud-pattern-discovery-in-transactions/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fraud-pattern-discovery-in-transactions/fonts/red-hat-text/red-hat-text-normal-300-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/fraud-pattern-discovery-in-transactions/assets/main-IxC2gbj1.js"></script>
+  <link rel="modulepreload" crossorigin href="/fraud-pattern-discovery-in-transactions/assets/site-BfzY4gSi.js">
+  <link rel="stylesheet" crossorigin href="/fraud-pattern-discovery-in-transactions/assets/site-DorMEZLw.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="wordmark"><a href="#main"><svg viewBox="0 0 28 16" aria-hidden="true" focusable="false"><path d="M1 15V9M5 15V3M7 15V3M9 15V3M13 15V7M17 15V3M19 15V3M21 15V3M27 15V10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>Isolation Forest and the FRAUDGUESS analyst</a></p>
+      <nav class="nav" aria-label="Sections">
+        <ul>
+          <li><a href="#desk">Case desk</a></li>
+          <li><a href="#test">Our test</a></li>
+          <li><a href="#paper">The paper</a></li>
+          <li><a href="#limits">Limits</a></li>
+          <li><a href="#evidence">Evidence</a></li>
+          <li><a href="#sources">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="lede" aria-labelledby="lede-title">
+      <div class="wrap">
+        <div class="lede-text">
+          <p class="kicker">An independent test of FRAUDGUESS (Cordeiro, Lee and Faloutsos) and of the automation it plans for its manual step</p>
+          <h1 id="lede-title">Can Isolation Forest stand in for the analyst who marks FRAUDGUESS's heatmaps?</h1>
+          <div class="finding">
+            <p class="finding-label" id="finding-label">Planted lockstep card-months placed in a top-100 review list</p>
+            <dl class="figures" aria-labelledby="finding-label">
+              <div class="figure-row is-lead">
+                <dt>A1, an automatic one-sided reading of the MG-t heatmap</dt>
+                <dd><span class="figure" data-value="C5:0">63.4%</span><span class="share" aria-hidden="true"><span data-share="C5:0" style="--share: 63.4%"></span></span></dd>
+              </div>
+              <div class="figure-row">
+                <dt>B2, Isolation Forest on the paper's four features plus two ratios, the control</dt>
+                <dd><span class="figure" data-value="C5:3">53.9%</span><span class="share" aria-hidden="true"><span data-share="C5:3" style="--share: 53.9%"></span></span></dd>
+              </div>
+            </dl>
+            <p data-claim="C5">A1 placed 63.4% of 6,600 planted card-months in its top 100. Isolation Forest (B2) placed 53.9%.</p>
+            <p data-claim="C6">A1 minus B2 was 9.5 points, with a 95% interval of 7.3 to 11.8 over 220 replicates, which meets the protocol's target of at least 5 points with the interval above 0.</p>
+            <p class="limit"><span class="limit-label">Limit</span><span data-claim="C43">Everything here is measured on synthetic transactions with planted bursts, and none of it is a statement about real fraud or the institution's data.</span></p>
+          </div>
+          <p class="actions"><a class="button primary" href="#desk">Open the case desk</a><a href="#test">How the test was run</a></p>
+        </div>
+
+        <figure class="example" aria-labelledby="example-title">
+          <figcaption>
+            <span class="example-title" id="example-title">A saved case that A1 found and B2 missed</span>
+            <span class="example-sub" id="example-sub">One planted card-month from the extension run, with the first rows of its burst</span>
+          </figcaption>
+          <div class="example-body">
+            <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+            <div id="error" class="error" hidden>
+              <p><strong>The saved results did not load.</strong> <span id="error-detail">The file could not be read.</span></p>
+              <button id="retry" type="button" class="button">Retry</button>
+            </div>
+            <div id="example" hidden></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="desk" aria-labelledby="desk-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="desk-title">Case desk</h2>
+          <p>A replay of saved run records. Each case is one planted card-month from the extension run, shown with the ranks and decisions that run recorded for it; your browser only draws them. Pick an outcome, pick a case, replay its burst, compare the three decisions and download a review packet.</p>
+          <p class="small">The cases come from a fixed rule: for each of the paper's three printed cards and each outcome of A1 against B2, the first three planted card-months in replicate order, all from card-months with at least 10 charges.</p>
+        </div>
+        <p class="desk-wait" id="desk-wait">The case desk opens once the saved results have loaded.</p>
+        <div id="app" class="desk" hidden></div>
+      </div>
+    </section>
+
+    <section id="test" aria-labelledby="test-title">
+      <div class="wrap">
+        <h2 id="test-title">Our test: the planned automation against the analyst's one-sided reading</h2>
+        <p class="lead" data-claim="C1">Does Isolation Forest, the automation FRAUDGUESS names for its manual heatmap step, put as many planted lockstep card-months in a top-100 review list as an automatic version of the analyst's one-sided reading?</p>
+        <dl class="pair-list setup">
+          <dt>Test bed</dt><dd data-claim="C2">The test bed is IBM's synthetic TabFormer transactions: 1,598 held-out users with 19,677,620 transactions in 478,382 card-months, 444,821 of them with at least 10 charges.</dd>
+          <dt>Planted bursts</dt><dd data-claim="C3">Each of 220 replicates plants 30 bursts into card-months drawn at random, 10 built from each of the paper's three printed case cards and cut to TabFormer's one-minute clock, for 6,600 planted card-months in all.</dd>
+          <dt>The two arms</dt><dd data-claim="C4">A1 scores each card-month by how far it lies below the fitted line of the MG-t heatmap, using OddBall's out-line score on one side only. B2, the control, is Isolation Forest at scikit-learn's defaults on the paper's four features plus two ratio features.</dd>
+        </dl>
+
+        <div class="result-grid">
+          <figure class="recall" aria-labelledby="recall-title">
+            <p class="h4" id="recall-title">Share of planted card-months in each arm's top 100</p>
+            <div id="recall-chart"><p class="small">The chart draws once the saved results have loaded; the sentences beside it give the same numbers.</p></div>
+            <figcaption>Card-months with at least 10 charges, lockstep bursts. A1 and B2 are the primary comparison; B3 and A3 are the secondary arms described below, and B1 is Isolation Forest on the paper's four features alone. A2 is A1 scored on both sides of the line.</figcaption>
+          </figure>
+          <div class="result-text">
+            <p data-claim="C7">None of 100,000 random sign flips of the replicate means reached the observed difference (p = 1/100,001), and 1,154 planted card-months were found by one arm only, 890 by A1 and 264 by B2.</p>
+            <p data-claim="C8">Both arms found 3,294 of the 6,600 planted card-months, and neither found 2,152.</p>
+            <p data-claim="C9">With 1,154 discordant card-months against a floor of 20, and the whole 95% interval above the 5-point margin, the result clears the protocol's precision floor.</p>
+          </div>
+        </div>
+
+        <details>
+          <summary>Why the forest falls short, and what that reading cannot tell</summary>
+          <div class="details-body">
+            <p data-claim="C10">Made one-sided on its two ratio features with the path length of Lenz and van Leeuwen (B3), the forest placed 66.7%, 12.7 points above B2 (95% interval 10.8 to 14.9).</p>
+            <p data-claim="C11">B3 found all 841 planted card-months on which it and B2 disagreed.</p>
+            <p data-claim="C12">With A1 and B3 both ahead of B2, the protocol's mechanism table attributes Isolation Forest's deficit to the one-sided reading it lacks.</p>
+            <p class="beside-limit" data-claim="C13">B3 is one-sided on both ratios, transactions to distinct gaps and transactions to distinct amounts, so this result does not show whether the gap ratio, the amount ratio or both account for the gain.</p>
+            <p data-claim="C14">B3 and A1 tie under the protocol's 5-point margin, though B3's recall was 3.3 points higher (95% interval 2.4 to 4.1).</p>
+            <p data-claim="C15">A3, which compares each card-month with the distinct gaps that random timing gives at a one-minute clock, also tied A1, with a recall 2.9 points higher (95% interval 2.5 to 3.4).</p>
+            <p data-claim="C16">On the four features alone, Isolation Forest (B1) placed 0.06% of planted card-months in its top 100, and adding the two ratio features raised it by 53.8 points (95% interval 51.5 to 56.0).</p>
+            <p data-claim="C17">Without the floor of 10 charges, on all card-months over 60 replicates (1,800 planted card-months), A1 placed 57.8% and B2 13.8%, and 94.3% of B2's top 100 had 3 or fewer transactions.</p>
+            <p data-claim="C18">The floor was set on the development slice before the seal, where at the slice's budget of 23 it raised B2 from 10.3% to 44.7% of planted card-months.</p>
+            <p data-claim="C19">The busiest card-months took most places in A1's and B2's lists: card-months at or above the 99th percentile of transactions made up 75.2% of A1's top 100 and 82.6% of B2's, against 25.5% of A3's.</p>
+            <p data-claim="C20">Card-months above the MG-t line, with more distinct gaps than the line predicts for their size, made up 0.67% of B2's top 100, so they can explain at most 0.67 of the 2.85 planted card-months per replicate by which B2 trailed A1.</p>
+          </div>
+        </details>
+        <details>
+          <summary>By printed card</summary>
+          <div class="details-body">
+            <p data-claim="C21">By card, A1 found 87.5% of the bursts built from card '93522', 90.1% of those from card '6269035' and 12.5% of those from card '5653936'. B2 found 86.6%, 73.2% and 1.9%.</p>
+            <p data-claim="C22">No arm found more of the bursts built from the 16-transaction card '5653936' than A1 and A2, which each found 12.5%.</p>
+            <p data-claim="C23">With the paper's Venn rule and a fixed top-100 marking rule, bursts from card '93522' got its paper label, Double Machine-gun, in 71.8% of plants, those from card '6269035' its label, Penny Hunter, in 0% and those from card '5653936' its label, Bursty Poster, in 12.5%.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Bursts with random timing</summary>
+          <div class="details-body">
+            <p data-claim="C24">Bursts with random timing, the same sizes and the host's own amounts were found less often by the two arms that read only transactions and gaps: A1 found 27.7% of 1,200 such bursts against 63.4% of lockstep ones, and A3 35.7% against 66.3%.</p>
+            <p class="beside-limit" data-claim="C25">B3 found random-timing bursts almost as often as lockstep ones, 64.5% against 66.7%. Those bursts reuse the host's amounts, which raises the ratio of transactions to distinct amounts that B3 also reads, so this comparison does not isolate timing for B3.</p>
+          </div>
+        </details>
+        <details>
+          <summary>An independent benchmark: CardHistory-Fraud</summary>
+          <div class="details-body">
+            <p data-claim="C26">On CardHistory-Fraud, an independent benchmark built from the same IBM file, 767 of 448,814 card-months with at least 10 charges hold a card-testing burst of 3 to 7 probes and a purchase, and no arm placed any of them in its top 100, averaged over 10 forest seeds.</p>
+            <p class="beside-limit" data-claim="C27">In that benchmark, card-months with any fraud row made up 4.3% of the card-months with at least 10 charges, 1.0% of A1's top 100 and 4.8% of B2's.</p>
+          </div>
+        </details>
+        <details>
+          <summary>The line rule scored on both sides</summary>
+          <div class="details-body">
+            <p data-claim="C46">A2, A1's score counted on both sides of the line, never differed from A1 on any of the 6,600 planted card-months, so the line rules cannot separate the side of the line from the line itself.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="paper" aria-labelledby="paper-title">
+      <div class="wrap">
+        <h2 id="paper-title">The paper, and what we reproduced</h2>
+        <div class="two-col">
+          <div>
+            <h3>What FRAUDGUESS set out to do</h3>
+            <p data-claim="C38">FRAUDGUESS (Cordeiro, Lee and Faloutsos, arXiv 2509.15493v2) computes four features per card, draws three heatmaps of them against the number of transactions, and has an analyst mark the cards in the top-left corner of each.</p>
+            <p>In plain terms: for every card the method counts its transactions, the different time gaps between them and the different amounts, and takes the median amount. It plots each of the last three against the number of transactions, with log axes. Most cards fall in a dense band. A card that makes many charges with few different gaps or amounts lands in the top-left corner, and the analyst marks those by drawing an ellipse. The plots that mark a card give it a name.</p>
+            <p data-claim="C40">It reports three new behaviors in a private dataset from an anonymous financial institution, each shown on the heatmaps and through one card studied in depth: card '93522' with 66 transactions, card '6269035' with 65 and card '5653936' with 16.</p>
+            <p data-claim="C39">The paper names Isolation Forest and gen2Out as the planned automation of that manual step.</p>
+            <p data-claim="C41">The paper's code and data are not released, so its three discoveries cannot be checked outside the institution.</p>
+          </div>
+          <figure class="method" aria-labelledby="method-title">
+            <p class="h4" id="method-title">The manual step, drawn as a schematic</p>
+            <div class="method-plots">
+              <div class="method-plot">
+                <svg class="schematic" viewBox="0 0 120 100" role="img" aria-label="MG-t plot: transactions up, distinct gaps across, the top-left corner marked">
+                  <path class="band" d="M14 86 L30 86 L106 14 L88 14 Z"/>
+                  <ellipse class="loop" cx="34" cy="30" rx="22" ry="14" transform="rotate(-30 34 30)"/>
+                  <path class="axis" d="M14 8 V86 H112"/>
+                  <text x="20" y="62">marked</text>
+                  <text x="14" y="98">distinct gaps</text>
+                </svg>
+                <p>MG-t: few distinct gaps for the number of transactions</p>
+              </div>
+              <div class="method-plot">
+                <svg class="schematic" viewBox="0 0 120 100" role="img" aria-label="MG-dollar plot: transactions up, distinct amounts across, the top-left corner marked">
+                  <path class="band" d="M14 86 L32 86 L106 14 L86 14 Z"/>
+                  <ellipse class="loop" cx="34" cy="30" rx="22" ry="14" transform="rotate(-30 34 30)"/>
+                  <path class="axis" d="M14 8 V86 H112"/>
+                  <text x="20" y="62">marked</text>
+                  <text x="14" y="98">distinct amounts</text>
+                </svg>
+                <p>MG-$: few distinct amounts for the number of transactions</p>
+              </div>
+              <div class="method-plot">
+                <svg class="schematic" viewBox="0 0 120 100" role="img" aria-label="Small-dollar plot: transactions up, median amount across, the top-left corner marked">
+                  <path class="band" d="M44 86 L86 86 L84 14 L56 14 Z"/>
+                  <ellipse class="loop" cx="28" cy="28" rx="11" ry="17"/>
+                  <path class="axis" d="M14 8 V86 H112"/>
+                  <text x="16" y="62">marked</text>
+                  <text x="14" y="98">median amount</text>
+                </svg>
+                <p>Small-$: a small median amount for the number of transactions</p>
+              </div>
+            </div>
+            <table class="venn">
+              <caption class="small">Names given by the Venn rule of the paper's Figure 2b; every name needs MG-t</caption>
+              <thead><tr><th scope="col">Marked on</th><th scope="col">Name</th></tr></thead>
+              <tbody>
+                <tr><td>MG-t and MG-$</td><td>Double Machine-gun</td></tr>
+                <tr><td>MG-t and Small-$</td><td>Penny Hunter</td></tr>
+                <tr><td>MG-t alone</td><td>Bursty Poster</td></tr>
+              </tbody>
+            </table>
+            <figcaption>A schematic of the procedure, not data. The bands and loops are drawn by hand for this page; every chart on the page that shows data is drawn from this study's own saved results.</figcaption>
+          </figure>
+        </div>
+
+        <h3>What we reproduced, and how close it came</h3>
+        <div class="two-col">
+          <div>
+            <p>An independent reimplementation (reproduction mode R2) of the four features, the three heatmaps and the Venn rule, on IBM TabFormer, because the paper's code and data are not released.</p>
+            <p data-claim="C33">On a development slice of 402 users, the features, heatmaps and Venn rule met the tolerances written before the baseline ran: all 27 unit tests passed, the hand-computed feature cases among them, the heatmaps met 6 of 6 shape rules and the Venn rule was exact on all 8 combinations of marks.</p>
+            <p class="beside-limit" data-claim="C34">Two checks fell outside tolerance: the paper's case-card labels came out for 73, 0 and 6 of 100 planted bursts where 80 were needed, and run time grew with a log-log slope of 1.39 against an upper bound of 1.35.</p>
+            <p data-claim="C37">TabFormer records time to the minute, and at that clock the busiest card-months have fewer distinct gaps than the fitted MG-t line predicts.</p>
+          </div>
+          <div>
+            <div class="pairing">
+              <p><span class="who">The paper</span><span data-claim="C42">The paper reports that FRAUDGUESS runs in under 10 minutes on 3.2 million transactions on a stock CPU server.</span></p>
+              <p><span class="who">Here</span><span data-claim="C35">Computing the heatmap features for 3.2 million transactions took 5.6 s of CPU on the study's laptop, the fastest of 5 runs. Reading the data was not timed, and the paper does not say what its time covers, so the two times cannot be compared.</span></p>
+            </div>
+            <p data-claim="C36">The three line fits and their scores took 0.14 s of CPU per evaluation of about 444,800 card-months, against 1.47 s for Isolation Forest on four features (B1) and 1.37 s for B2 and B3 together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="limits" aria-labelledby="limits-title">
+      <div class="wrap">
+        <h2 id="limits-title">Limits</h2>
+        <ul class="limits-list">
+          <li data-claim="C43">Everything here is measured on synthetic transactions with planted bursts, and none of it is a statement about real fraud or the institution's data.</li>
+          <li data-claim="C44">gen2Out, the paper's second named method, was not tested, because its code has no license and does not fit the compute budget.</li>
+          <li data-claim="C45">Isolation Forest ran only at library defaults, and tuned settings, other review budgets and finer clocks were not run.</li>
+          <li data-claim="C31">The rerun used the same machine and the same locked library versions, so it does not test the protocol's tolerances for another machine.</li>
+          <li data-claim="C29">The validator is separate context, not independent replication: it was written within the same project, and its author had read the headline numbers.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="evidence" aria-labelledby="evidence-title">
+      <div class="wrap">
+        <h2 id="evidence-title">Evidence and checks</h2>
+        <div class="evidence-claims">
+          <p data-claim="C32">The protocol, code, tests and environment files were sealed by hash before any feature, label or method output was computed for the evaluation cohort on its own; before that, its rows had entered only counts over the whole archive.</p>
+          <p data-claim="C28">A separately written validator, which imports none of the study's code, recomputed the primary and secondary results from the raw records: 53 of 53 checks passed and 16 of 16 planted corruptions were caught.</p>
+          <p data-claim="C30">A clean rerun in a fresh environment with caches disabled matched every compared value of the first run exactly: 1,460,443 values, 0 differences.</p>
+        </div>
+        <p class="small">Every sentence on this page that states a result comes word for word from the study's claims file, and every number in it is one of that claim's checked values. The labels say how each claim is known: actual local execution, separately implemented local validation, clean rerun, locally frozen, an authored diagnostic for the planted bursts, and unrun for statements about the paper that this study could not check.</p>
+        <details class="drawer">
+          <summary>Evidence drawer: each claim on this page, its labels and the files behind it</summary>
+          <div class="details-body">
+            <div class="scroll-region" role="region" aria-label="Evidence for each claim" tabindex="0">
+              <table class="evidence">
+                <thead><tr><th scope="col">Claim</th><th scope="col">Evidence labels</th><th scope="col">Files and fields</th></tr></thead>
+                <tbody data-evidence-rows><tr><th scope="row">C1</th><td>locally frozen</td><td><ul class="evidence-files"><li><code>PROTOCOL.md#Question</code></li><li><code>results/freeze.json#/files/PROTOCOL.md</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li></ul></td></tr><tr><th scope="row">C2</th><td>actual local execution; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/cohort-001/cohort.json#/cohort_users</code></li><li><code>results/extension/cohort-001/cohort.json#/cohort_rows</code></li><li><code>results/extension/cohort-001/cohort.json#/card_months_charges</code></li><li><code>results/extension/cohort-001/cohort.json#/card_months_charges_n_ge_10</code></li><li><code>results/extension/run-001/analysis.json#/primary/population</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C3</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/settings/replicates</code></li><li><code>results/extension/run-001/analysis.json#/settings/per_template</code></li><li><code>results/extension/run-001/analysis.json#/primary/planted_units</code></li><li><code>PROTOCOL.md#Plants</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C4</th><td>locally frozen</td><td><ul class="evidence-files"><li><code>PROTOCOL.md#Arms</code></li><li><code>PROTOCOL.md#Control</code></li><li><code>results/freeze.json#/files/PROTOCOL.md</code></li></ul></td></tr><tr><th scope="row">C5</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/primary/recall_first_points</code></li><li><code>results/extension/run-001/analysis.json#/primary/recall_second_points</code></li><li><code>results/extension/run-001/analysis.json#/primary/planted_units</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li><li><code>results/extension-validation.json#/recomputed/primary</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C6</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/primary/delta_points</code></li><li><code>results/extension/run-001/analysis.json#/primary/ci95</code></li><li><code>results/extension/run-001/analysis.json#/primary/replicates</code></li><li><code>results/extension/run-001/analysis.json#/primary/category</code></li><li><code>results/extension/run-001/analysis.json#/decision_rule/margin_points</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/primary</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C7</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/decision_rule/sign_flips</code></li><li><code>results/extension/run-001/analysis.json#/primary/p_sign_flip</code></li><li><code>results/extension/run-001/analysis.json#/primary/discordant</code></li><li><code>results/extension/run-001/analysis.json#/primary/only_first</code></li><li><code>results/extension/run-001/analysis.json#/primary/only_second</code></li><li><code>results/extension-validation.json#/recomputed/primary/flips_at_least_observed</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C8</th><td>actual local execution; authored diagnostic; clean rerun</td><td><ul class="evidence-files"><li><code>results/findings/tables.json#/first_run/lockstep_primary/A1_vs_B2_found</code></li><li><code>results/findings/tables.json#/first_run/lockstep_primary/planted</code></li><li><code>results/findings/tables.json#/rerun_equal</code></li></ul></td></tr><tr><th scope="row">C9</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/primary/discordant</code></li><li><code>results/extension/run-001/analysis.json#/primary/ci95</code></li><li><code>results/extension/run-001/analysis.json#/decision_rule/discordant_floor</code></li><li><code>results/extension/run-001/analysis.json#/decision_rule/margin_points</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/primary</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C10</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/recall_first_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/delta_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/ci95</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/secondary/B3 vs B2</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C11</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/discordant</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/only_first</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/only_second</code></li><li><code>results/extension-validation.json#/recomputed/secondary/B3 vs B2</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C12</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/mechanism_reading</code></li><li><code>results/extension/run-001/analysis.json#/primary/category</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B3 vs B2/category</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/mechanism_reading</code></li><li><code>results/rerun.json#/categories/rerun/mechanism_reading</code></li></ul></td></tr><tr><th scope="row">C13</th><td>locally frozen</td><td><ul class="evidence-files"><li><code>PROTOCOL.md#Arms</code></li><li><code>results/freeze.json#/files/PROTOCOL.md</code></li></ul></td></tr><tr><th scope="row">C14</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B3/delta_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B3/ci95</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B3/category</code></li><li><code>results/extension/run-001/analysis.json#/decision_rule/margin_points</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/secondary/A1 vs B3</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C15</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/secondary/A3 vs A1/delta_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A3 vs A1/ci95</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A3 vs A1/category</code></li><li><code>PROTOCOL.md#Arms</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/secondary/A3 vs A1</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C16</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/secondary/B2 vs B1/recall_second_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B2 vs B1/delta_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/B2 vs B1/ci95</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li><li><code>PROTOCOL.md#Primary endpoint</code></li><li><code>results/extension-validation.json#/recomputed/secondary/B2 vs B1</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C17</th><td>actual local execution; authored diagnostic; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/recall_first_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/recall_second_points</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/replicates</code></li><li><code>results/extension/run-001/analysis.json#/secondary/A1 vs B2, all units/planted_units</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, all/composition_mean/B2/n_le_3</code></li><li><code>results/extension/run-001/analysis.json#/primary/population</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li><li><code>PROTOCOL.md#Secondary measures</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C18</th><td>actual local execution</td><td><ul class="evidence-files"><li><code>results/dev/run-002/design-check.json#/budget</code></li><li><code>results/dev/run-002/design-check.json#/evaluations/lockstep, card-month, all/recall_points/B2/recall_points</code></li><li><code>results/dev/run-002/design-check.json#/evaluations/lockstep, card-month, n&gt;=10/recall_points/B2/recall_points</code></li><li><code>PROTOCOL.md#Design check and changes before the seal</code></li></ul></td></tr><tr><th scope="row">C19</th><td>actual local execution; authored diagnostic; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/composition_mean/A1/n_ge_p99</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/composition_mean/B2/n_ge_p99</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/composition_mean/A3/n_ge_p99</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li><li><code>PROTOCOL.md#Secondary measures</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C20</th><td>actual local execution; authored diagnostic; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/composition_mean/B2/above_MG-t_line</code></li><li><code>results/extension/run-001/analysis.json#/primary/delta_points</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li><li><code>results/extension/run-001/analysis.json#/settings/per_template</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C21</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/recall_by_template_points/A1</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/recall_by_template_points/B2</code></li><li><code>PROTOCOL.md#Plants</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C22</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/recall_by_template_points</code></li><li><code>PROTOCOL.md#Plants</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C23</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/venn</code></li><li><code>results/extension/run-001/analysis.json#/settings/k</code></li><li><code>PROTOCOL.md#Plants</code></li><li><code>PROTOCOL.md#Arms</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C24</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/random, card-month, n&gt;=10/recall_points/A1</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/random, card-month, n&gt;=10/recall_points/A3</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/random, card-month, n&gt;=10/planted_units</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/recall_points/A1</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/recall_points/A3</code></li><li><code>PROTOCOL.md#Plants</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C25</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/random, card-month, n&gt;=10/recall_points/B3</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/recall_points/B3</code></li><li><code>PROTOCOL.md#Plants</code></li><li><code>PROTOCOL.md#Arms</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C26</th><td>actual local execution; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/cardhistory.json#/populations/n&gt;=10/units</code></li><li><code>results/extension/run-001/cardhistory.json#/populations/n&gt;=10/units_with/burst</code></li><li><code>results/extension/run-001/cardhistory.json#/populations/n&gt;=10/mean_over_seeds</code></li><li><code>results/extension/run-001/cardhistory.json#/seed_replicates</code></li><li><code>results/extension/run-001/cardhistory.json#/k</code></li><li><code>PROTOCOL.md#Secondary measures</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C27</th><td>actual local execution; clean rerun</td><td><ul class="evidence-files"><li><code>results/findings/tables.json#/cardhistory_unit_shares/n&gt;=10/fraud</code></li><li><code>results/extension/run-001/cardhistory.json#/populations/n&gt;=10/mean_over_seeds/A1/fraud_share_at_k</code></li><li><code>results/extension/run-001/cardhistory.json#/populations/n&gt;=10/mean_over_seeds/B2/fraud_share_at_k</code></li><li><code>results/extension/run-001/cardhistory.json#/k</code></li><li><code>PROTOCOL.md#Inclusion and exclusion</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr><tr><th scope="row">C28</th><td>separately implemented local validation</td><td><ul class="evidence-files"><li><code>results/extension-validation.json#/passed</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/extension-validation.json#/corruption_tests</code></li><li><code>results/extension-validation.json#/recomputed</code></li><li><code>results/extension-validation.json#/independence</code></li></ul></td></tr><tr><th scope="row">C29</th><td>separately implemented local validation</td><td><ul class="evidence-files"><li><code>results/extension-validation.json#/independence</code></li></ul></td></tr><tr><th scope="row">C30</th><td>clean rerun</td><td><ul class="evidence-files"><li><code>results/rerun.json#/matched</code></li><li><code>results/rerun.json#/values_compared</code></li><li><code>results/rerun.json#/differences</code></li><li><code>results/rerun.json#/environment</code></li></ul></td></tr><tr><th scope="row">C31</th><td>clean rerun</td><td><ul class="evidence-files"><li><code>results/rerun.json#/tolerances</code></li><li><code>results/rerun.json#/environment</code></li><li><code>PROTOCOL.md#Rerun tolerance</code></li></ul></td></tr><tr><th scope="row">C32</th><td>locally frozen</td><td><ul class="evidence-files"><li><code>results/freeze.json#/sealed_at</code></li><li><code>results/freeze.json#/files</code></li><li><code>results/exposure-ledger.md</code></li></ul></td></tr><tr><th scope="row">C33</th><td>actual local execution</td><td><ul class="evidence-files"><li><code>results/baseline/run-001/dev-slice.json#/dev_users</code></li><li><code>results/baseline/run-001/baseline.json#/shapes/card-month, charges only (primary)/criteria</code></li><li><code>BASELINE_FIDELITY.md#Verdict</code></li><li><code>BASELINE_FIDELITY.md#Tolerance</code></li><li><code>results/preflight/logs/pytest-003.log</code></li></ul></td></tr><tr><th scope="row">C34</th><td>actual local execution</td><td><ul class="evidence-files"><li><code>results/baseline/run-001/baseline.json#/placement_criteria</code></li><li><code>results/baseline/run-001/baseline.json#/plants_per_template</code></li><li><code>results/baseline/run-001/scaling.json#/loglog_slope_cpu_min</code></li><li><code>results/baseline/run-001/scaling.json#/criteria</code></li><li><code>BASELINE_FIDELITY.md#Verdict</code></li></ul></td></tr><tr><th scope="row">C35</th><td>actual local execution</td><td><ul class="evidence-files"><li><code>results/baseline/run-001/scaling.json#/sizes</code></li><li><code>results/baseline/run-001/scaling.json#/per_size/3200000/cpu_min_s</code></li><li><code>results/baseline/run-001/scaling.json#/repeats</code></li><li><code>BASELINE_FIDELITY.md#Verdict</code></li><li><code>BASELINE_FIDELITY.md#Ours</code></li></ul></td></tr><tr><th scope="row">C36</th><td>actual local execution</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/cpu_s_mean</code></li><li><code>results/extension/run-001/analysis.json#/descriptive/lockstep, card-month, n&gt;=10/units_mean</code></li></ul></td></tr><tr><th scope="row">C37</th><td>actual local execution</td><td><ul class="evidence-files"><li><code>BASELINE_FIDELITY.md#Verdict</code></li><li><code>results/baseline/investigation-001/investigation.json</code></li></ul></td></tr><tr><th scope="row">C38</th><td>unrun</td><td><ul class="evidence-files"><li><code>SOURCES.md#The paper</code></li><li><code>GAP.md#Demonstrated</code></li></ul></td></tr><tr><th scope="row">C39</th><td>unrun</td><td><ul class="evidence-files"><li><code>GAP.md#Weakness</code></li></ul></td></tr><tr><th scope="row">C40</th><td>unrun</td><td><ul class="evidence-files"><li><code>GAP.md#Demonstrated</code></li><li><code>SELECTION.md</code></li></ul></td></tr><tr><th scope="row">C41</th><td>unrun</td><td><ul class="evidence-files"><li><code>SOURCES.md#The paper</code></li><li><code>GAP.md#Reproducible here</code></li></ul></td></tr><tr><th scope="row">C42</th><td>unrun</td><td><ul class="evidence-files"><li><code>BASELINE_FIDELITY.md#Reported</code></li><li><code>GAP.md#Demonstrated</code></li></ul></td></tr><tr><th scope="row">C43</th><td>authored diagnostic</td><td><ul class="evidence-files"><li><code>PROTOCOL.md#Application and publication boundary</code></li><li><code>SOURCES.md#Papers read for context</code></li></ul></td></tr><tr><th scope="row">C44</th><td>unrun</td><td><ul class="evidence-files"><li><code>PROTOCOL.md#Unrun</code></li><li><code>SOURCES.md#Code read</code></li></ul></td></tr><tr><th scope="row">C45</th><td>unrun</td><td><ul class="evidence-files"><li><code>PROTOCOL.md#Arms</code></li><li><code>FINDINGS.md#Unrun</code></li></ul></td></tr><tr><th scope="row">C46</th><td>actual local execution; authored diagnostic; separately implemented local validation; clean rerun</td><td><ul class="evidence-files"><li><code>results/extension/run-001/analysis.json#/a1_vs_a2_structural</code></li><li><code>results/extension-validation.json#/checks</code></li><li><code>results/rerun.json#/matched</code></li></ul></td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="sources" aria-labelledby="sources-title">
+      <div class="wrap">
+        <h2 id="sources-title">Sources and licenses</h2>
+        <ul class="sources-list">
+          <li><a href="https://arxiv.org/abs/2509.15493v2">FRAUDGUESS: Spotting and Explaining New Types of Fraud in Million-Scale Financial Data</a>, by Robson L. F. Cordeiro, Meng-Chieh Lee and Christos Faloutsos, arXiv v2. Read in full; no text or figure of it is copied here.</li>
+          <li><a href="https://github.com/IBM/TabFormer">IBM TabFormer</a> card transactions, synthetic data from a simulator, Apache-2.0. The data are not copied into this site.</li>
+          <li><a href="https://huggingface.co/datasets/toloka/CardHistory-Fraud">CardHistory-Fraud</a> by Toloka, built from the same IBM file, Apache-2.0. Not copied into this site.</li>
+          <li>Isolation Forest as implemented in <a href="https://scikit-learn.org/">scikit-learn</a>, BSD-3-Clause, run at the library's defaults.</li>
+          <li>OddBall's out-line score, from "OddBall: Spotting Anomalies in Weighted Graphs" by Leman Akoglu, Mary McGlohon and Christos Faloutsos (<a href="https://doi.org/10.1007/978-3-642-13672-6_40">publisher page</a>).</li>
+          <li>The one-sided path length of Lenz and van Leeuwen, "Monotonic anomaly detection" (<a href="https://arxiv.org/abs/2410.23158">arXiv</a>).</li>
+          <li>Type: Red Hat Text and Red Hat Mono by MCKL, SIL Open Font License, served from this site with their license files. Icons: Lucide, ISC license; the download icon comes from Feather, MIT license.</li>
+          <li>The design review used Unslop by Damir Sokolovsky, Creative Commons Attribution license; the full notices are in the source archive's THIRD_PARTY_NOTICES.md.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by Harsh Kashyap.</p>
+      <p>An independent study of FRAUDGUESS (arXiv 2509.15493v2); not affiliated with or endorsed by its authors.</p>
+    </div>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/fraud-pattern-discovery-in-transactions">Source and supplied research evidence</a></p></body>
+</html>

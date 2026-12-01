@@ -1,0 +1,176 @@
+{
+ "checks": [
+  {
+   "name": "TabFormer archive sha256",
+   "ok": true,
+   "detail": "e9f589a0958f40d60f81b1a2e8428db86e00c05755caf44fb055827976c0efa2"
+  },
+  {
+   "name": "TabFormer archive size",
+   "ok": true,
+   "detail": 278576638
+  },
+  {
+   "name": "CSV member name",
+   "ok": true,
+   "detail": "card_transaction.v1.csv"
+  },
+  {
+   "name": "CSV member size",
+   "ok": true,
+   "detail": 2354626737
+  },
+  {
+   "name": "CSV member rows (newlines minus header)",
+   "ok": true,
+   "detail": 24386900
+  },
+  {
+   "name": "CSV member sha256 equals CardHistory-Fraud's sha256_ibm_csv",
+   "ok": true,
+   "detail": "68c438319cf27614d5564b7b520814036f0d7e087b3a17d8c15081848e0f02de"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-00.parquet sha256",
+   "ok": true,
+   "detail": "eecefac7312485c04cbe0a967778b8565e66d66e03ce930aa2a820d93ab0bbc8"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-01.parquet sha256",
+   "ok": true,
+   "detail": "403afe4a92ef663b1d57dbbf4a476838ab109b8d4684babd39817c101c28077a"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-02.parquet sha256",
+   "ok": true,
+   "detail": "67944a75f458a723081004562bc7e4e0623bcc7d68514a3f65226f4a09787b0e"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-03.parquet sha256",
+   "ok": true,
+   "detail": "2a89349b52ab7e3ba9c3228c5459682a653a58e8b00a37d0f83a38c938a18ae6"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-04.parquet sha256",
+   "ok": true,
+   "detail": "a86d04e6d97dbf4d6f3609759a5bba2795757d28d33220dd1d5e8660f9831c1b"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-05.parquet sha256",
+   "ok": true,
+   "detail": "20f3d7c9fda5ae823c2c08cb23e0411804f72fc50e2ba3637cce9dd3e40e7803"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-06.parquet sha256",
+   "ok": true,
+   "detail": "1e848fe5736042c69bab1500ffd5ed6ea951dbdfc749f9793bd8dd374af430d8"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-07.parquet sha256",
+   "ok": true,
+   "detail": "d0633d9767a8c99dfcd3a3a4adb00fd0e37e24e3eae91872de42c173ae3d24d0"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-08.parquet sha256",
+   "ok": true,
+   "detail": "10bf4be5a4cd49c56dd7ec33dfd6c245cab21c2676923789c2a4d803763c88e5"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-09.parquet sha256",
+   "ok": true,
+   "detail": "b2f8ea21a9163d57dd37e9125a85c4482502590222f75d3bba2666e13712be06"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-10.parquet sha256",
+   "ok": true,
+   "detail": "cf875b81c9a19b9d15591bc94c6916f3bd5e0af243f461f41690bc9930aaf4b5"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-11.parquet sha256",
+   "ok": true,
+   "detail": "d6b0959e8e3fe87aed0d0408cb7b8144f7cda18c8f1bed21eda2dbeba9d9f2a2"
+  },
+  {
+   "name": "CardHistory-Fraud data/part-12.parquet sha256",
+   "ok": true,
+   "detail": "66e5008354dc3ed6a7c95cbfc09f3beaf5c90b2ed773b03a685ba142eaf22b2e"
+  },
+  {
+   "name": "CardHistory-Fraud episodes.parquet sha256",
+   "ok": true,
+   "detail": "10c23213fc073b81474c37e2cc00d71c0ec1ee76ad606108457fdea750162be6"
+  },
+  {
+   "name": "CardHistory-Fraud reissues.parquet sha256",
+   "ok": true,
+   "detail": "bb38876bde1d047dd3fc75907ef5fdfa328f09e8cb452565e7d5310f65714358"
+  },
+  {
+   "name": "CardHistory-Fraud data rows from parquet metadata",
+   "ok": true,
+   "detail": 24937300
+  },
+  {
+   "name": "network is off",
+   "ok": true,
+   "detail": "request failed with URLError"
+  },
+  {
+   "name": "writes outside the package refused",
+   "ok": true,
+   "detail": "/private/tmp write failed with PermissionError"
+  },
+  {
+   "name": "hidden files and folders in the home folder unreadable",
+   "ok": true,
+   "detail": "0 of 89 readable"
+  },
+  {
+   "name": "no credential variables",
+   "ok": true,
+   "detail": "variables seen: ['HOME', 'LC_ALL', 'MPLCONFIGDIR', 'OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'PATH', 'PYTHONDONTWRITEBYTECODE', 'PYTHONHASHSEED', 'PYTHONPATH', 'TMPDIR', '__CF_USER_TEXT_ENCODING']"
+  },
+  {
+   "name": "free disk above 10 GB",
+   "ok": true,
+   "detail": "15.7 GB"
+  }
+ ],
+ "passed": true,
+ "python": "3.13.14",
+ "packages": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "pyarrow": "26.0.1",
+  "pytest": "9.2.0"
+ },
+ "uv_lock_sha256": "45b7c900eb056bf2e185b280d789e1cb5e2b5ba185fc9ff8c2b1f95a0e20b50f",
+ "sandbox_profile_sha256": "5747055e381e5442a649e388e70cdec94962ca00c3d1ad374bb90b67c2fec054",
+ "cardhistory_schemas": {
+  "row_id user card_index card timestamp amount use_chip mcc merchant_id merchant_city merchant_state errors is_fraud scenario_id scenario origin split episode is_probe": [
+   "data/part-00.parquet",
+   "data/part-01.parquet",
+   "data/part-02.parquet",
+   "data/part-03.parquet",
+   "data/part-04.parquet",
+   "data/part-05.parquet",
+   "data/part-06.parquet",
+   "data/part-07.parquet",
+   "data/part-08.parquet",
+   "data/part-09.parquet",
+   "data/part-10.parquet",
+   "data/part-11.parquet",
+   "data/part-12.parquet"
+  ],
+  "episode card kind compromised_at stolen_at": [
+   "episodes.parquet"
+  ],
+  "card exposed_at new_card_active_at": [
+   "reissues.parquet"
+  ]
+ },
+ "macos": "26.7.3",
+ "machine": "arm64"
+}

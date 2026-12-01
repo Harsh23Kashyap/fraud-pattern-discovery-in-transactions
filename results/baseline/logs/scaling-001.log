@@ -1,0 +1,24 @@
+# scaling-001 started 2026-12-01T01:25:10+05:30
+# cmd: environment/.venv/bin/python scripts/run_scaling.py --npz work/dev_slice.npz --out results/baseline/run-001 --repeats 5 --seed 20261201
+repeat 0 rows 3200000: cpu 5.571 s
+repeat 0 rows 800000: cpu 0.786 s
+repeat 0 rows 1600000: cpu 2.150 s
+repeat 0 rows 400000: cpu 0.292 s
+repeat 1 rows 800000: cpu 0.963 s
+repeat 1 rows 400000: cpu 0.497 s
+repeat 1 rows 1600000: cpu 3.067 s
+repeat 1 rows 3200000: cpu 7.753 s
+repeat 2 rows 400000: cpu 0.298 s
+repeat 2 rows 3200000: cpu 5.888 s
+repeat 2 rows 800000: cpu 0.860 s
+repeat 2 rows 1600000: cpu 1.698 s
+repeat 3 rows 1600000: cpu 1.942 s
+repeat 3 rows 800000: cpu 0.949 s
+repeat 3 rows 400000: cpu 0.315 s
+repeat 3 rows 3200000: cpu 6.436 s
+repeat 4 rows 1600000: cpu 2.388 s
+repeat 4 rows 800000: cpu 1.038 s
+repeat 4 rows 400000: cpu 0.395 s
+repeat 4 rows 3200000: cpu 6.327 s
+slope 1.388 (paper reading 1.287); ratio per doubling 2.62
+# exit 0 at 2026-12-01T01:26:03+05:30

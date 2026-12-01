@@ -1,0 +1,60 @@
+{
+ "label": "actual local execution; post-hoc tabulation of recorded outcomes, written after the results were seen",
+ "script": "tools/tabulate_findings.py",
+ "inputs": {
+  "results/extension/run-001/replicates.jsonl": "5cc17e553fec59112ceeaa103e6f68d88c01b586717a9bdef3399ada4a792792",
+  "results/extension/run-001/cardhistory.json": "622b96241d6c6706099921997cf2770c00b82c91343ebed737f233a97a7ee5e6",
+  "results/rerun/run-001/replicates.jsonl": "e24e57b798948e0caf86fe79eaca42b6257af0306616cae0649a60592bd9c199",
+  "results/rerun/run-001/cardhistory.json": "fc5406aa91ddd090c0999de4e6fae0523374d4e66e0b115366857df9b0a67db7"
+ },
+ "first_run": {
+  "lockstep_primary": {
+   "planted": 6600,
+   "A1_vs_B2_found": {
+    "both": 3294,
+    "only_A1": 890,
+    "only_B2": 264,
+    "neither": 2152
+   },
+   "found_at_p_0.5": {
+    "A1": 4184,
+    "A2": 4184,
+    "A3": 4379,
+    "B1": 4,
+    "B2": 3558,
+    "B3": 4399
+   },
+   "probabilities_not_0_or_1": {
+    "A1": 0,
+    "A2": 0,
+    "A3": 2,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0
+   }
+  },
+  "random_primary": {
+   "planted": 1200,
+   "da_at_most_host_n": 1200
+  },
+  "median_n_over_da": {
+   "lockstep": 2.2450904890257988,
+   "random": 2.4719696969696967
+  }
+ },
+ "cardhistory_unit_shares": {
+  "n>=10": {
+   "burst": 0.0017089484730868467,
+   "fraud": 0.04307129456746002,
+   "ibm_fraud": 0.009587490586300785,
+   "look_alike": 0.24118008796517043
+  },
+  "all": {
+   "burst": 0.0016090591490978,
+   "fraud": 0.04138475087757376,
+   "ibm_fraud": 0.009047044632086852,
+   "look_alike": 0.23592647163172373
+  }
+ },
+ "rerun_equal": true
+}

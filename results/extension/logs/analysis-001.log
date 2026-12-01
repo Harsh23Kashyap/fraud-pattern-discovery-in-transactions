@@ -1,0 +1,9 @@
+# analysis-001 started 2026-12-01T03:52:57+05:30
+# cmd: environment/.venv/bin/python scripts/analyze_extension.py --run results/extension/run-001
+primary A1 vs B2: delta 9.48 points, 95% CI [7.32, 11.79], p 1e-05, discordant 1154: first better; reading: one-sided reading
+  B3 vs B2: 12.74 [10.82, 14.88], Holm p 5e-05: first better
+  A1 vs B3: -3.26 [-4.08, -2.41], Holm p 5e-05: tie
+  A3 vs A1: 2.94 [2.49, 3.41], Holm p 5e-05: tie
+  B2 vs B1: 53.85 [51.50, 56.05], Holm p 5e-05: first better
+  A1 vs B2, all units: 44.06 [38.72, 49.11], Holm p 5e-05: first better
+# exit 0 at 2026-12-01T03:53:00+05:30

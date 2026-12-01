@@ -1,0 +1,108 @@
+// Every piece of interface text the scripts write. build/check_projection.py reads this file and fails on any number
+// in it that is not a claim display value or listed in claims-allow.txt; numbers from the data arrive through ${...}.
+import type { Arm, Outcome } from "./data";
+
+export const ARM_NAME: Record<Arm, string> = {
+  A1: "One-sided out-line rule on the MG-t heatmap",
+  A2: "A1's score counted on both sides of the line",
+  A3: "A1's rule against the gaps that random timing gives at a one-minute clock",
+  B1: "Isolation Forest on the paper's four features",
+  B2: "Isolation Forest on the four features and two ratios, the control",
+  B3: "B2's forest with a one-sided path length on the two ratios",
+};
+
+export const OUTCOME_LABEL: Record<Outcome, string> = {
+  both: "Found by both",
+  "A1 only": "Found by A1 only",
+  "B2 only": "Found by B2 only",
+  neither: "Found by neither",
+};
+
+export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+export const T = {
+  loading: "Loading saved results",
+  loaded: "Saved results loaded",
+  retrying: "Loading saved results again",
+  pickerLabel: "Choose a case",
+  playbackLabel: "Replay the burst",
+  outcomeLegend: "Outcome of A1 against B2",
+  caseLegend: "Case",
+  outcomeCount: (count: string, of: string) => `${count} of ${of} planted card-months`,
+  outcomeCountShort: (count: string) => `${count} planted card-months`,
+  cardGroup: (card: string, label: string) => `Card '${card}', the paper's ${label}`,
+  caseChoice: (rep: string, plant: string) => `Replicate ${rep}, plant ${plant}`,
+  caseChoiceMeta: (n: string, dg: string) => `${n} charges, ${dg} distinct gaps`,
+  emptyGroup: "No saved case has this outcome.",
+  caseTitle: (card: string, rep: string, plant: string) => `Burst built from card '${card}', replicate ${rep}, plant ${plant}`,
+  caseSub: (label: string, user: string, card: string, month: string, year: string) =>
+    `The paper's ${label} card, planted into the card-month of synthetic user ${user}, card ${card}, ${month} ${year}`,
+  factCharges: "Charges in the card-month",
+  factGaps: "Distinct gaps (minutes)",
+  factAmounts: "Distinct amounts",
+  factMedian: "Median amount",
+  factBurst: "Planted charges",
+  factHost: "The host's own charges",
+  combCaption: "Minute comb: the planted charges on their own time rule, one tick per charge, stacked where charges share a minute. Under it, the tally of gaps between consecutive planted charges, one row per gap length.",
+  combLabel: (count: string) => `Planted charges on a minute rule, ${count} ticks`,
+  span: (minutes: string, day: string, month: string, year: string) =>
+    `The burst spans ${minutes} ${minutes === "1" ? "minute" : "minutes"} on ${day} ${month} ${year}`,
+  spanShort: (minutes: string, day: string, month: string, year: string) =>
+    `The burst spans ${minutes} ${minutes === "1" ? "minute" : "minutes"} on ${day} ${month} ${year}; the rule shows the ten minutes from its first charge`,
+  spanZero: (count: string, at: string, day: string, month: string, year: string) =>
+    `All ${count} planted charges fall in the minute ${at} on ${day} ${month} ${year}; the rule shows the ten minutes from it`,
+  tallyTitle: "Gaps between consecutive planted charges, by length",
+  gapLength: (minutes: string) => `${minutes} min`,
+  gapCount: (count: string) => `${count}`,
+  tallySummary: (gaps: string, lengths: string, common: string, times: string) =>
+    `Within the burst, ${gaps} gaps fall on ${lengths} different ${lengths === "1" ? "length" : "lengths"}; the commonest, ${common} min, occurs ${times === "1" ? "once" : times + " times"}. Lengths that repeat carry the highlighter band. The card-month's own count of distinct gaps also takes in the host's charges.`,
+  counterCharges: "Charges so far",
+  counterLengths: "Distinct gap lengths so far",
+  play: "Play",
+  pause: "Pause",
+  stepBack: "Previous charge",
+  stepForward: "Next charge",
+  reset: "Back to the first charge",
+  stepLabel: "Charge",
+  stepValue: (i: string, n: string) => `charge ${i} of ${n}`,
+  statePlaying: (i: string, n: string) => `playing, at charge ${i} of ${n}`,
+  statePaused: (i: string, n: string) => `paused at charge ${i} of ${n}`,
+  stateDone: (n: string) => `finished: all ${n} charges shown`,
+  stateReduced: (n: string) => `all ${n} charges shown; reduced motion is on, so use the step buttons to move through them`,
+  stateIdle: (n: string) => `all ${n} charges shown; press Play to replay them in order`,
+  planeTitle: "The case on the MG-t plane, drawn as in the paper: distinct gaps across, transactions up, both on log axes",
+  planeCaption: (units: string) =>
+    `The line is this replicate's fit through ${units} card-months. Hollow marks are the other planted card-months of the replicate. Left of the line sits the side the analyst marks: fewer distinct gaps than the line predicts for that many transactions. The dashed line is the ceiling where every gap differs, and the dotted line the 99th percentile of transactions.`,
+  planeAxisX: "distinct inter-arrival gaps",
+  planeAxisY: "transactions",
+  planeMarked: "the side the analyst marks",
+  planeP99: "99th percentile",
+  decisionsTitle: "Decisions in this replicate",
+  rank: (r: string, units: string) => `rank ${r} of ${units}`,
+  tiedRank: (r: string, units: string, t: string) => `rank ${r} of ${units}, tied with ${t} ${t === "1" ? "other" : "others"}`,
+  inList: "in the top 100",
+  outList: "outside the top 100",
+  edgeList: (p: string) => `on the cut, counted as ${p} of a place`,
+  railLabel: (k: string) => `Ranks of the three arms on a log scale; the review list holds ranks 1 to ${k}`,
+  railLeft: "rank 1",
+  railCut: "the list ends at rank 100",
+  railRight: (units: string) => `rank ${units}`,
+  otherArms: "Show the other arms",
+  vennLine: (labels: string) => `With the study's stand-in for the analyst's marks, this case gets the label ${labels}`,
+  vennNone: "With the study's stand-in for the analyst's marks, this case gets no Venn label",
+  statementSummary: "Statement rows of the planted burst",
+  statementCols: ["Time", "Amount", "Gap (min)"],
+  statementNote: "Times at TabFormer's one-minute clock; the rows are the planted charges only, drawn by the study's generator from the card's printed gaps and amounts",
+  noteLabel: "Your note on this case",
+  noteHelp: "Kept in this browser and written into the review packet. It is your reading, not part of any study number.",
+  noteLeft: (left: string) => `${left} characters left`,
+  exportButton: "Download review packet",
+  exportHelp: "The packet holds this case, its decisions, your note, the sha256 of the saved results and the claim ids it bears on. Check it with python3 tools/check_review_packet.py and the file name.",
+  exampleRowsMore: (more: string) => `and ${more} more planted charges`,
+  exampleOpen: "Inspect this case in the case desk",
+  exampleRowsLabel: "First statement rows of the planted burst",
+  exampleSub: (card: string, rep: string, plant: string) => `Burst built from card '${card}', planted in replicate ${rep}, plant ${plant}`,
+  recallLeft: "0%",
+  recallRight: "100%",
+  storageNote: "Saved choices are off in this browser; the desk still works.",
+};

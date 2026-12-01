@@ -1,0 +1,15 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write*
+    (subpath (param "PKG"))
+    (literal "/dev/null")
+    (literal "/dev/zero")
+    (literal "/dev/tty")
+    (literal "/dev/dtracehelper")
+    (regex #"^/dev/fd/"))
+(deny file-read*
+    (regex #"^/Users/[^/]+/\."))
+(allow file-read*
+    (regex #"^/Users/[^/]+/\.local/share/uv/python/"))

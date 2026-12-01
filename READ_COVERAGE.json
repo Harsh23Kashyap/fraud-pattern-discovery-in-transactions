@@ -1,0 +1,443 @@
+{
+ "paper": {
+  "title": "FRAUDGUESS: Spotting and Explaining New Types of Fraud in Million-Scale Financial Data",
+  "authors": [
+   "Robson L. F. Cordeiro",
+   "Meng-Chieh Lee",
+   "Christos Faloutsos"
+  ],
+  "version": "arXiv 2509.15493v2 (4 Oct 2025)",
+  "url": "https://arxiv.org/abs/2509.15493v2",
+  "pdf_path": "private/papers/fraudguess-arxiv-2509.15493v2.pdf",
+  "pdf_sha256": "3ea8bb70943bd15cc1c29d0ea39ba1b56442c61da869a1f96dec750ed7f36745",
+  "source_url": "https://arxiv.org/src/2509.15493v2",
+  "source_path": "private/papers/arXiv-2509.15493v2.tar.gz",
+  "source_sha256": "5e5a8035e39a10d0221637ac6f6bccb00c8f9bfc567a8c14e98806e9339f19f3",
+  "license": "arXiv non-exclusive distribution license 1.0"
+ },
+ "pages_total": 8,
+ "pages_read": 8,
+ "pages": [
+  {
+   "page": 1,
+   "content": "abstract; Section 1 with Problem 1, goals G0 to G2, contributions, dataset anonymization, reproducibility statement"
+  },
+  {
+   "page": 2,
+   "content": "Figure 1; Section 2 (clustering, classification, anomaly detection, graph methods); Table 1; start of Section 3"
+  },
+  {
+   "page": 3,
+   "content": "Section 3.1 feature selection; Section 3.2 overview; Algorithm 1; Section 3.3 the four features"
+  },
+  {
+   "page": 4,
+   "content": "Figure 2; Section 3.3 manual marking and the Venn rule; Section 3.4 start (egonet, core number footnote)"
+  },
+  {
+   "page": 5,
+   "content": "Section 3.4 inter-arrival plot, spreadsheet, temporal evolution, interactivity; Section 3.5 Lemma 1 and 2; Figure 3; Section 4 and 4.1"
+  },
+  {
+   "page": 6,
+   "content": "Figures 4 and 5; Sections 4.2 and 4.3"
+  },
+  {
+   "page": 7,
+   "content": "end of Section 4.3; Section 5 conclusions; references 1 to 19"
+  },
+  {
+   "page": 8,
+   "content": "Appendix A; Table 2"
+  }
+ ],
+ "read_method": "each page as extracted text (pdftotext -layout) and as a 120 dpi image; every .tex file of the arXiv source; figure files from the source opened at full resolution and cropped where text was small",
+ "figures_total": 5,
+ "figures_inspected": [
+  {
+   "figure": "1a",
+   "file": "FIG/dmg_others.png",
+   "how": "full-resolution source image",
+   "notes": "# distinct amounts vs # transactions heatmap; red circle at 1 to 3 distinct amounts and about 30 to 90 transactions; card '93522' marked at 3 distinct amounts and 66 transactions; color bar ticks '10^3' to '10^5' in quotes, that is obfuscated"
+  },
+  {
+   "figure": "1b",
+   "file": "FIG/dmg_example.png",
+   "how": "full-resolution source image and four crops",
+   "notes": "dashboard of card '93522': 66 txns, total $100.77, 0 known fraud; 2-core egonet with merchants '233', '45', '8295' (t:60 u:7); gap plot in log10 seconds, red circles between about 10^2 and 10^2.5 s; spreadsheet with 13 visible gaps 809, 453, 105, 45, 101, 1423, 799, 180, 200, 92, 132, 150, 141 s, all different; amounts 0.42 then 0.99; label annotated Honest ('Apr' 1) changed to Fraud ('Apr' 19); time-of-day bars at 10 and 60 minute bins"
+  },
+  {
+   "figure": "2a",
+   "file": "FIG/detect-plots.png",
+   "how": "full-resolution source image cut into its three panels",
+   "notes": "MG-t: # distinct inter-arrival times vs # transactions, dense band just above the diagonal, ellipse over points well above it at 1 to 12 distinct gaps and 10 to 75 transactions; MG-$: ellipse at 1 to 3 distinct amounts and 30 to 90 transactions; Small-$: ellipse over medians below about $1 with 5 to 100 transactions; every panel labels a sparse top-right point '1 card' that is not marked; x tick '$100' is in quotes"
+  },
+  {
+   "figure": "2b",
+   "file": "FIG/detect-veen.png",
+   "how": "full-resolution source image",
+   "notes": "Venn of MG-t, MG-$, Small-$; green MG-t and MG-$ = Double Machine-gun; red MG-t and Small-$ = Penny Hunter; triple intersection hatched in both colors; blue MG-t only = Bursty Poster; regions outside MG-t carry no label"
+  },
+  {
+   "figure": "3",
+   "file": "FIG/scalable.pdf",
+   "how": "vector PDF rendered at 300 dpi",
+   "notes": "4 points at 0.4M, 0.8M, 1.6M, 3.2M txns; read from the plot as roughly 40, 95, 240 and 575 s; about 2.4 times per doubling"
+  },
+  {
+   "figure": "4a",
+   "file": "FIG/ph_others.png",
+   "how": "full-resolution source image",
+   "notes": "median amount vs # transactions; card '6269035' marked near $1 and about 65 to 70 transactions on the ellipse edge"
+  },
+  {
+   "figure": "4b",
+   "file": "FIG/ph_example.png",
+   "how": "full-resolution source image and crops",
+   "notes": "card '6269035': 65 txns, $90.84; 1-core egonet with one merchant '79431' (t:66 u:2); 13 visible gaps 23, 11, 19, 11, 22, 39, 17, 19, 13688, 22, 16, 13, 11 s (9 different values); amounts 2.0 six times, 1.76, 1.5, 1.5, 1.0, 2.5, 2.58, 2.5, 1.0; label annotated Highly suspicious (approved, declined)"
+  },
+  {
+   "figure": "5a",
+   "file": "FIG/bp_others.png",
+   "how": "full-resolution source image",
+   "notes": "# distinct inter-arrival times vs # transactions; card '5653936' marked at 2 distinct gaps and 16 transactions"
+  },
+  {
+   "figure": "5b",
+   "file": "FIG/bp_example.png",
+   "how": "full-resolution source image and crops",
+   "notes": "card '5653936': 16 txns, $241.21; 2-core egonet with merchants '13759' and '13760'; 13 visible gaps 1, 1, 2, 1, 0, 1, 2, 1, 1, 1, 1, 0, 1 s (values 0, 1 and 2); amounts 16.92, 1.0, 18.23, 1.0, 6.33, 1.0, 6.92, 1.0, 49.48, 1.24, 21.53, 28.81, 1.0, 2.09; all between 22:13:26 and 22:13:41"
+  }
+ ],
+ "tables_inspected": [
+  {
+   "table": "1",
+   "page": 2,
+   "notes": "properties G1, G2, Scalable, Parameter-Free, Cust. for Fin. data; FRAUDGUESS checks all five, CallMine the first four"
+  },
+  {
+   "table": "2",
+   "page": 8,
+   "notes": "AP, Prec@100, Prec@1000: Random 0.2, 0.1, 0.2; XGBoost (>400 feats) 24.2, 71.0, 71.2; Logistic Reg. 6.3, 32.0, 16.9; Random Forest 8.5, 86.6, 41.5; Isolation Forest (5 feats) 21.4, 85.6, 47.9"
+  }
+ ],
+ "algorithms_read": [
+  {
+   "algorithm": "1",
+   "page": 3,
+   "notes": "loops over every feature pair i < j; the user marks outliers and labels groups; dashboards are optional"
+  }
+ ],
+ "source_files_read": [
+  {
+   "path": "00README.json",
+   "lines": 17
+  },
+  {
+   "path": "main.tex",
+   "lines": 195
+  },
+  {
+   "path": "000abstract.tex",
+   "lines": 56
+  },
+  {
+   "path": "010introduction.tex",
+   "lines": 134
+  },
+  {
+   "path": "020background.tex",
+   "lines": 71
+  },
+  {
+   "path": "030method.tex",
+   "lines": 524
+  },
+  {
+   "path": "040experiment.tex",
+   "lines": 162
+  },
+  {
+   "path": "060conclusion.tex",
+   "lines": 48
+  },
+  {
+   "path": "070appendix.tex",
+   "lines": 60
+  },
+  {
+   "path": "dfn.tex",
+   "lines": 137
+  },
+  {
+   "path": "main.bbl",
+   "lines": 98
+  }
+ ],
+ "source_only_content": [
+  "030method.tex keeps a commented-out Algorithm (label algo:g1) with the Venn rule as set formulas: DMG = s1 and s2, PH = s1 and s3, CP = (s1 minus s2) minus s3, where s1, s2, s3 are the cards marked in the top-left of the # txns vs # distinct gaps, # distinct amounts and median amount heatmaps",
+  "030method.tex hides (\\hide) a feature-selection paragraph saying forward selection was run with Isolation Forest and that 3 of 400+ features kept competitive performance",
+  "neither passage is in the PDF; both are used only to interpret ambiguities, never as the authors' published claims"
+ ],
+ "code": {
+  "repo": "none released",
+  "commit": null,
+  "license": null,
+  "files_read": [],
+  "status": "The paper (pages 1 and 7) says code and synthetic data will be released pending approval by the anonymous financial institution. GitHub search for 'fraudguess' returned 0 repositories on 30 Nov 2026, and the first and second authors' GitHub accounts list none. The four features, heatmaps and Venn rule are reimplemented from the text (R2)."
+ },
+ "related_code": [
+  {
+   "repo": "https://github.com/IBM/TabFormer",
+   "commit": "ebb7cd68ee1897599568107740bc452104bbbaf8",
+   "license": "Apache-2.0",
+   "role": "data source; its loader shows how the fields are parsed",
+   "local_path": "private/src-clone/TabFormer",
+   "files_read": [
+    {
+     "path": "README.md",
+     "lines": 80
+    },
+    {
+     "path": "data/credit_card/README.md",
+     "lines": 1
+    },
+    {
+     "path": "data/credit_card/transactions.tgz",
+     "lines": 3,
+     "note": "Git LFS pointer; oid matches the cached archive"
+    },
+    {
+     "path": "dataset/card.py",
+     "lines": 347
+    },
+    {
+     "path": "main.py",
+     "lines": 152
+    },
+    {
+     "path": "args.py",
+     "lines": 77
+    },
+    {
+     "path": "misc/utils.py",
+     "lines": 41
+    },
+    {
+     "path": "setup.yml",
+     "lines": 18
+    },
+    {
+     "path": "LICENSE",
+     "lines": 201
+    },
+    {
+     "path": "misc/cc_trans_dataset.png",
+     "lines": 0,
+     "note": "image of the CSV header and six rows"
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/scikit-learn/scikit-learn (release 1.9.1, read from the PyPI wheel)",
+   "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+   "license": "BSD-3-Clause",
+   "role": "Isolation Forest, the automation the paper names and the method of its Table 2",
+   "wheel_sha256": "8893bc6331f60f18d4ac75e12ed356e2dcf6a564bf767918b5b7ca54c8c8be49",
+   "local_path": "private/src-clone/scikit-learn-1.9.1",
+   "files_read": [
+    {
+     "path": "sklearn/ensemble/_iforest.py",
+     "lines": 680,
+     "range": "1-680"
+    },
+    {
+     "path": "sklearn/ensemble/_bagging.py",
+     "lines": 682,
+     "range": "1-682 of 1480 (helpers and BaseBagging)"
+    },
+    {
+     "path": "sklearn/ensemble/_base.py",
+     "lines": 135,
+     "range": "49-183 of 313 (_set_random_states, BaseEnsemble, _partition_estimators)"
+    },
+    {
+     "path": "sklearn/ensemble/_bootstrap.py",
+     "lines": 69,
+     "range": "1-69"
+    },
+    {
+     "path": "sklearn/tree/_classes.py",
+     "lines": 245,
+     "range": "226-470 of 1983 (BaseDecisionTree._fit); 1730-1983 scanned for ExtraTreeRegressor defaults"
+    },
+    {
+     "path": "sklearn/tree/_splitter.pyx (from the 1.9.1 tag, not in the wheel)",
+     "lines": 237,
+     "range": "150-180 and 530-735 of 848 (zero-weight samples dropped; node_split_random)"
+    },
+    {
+     "path": "scikit_learn-1.9.1.dist-info/licenses/COPYING",
+     "lines": 318
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/Toloka/CardHistory-Fraud",
+   "commit": "6057b622462f274853c08bf4a0730bc947e6c975",
+   "license": "Apache-2.0",
+   "role": "independent planted-fraud benchmark on the same IBM archive; candidate second test bed",
+   "local_path": "private/src-clone/CardHistory-Fraud",
+   "files_read": [
+    {
+     "path": "README.md",
+     "lines": 175
+    },
+    {
+     "path": "NOTICE",
+     "lines": 24
+    },
+    {
+     "path": "CITATION.cff",
+     "lines": 19
+    },
+    {
+     "path": "requirements.txt",
+     "lines": 9
+    },
+    {
+     "path": "generator/build.py",
+     "lines": 1255
+    },
+    {
+     "path": "generator/make_dataset.py",
+     "lines": 125
+    },
+    {
+     "path": "evaluate.py",
+     "lines": 163
+    },
+    {
+     "path": "LICENSE",
+     "lines": 202,
+     "note": "first lines read; standard Apache-2.0"
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/mengchillee/gen2Out",
+   "commit": "0a88d57b11dbc7e04f6570781470ae1230d15abc",
+   "license": "none (no LICENSE file); read only",
+   "role": "the second automation the paper names",
+   "local_path": "private/src-clone/gen2Out",
+   "files_read": [
+    {
+     "path": "README.md",
+     "lines": 172
+    },
+    {
+     "path": "gen2out/gen2out.py",
+     "lines": 164
+    },
+    {
+     "path": "gen2out/main.py",
+     "lines": 71
+    },
+    {
+     "path": "pyproject.toml",
+     "lines": 27
+    },
+    {
+     "path": "requirements.txt",
+     "lines": 8
+    },
+    {
+     "path": "run_install.sh",
+     "lines": 23
+    },
+    {
+     "path": "makefile",
+     "lines": 6
+    },
+    {
+     "path": "gen2out/iforest.py",
+     "lines": 21,
+     "range": "280-300 of 589 (rotation step); the rest skimmed by search"
+    }
+   ]
+  },
+  {
+   "repo": "https://github.com/robsoncordeiro/HeatPair_package",
+   "commit": "02c9989d112a66424c01f883e3febbfcb93a79c3",
+   "license": "none (no LICENSE file); read only",
+   "role": "later work by the first and last authors on heatmap pair plots",
+   "local_path": "private/src-clone/HeatPair_package",
+   "files_read": [
+    {
+     "path": "README.md",
+     "lines": 26
+    },
+    {
+     "path": "plot.py",
+     "lines": 152
+    },
+    {
+     "path": "makefile",
+     "lines": 5
+    },
+    {
+     "path": "plot.png",
+     "lines": 0,
+     "note": "inspected as an image"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "path": "arXiv source BIB/ref.bib",
+   "reason": "363 KB master bibliography marked 'ignore' in 00README.json; the 19 cited entries were read in main.bbl and on page 7"
+  },
+  {
+   "path": "arXiv source acmart.cls",
+   "reason": "ACM document class, no content"
+  },
+  {
+   "path": "TabFormer models/*.py, dataset/prsa.py, dataset/datacollator.py, dataset/vocab.py",
+   "reason": "transformer model, a second dataset and tokenization; not used by this study"
+  },
+  {
+   "path": "scikit-learn _bagging.py lines 683-1480",
+   "reason": "BaggingClassifier and BaggingRegressor, not on the Isolation Forest path"
+  },
+  {
+   "path": "scikit-learn compiled tree builder (_tree.pyx) and the rest of _splitter.pyx",
+   "reason": "depth-first builder and best splitters; behaviour taken from the documented parameters and the random splitter read above"
+  },
+  {
+   "path": "CardHistory-Fraud models/, baselines/, scripts/, generator/build_city_geo.py, generator/city_geo.json",
+   "reason": "transformer and XGBoost baselines, training scripts and the city coordinate table; not needed to know which rows are planted and how"
+  },
+  {
+   "path": "gen2Out gen2out/bagging.py, gen2out/utils.py, most of gen2out/iforest.py, data/, results/",
+   "reason": "modified copies of an older scikit-learn, plotting helpers and demo data; unlicensed and not reused"
+  },
+  {
+   "path": "CardHistory-Fraud data parquet files on Hugging Face",
+   "reason": "not downloaded in this stage; only the dataset card and FINGERPRINT.json were read"
+  }
+ ],
+ "open_questions": [
+  "Window: over what period are a card's features computed? The heatmaps' transaction axis tops out near 100 and the examples are single days, but the window is not stated.",
+  "Time unit: are distinct inter-arrival times counted in seconds, minutes or bins? The 13 visible gaps of card '93522' are 13 different values in seconds, which would put that card at or past the edge of the MG-t ellipse at 66 transactions if counting were in seconds.",
+  "Zero gaps: card '5653936' shows gaps of 0, 1 and 2 s in its visible rows but sits at 2 distinct values in Figure 5a. Are zero gaps dropped, or is there binning?",
+  "How was each ellipse placed, and how many cards did each mark? The paper gives 'several' and 'tens' but no counts per heatmap or per category.",
+  "The abstract says hundreds of fraudulent transactions were caught. How many cards and transactions per category, and how many marked cards turned out honest?",
+  "Algorithm 1 loops over all 6 pairs of the 4 features, but Section 3.3 uses 3 pairs, all against # txns. Were the other pairs used?",
+  "Table 2: which 5 features, chosen on which data split, and evaluated on what held-out set? The selection used class labels (Section 3.1), so the Isolation Forest is label-informed.",
+  "Section 3.3 says counting distinct values is simpler than entropy 'and still very effective, as we show later in the paper'. No such comparison appears.",
+  "Section 3.1 proposes time-of-day features, but they are not among the four used for detection; time of day appears only in the dashboard.",
+  "Feature count: Section 3.1 says O(100) features per transaction, Appendix A about 400 and Section 1 400+. Which applies to Table 2?",
+  "Figure 3 reads as roughly 40, 95, 240 and 575 s for 0.4M to 3.2M transactions, about 2.4 times per doubling. Is the measured curve linear once sorting by card and time is counted?"
+ ]
+}

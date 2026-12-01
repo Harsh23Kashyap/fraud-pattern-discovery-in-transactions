@@ -1,0 +1,32 @@
+# investigation-001 started 2026-12-01T02:18:30+05:30
+# cmd: environment/.venv/bin/python scripts/investigate_fidelity.py --npz work/dev_slice.npz --summary results/baseline/run-001/dev-slice.json --dev-check results/dev/run-001/dev-check.json --out results/baseline/investigation-001
+run_time rows 200000: whole step 0.369 s
+run_time rows 400000: whole step 0.875 s
+run_time rows 800000: whole step 2.041 s
+run_time rows 1600000: whole step 5.433 s
+run_time rows 3200000: whole step 15.705 s
+run_time rows 4400000: whole step 28.223 s
+marking [as in the baseline] {'T1': 0.75, 'T2': 0.0, 'T3': 0.05}
+marking [Small-$ marked only among units with n >= 10] {'T1': 0.75, 'T2': 0.0, 'T3': 0.05}
+marking [amounts use each printed value once first] {'T1': 0.75, 'T2': 0.0, 'T3': 0.02}
+marking [both changes] {'T1': 0.75, 'T2': 0.0, 'T3': 0.02}
+arm_tops card-month: replicate 0 rebuilt exactly
+arm_tops card-day: replicate 0 rebuilt exactly
+slope keys: 1.005 (0.4M to 3.2M), 1.001 (all sizes)
+slope sort_rows: 1.587 (0.4M to 3.2M), 1.526 (all sizes)
+slope gaps_amounts_median: 1.113 (0.4M to 3.2M), 1.252 (all sizes)
+slope cells: 1.126 (0.4M to 3.2M), 1.157 (all sizes)
+slope whole_step: 1.391 (0.4M to 3.2M), 1.393 (all sizes)
+slope numpy_argsort_random: 1.349 (0.4M to 3.2M), 1.357 (all sizes)
+slope numpy_lexsort_random_pair: 1.561 (0.4M to 3.2M), 1.490 (all sizes)
+clock {'n': 10, 'simulated_median_ratio': {'uniform': 1.0, 'slice time of day': 1.0}, 'slice_units': 5666, 'slice_median_ratio': 1.0}
+clock {'n': 20, 'simulated_median_ratio': {'uniform': 1.0, 'slice time of day': 1.0}, 'slice_units': 11517, 'slice_median_ratio': 1.0}
+clock {'n': 40, 'simulated_median_ratio': {'uniform': 1.0, 'slice time of day': 1.0}, 'slice_units': 12848, 'slice_median_ratio': 1.0}
+clock {'n': 80, 'simulated_median_ratio': {'uniform': 0.9620253164556962, 'slice time of day': 0.9620253164556962}, 'slice_units': 6945, 'slice_median_ratio': 0.9473684210526315}
+clock {'n': 120, 'simulated_median_ratio': {'uniform': 0.9243697478991597, 'slice time of day': 0.9159663865546218}, 'slice_units': 2071, 'slice_median_ratio': 0.8983050847457628}
+clock {'n': 160, 'simulated_median_ratio': {'uniform': 0.8679245283018868, 'slice time of day': 0.8553459119496856}, 'slice_units': 945, 'slice_median_ratio': 0.8402777777777778}
+clock {'n': 240, 'simulated_median_ratio': {'uniform': 0.7489539748953975, 'slice time of day': 0.7238493723849372}, 'slice_units': 141, 'slice_median_ratio': 0.6546184738955824}
+clock {'n': 320, 'simulated_median_ratio': {'uniform': 0.6206896551724138, 'slice time of day': 0.5924764890282131}, 'slice_units': 52, 'slice_median_ratio': 0.5602305701513607}
+clock {'n': 400, 'simulated_median_ratio': {'uniform': 0.5112781954887218, 'slice time of day': 0.48872180451127817}, 'slice_units': 0, 'slice_median_ratio': None}
+done in 530.3 s
+# exit 0 at 2026-12-01T02:27:22+05:30

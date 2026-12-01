@@ -1,0 +1,31 @@
+# baseline-001 started 2026-12-01T01:24:45+05:30
+# cmd: environment/.venv/bin/python scripts/run_baseline.py --npz work/dev_slice.npz --summary results/baseline/run-001/dev-slice.json --out results/baseline/run-001 --plants-per-template 100 --seed 20261201
+[card-month, charges only (primary)] within: MG-t band: median of dg/(n-1) at least 0.80
+[card-month, charges only (primary)] within: MG-t sparse top-left: share with dg <= (n-1)/5 at most 1%
+[card-month, charges only (primary)] within: MG-$ band: median of da/n at least 0.50
+[card-month, charges only (primary)] within: MG-$ sparse top-left: share with da <= n/10 at most 1%
+[card-month, charges only (primary)] within: Small-$ band: middle half of medians within $1 to $1,000
+[card-month, charges only (primary)] within: Small-$ sparse top-left: share with median below $1 at most 1%
+[card-month, refunds kept with their sign] within: MG-t band: median of dg/(n-1) at least 0.80
+[card-month, refunds kept with their sign] within: MG-t sparse top-left: share with dg <= (n-1)/5 at most 1%
+[card-month, refunds kept with their sign] within: MG-$ band: median of da/n at least 0.50
+[card-month, refunds kept with their sign] within: MG-$ sparse top-left: share with da <= n/10 at most 1%
+[card-month, refunds kept with their sign] within: Small-$ band: middle half of medians within $1 to $1,000
+[card-month, refunds kept with their sign] within: Small-$ sparse top-left: share with median below $1 at most 1%
+[card-month, zero gaps dropped] within: MG-t band: median of dg/(n-1) at least 0.80
+[card-month, zero gaps dropped] within: MG-t sparse top-left: share with dg <= (n-1)/5 at most 1%
+[card-month, zero gaps dropped] within: MG-$ band: median of da/n at least 0.50
+[card-month, zero gaps dropped] within: MG-$ sparse top-left: share with da <= n/10 at most 1%
+[card-month, zero gaps dropped] within: Small-$ band: middle half of medians within $1 to $1,000
+[card-month, zero gaps dropped] within: Small-$ sparse top-left: share with median below $1 at most 1%
+[card-day, charges only] within: MG-t band: median of dg/(n-1) at least 0.80
+[card-day, charges only] within: MG-t sparse top-left: share with dg <= (n-1)/5 at most 1%
+[card-day, charges only] within: MG-$ band: median of da/n at least 0.50
+[card-day, charges only] within: MG-$ sparse top-left: share with da <= n/10 at most 1%
+[card-day, charges only] within: Small-$ band: middle half of medians within $1 to $1,000
+[card-day, charges only] within: Small-$ sparse top-left: share with median below $1 at most 1%
+OUTSIDE: T1: paper's label (Double Machine-gun) for at least 80% of plants, card-month, budget 23 (share 0.73)
+OUTSIDE: T2: paper's label (Penny Hunter) for at least 80% of plants, card-month, budget 23 (share 0.00)
+OUTSIDE: T3: paper's label (Bursty Poster) for at least 80% of plants, card-month, budget 23 (share 0.06)
+done in 22.6 s
+# exit 0 at 2026-12-01T01:25:09+05:30

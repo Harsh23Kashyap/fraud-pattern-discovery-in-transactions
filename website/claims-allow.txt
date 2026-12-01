@@ -1,0 +1,7 @@
+# Structural numbers that may appear on the page without a claim. Each line is one token as the site scanner reads it.
+# Log-axis ticks of the MG-t plane, drawn in code
+1
+10
+100
+# A JSON pointer key (the 3.2 million row size) inside an evidence path in the evidence drawer
+3200000

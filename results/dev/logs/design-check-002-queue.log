@@ -1,0 +1,91 @@
+queued 2026-12-01T03:02:32+0530
+started 2026-12-01T03:08:33+0530
+lockstep 0 done in 2.045 s
+lockstep 1 done in 2.02 s
+lockstep 2 done in 2.041 s
+lockstep 3 done in 2.07 s
+lockstep 4 done in 2.124 s
+lockstep 5 done in 2.004 s
+lockstep 6 done in 1.998 s
+lockstep 7 done in 2.027 s
+lockstep 8 done in 2.031 s
+lockstep 9 done in 2.024 s
+lockstep 10 done in 1.885 s
+lockstep 11 done in 1.843 s
+lockstep 12 done in 1.863 s
+lockstep 13 done in 1.85 s
+lockstep 14 done in 1.828 s
+lockstep 15 done in 1.855 s
+lockstep 16 done in 1.844 s
+lockstep 17 done in 1.838 s
+lockstep 18 done in 1.841 s
+lockstep 19 done in 1.87 s
+lockstep 20 done in 1.874 s
+lockstep 21 done in 1.865 s
+lockstep 22 done in 1.903 s
+lockstep 23 done in 2.025 s
+lockstep 24 done in 2.069 s
+lockstep 25 done in 1.841 s
+lockstep 26 done in 1.878 s
+lockstep 27 done in 1.825 s
+lockstep 28 done in 1.839 s
+lockstep 29 done in 1.865 s
+lockstep 30 done in 1.842 s
+lockstep 31 done in 1.829 s
+lockstep 32 done in 1.85 s
+lockstep 33 done in 1.831 s
+lockstep 34 done in 1.842 s
+lockstep 35 done in 2.019 s
+lockstep 36 done in 1.852 s
+lockstep 37 done in 1.84 s
+lockstep 38 done in 1.837 s
+lockstep 39 done in 1.884 s
+random 0 done in 0.934 s
+random 1 done in 0.924 s
+random 2 done in 0.921 s
+random 3 done in 0.919 s
+random 4 done in 0.936 s
+random 5 done in 0.904 s
+random 6 done in 0.923 s
+random 7 done in 0.907 s
+random 8 done in 0.909 s
+random 9 done in 0.922 s
+random 10 done in 0.93 s
+random 11 done in 0.919 s
+random 12 done in 0.931 s
+random 13 done in 0.912 s
+random 14 done in 0.924 s
+random 15 done in 0.908 s
+random 16 done in 0.912 s
+random 17 done in 0.919 s
+random 18 done in 0.919 s
+random 19 done in 0.924 s
+primary evaluation recall: {"A1": 63.3, "A2": 63.3, "A3": 77.5, "B1": 0.4, "B2": 44.7, "B3": 66.7}
+  [ok] no ceiling: not every arm finds at least 95% of planted units
+  [ok] no floor: at least one arm finds 5% or more
+  [ok] A1 and B2 discordant units projected to 900 planted units at least 20
+  [ok] planted units below the MG-t line in at least 90% of cases
+  [ok] paper's ordering under A1: T1 and T2 recalled at least as often as T3
+{
+ "variance_components_points2": {
+  "units_per_replicate": 9,
+  "replicates": 40,
+  "within": 1833.3333333333333,
+  "between": 419.1991136435581,
+  "icc": 0.18610125425991642
+ },
+ "discordant_rate": 0.25833333333333336,
+ "within_variance_if_no_difference_points2": 2583.3333333333335,
+ "observed": {
+  "sd_replicate_mean_at_cohort_points": 21.915981035643128,
+  "replicates_for_80pct_power_at_5_points": 151,
+  "replicates_for_80pct_chance_of_a_tie_when_equal": 202
+ },
+ "no difference, same discordance": {
+  "sd_replicate_mean_at_cohort_points": 22.479106404718788,
+  "replicates_for_80pct_power_at_5_points": 159,
+  "replicates_for_80pct_chance_of_a_tie_when_equal": 213
+ }
+}
+receipt results/dev/receipts/design-check-002.json.gz exit 0 in 104.536 s
+heavy exit 0 at 2026-12-01T03:10:18+0530
