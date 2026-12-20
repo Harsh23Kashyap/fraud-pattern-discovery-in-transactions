@@ -335,3 +335,8 @@ textarea { font: 400 1.0625rem/1.5 var(--font-text); color: var(--ink); backgrou
 .pos.m-A2, .pos.m-A3, .pos.m-B1 { background: var(--ink-2); border-radius: 50%; }
 .example-open { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
 .h4 { font-size: 1.0625rem; font-weight: 600; margin-bottom: 0.75rem; }
+
+#desk:focus { outline: none; }
+#sources > .wrap > .drawer { margin-top: 1.5rem; }
+
+.lede .actions { margin-bottom: 1.5rem; }

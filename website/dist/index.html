@@ -7,13 +7,12 @@
   <meta name="color-scheme" content="light dark">
   <title>Can Isolation Forest stand in for the FRAUDGUESS analyst?</title>
   <meta name="description" content="An independent test, on planted bursts in IBM's synthetic card transactions, of the automation that FRAUDGUESS plans for its manual heatmap step.">
-  <link rel="icon" href="/fraud-pattern-discovery-in-transactions/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fraud-pattern-discovery-in-transactions/fonts/red-hat-text/red-hat-text-normal-300-700-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/fraud-pattern-discovery-in-transactions/assets/main-IxC2gbj1.js"></script>
-  <link rel="modulepreload" crossorigin href="/fraud-pattern-discovery-in-transactions/assets/site-BfzY4gSi.js">
-  <link rel="stylesheet" crossorigin href="/fraud-pattern-discovery-in-transactions/assets/site-DorMEZLw.css">
-<link rel="stylesheet" href="/fraud-pattern-discovery-in-transactions/mobile-case-access.css">
-<script defer src="/fraud-pattern-discovery-in-transactions/mobile-case-access.js" data-case-href="#desk" data-case-label="Open the case desk"></script>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/red-hat-text/red-hat-text-normal-300-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script type="module" crossorigin src="./assets/main-Dce7QtKO.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/site-Bcwvt49r.js">
+  <link rel="stylesheet" crossorigin href="./assets/site-VYlofN_q.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -38,7 +37,8 @@
       <div class="wrap">
         <div class="lede-text">
           <p class="kicker">An independent test of FRAUDGUESS (Cordeiro, Lee and Faloutsos) and of the automation it plans for its manual step</p>
-          <h1 id="lede-title">Can Isolation Forest stand in for the analyst who marks FRAUDGUESS's heatmaps?</h1>
+          <h1 id="lede-title">Can Isolation Forest replace heatmap review?</h1>
+          <p class="actions"><a class="button primary" href="#desk">Open the case desk</a><a href="#test">How the test was run</a></p>
           <div class="finding">
             <p class="finding-label" id="finding-label">Planted lockstep card-months placed in a top-100 review list</p>
             <dl class="figures" aria-labelledby="finding-label">
@@ -55,7 +55,7 @@
             <p data-claim="C6">A1 minus B2 was 9.5 points, with a 95% interval of 7.3 to 11.8 over 220 replicates, which meets the protocol's target of at least 5 points with the interval above 0.</p>
             <p class="limit"><span class="limit-label">Limit</span><span data-claim="C43">Everything here is measured on synthetic transactions with planted bursts, and none of it is a statement about real fraud or the institution's data.</span></p>
           </div>
-          <p class="actions"><a class="button primary" href="#desk">Open the case desk</a><a href="#test">How the test was run</a></p>
+
         </div>
 
         <figure class="example" aria-labelledby="example-title">
@@ -75,12 +75,15 @@
       </div>
     </section>
 
-    <section id="desk" aria-labelledby="desk-title">
+    <section id="desk" aria-labelledby="desk-title" tabindex="-1">
       <div class="wrap">
         <div class="section-head">
           <h2 id="desk-title">Case desk</h2>
+          <p>Choose a saved case, inspect its burst, compare the recorded decisions and download a review packet.</p>
+          <details class="drawer"><summary>Which cases are included?</summary><div class="details-body">
           <p>A replay of saved run records. Each case is one planted card-month from the extension run, shown with the ranks and decisions that run recorded for it; your browser only draws them. Pick an outcome, pick a case, replay its burst, compare the three decisions and download a review packet.</p>
           <p class="small">The cases come from a fixed rule: for each of the paper's three printed cards and each outcome of A1 against B2, the first three planted card-months in replicate order, all from card-months with at least 10 charges.</p>
+          </div></details>
         </div>
         <p class="desk-wait" id="desk-wait">The case desk opens once the saved results have loaded.</p>
         <div id="app" class="desk" hidden></div>
@@ -274,6 +277,9 @@
     <section id="sources" aria-labelledby="sources-title">
       <div class="wrap">
         <h2 id="sources-title">Sources and licenses</h2>
+        <details class="drawer">
+          <summary>Research sources and license details</summary>
+          <div class="details-body">
         <ul class="sources-list">
           <li><a href="https://arxiv.org/abs/2509.15493v2">FRAUDGUESS: Spotting and Explaining New Types of Fraud in Million-Scale Financial Data</a>, by Robson L. F. Cordeiro, Meng-Chieh Lee and Christos Faloutsos, arXiv v2. Read in full; no text or figure of it is copied here.</li>
           <li><a href="https://github.com/IBM/TabFormer">IBM TabFormer</a> card transactions, synthetic data from a simulator, Apache-2.0. The data are not copied into this site.</li>
@@ -284,6 +290,8 @@
           <li>Type: Red Hat Text and Red Hat Mono by MCKL, SIL Open Font License, served from this site with their license files. Icons: Lucide, ISC license; the download icon comes from Feather, MIT license.</li>
           <li>The design review used Unslop by Damir Sokolovsky, Creative Commons Attribution license; the full notices are in the source archive's THIRD_PARTY_NOTICES.md.</li>
         </ul>
+          </div>
+        </details>
       </div>
     </section>
   </main>
@@ -294,5 +302,5 @@
       <p>An independent study of FRAUDGUESS (arXiv 2509.15493v2); not affiliated with or endorsed by its authors.</p>
     </div>
   </footer>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/fraud-pattern-discovery-in-transactions">Source and supplied research evidence</a></p></body>
+</body>
 </html>

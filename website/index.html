@@ -9,8 +9,7 @@
   <meta name="description" content="An independent test, on planted bursts in IBM's synthetic card transactions, of the automation that FRAUDGUESS plans for its manual heatmap step.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/fonts/red-hat-text/red-hat-text-normal-300-700-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/mobile-case-access.css">
-<script defer src="/mobile-case-access.js" data-case-href="#desk" data-case-label="Open the case desk"></script>
+
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +34,8 @@
       <div class="wrap">
         <div class="lede-text">
           <p class="kicker">An independent test of FRAUDGUESS (Cordeiro, Lee and Faloutsos) and of the automation it plans for its manual step</p>
-          <h1 id="lede-title">Can Isolation Forest stand in for the analyst who marks FRAUDGUESS's heatmaps?</h1>
+          <h1 id="lede-title">Can Isolation Forest replace heatmap review?</h1>
+          <p class="actions"><a class="button primary" href="#desk">Open the case desk</a><a href="#test">How the test was run</a></p>
           <div class="finding">
             <p class="finding-label" id="finding-label">Planted lockstep card-months placed in a top-100 review list</p>
             <dl class="figures" aria-labelledby="finding-label">
@@ -52,7 +52,7 @@
             <p data-claim="C6"></p>
             <p class="limit"><span class="limit-label">Limit</span><span data-claim="C43"></span></p>
           </div>
-          <p class="actions"><a class="button primary" href="#desk">Open the case desk</a><a href="#test">How the test was run</a></p>
+
         </div>
 
         <figure class="example" aria-labelledby="example-title">
@@ -72,12 +72,15 @@
       </div>
     </section>
 
-    <section id="desk" aria-labelledby="desk-title">
+    <section id="desk" aria-labelledby="desk-title" tabindex="-1">
       <div class="wrap">
         <div class="section-head">
           <h2 id="desk-title">Case desk</h2>
+          <p>Choose a saved case, inspect its burst, compare the recorded decisions and download a review packet.</p>
+          <details class="drawer"><summary>Which cases are included?</summary><div class="details-body">
           <p>A replay of saved run records. Each case is one planted card-month from the extension run, shown with the ranks and decisions that run recorded for it; your browser only draws them. Pick an outcome, pick a case, replay its burst, compare the three decisions and download a review packet.</p>
           <p class="small">The cases come from a fixed rule: for each of the paper's three printed cards and each outcome of A1 against B2, the first three planted card-months in replicate order, all from card-months with at least 10 charges.</p>
+          </div></details>
         </div>
         <p class="desk-wait" id="desk-wait">The case desk opens once the saved results have loaded.</p>
         <div id="app" class="desk" hidden></div>
@@ -271,6 +274,9 @@
     <section id="sources" aria-labelledby="sources-title">
       <div class="wrap">
         <h2 id="sources-title">Sources and licenses</h2>
+        <details class="drawer">
+          <summary>Research sources and license details</summary>
+          <div class="details-body">
         <ul class="sources-list">
           <li><a href="https://arxiv.org/abs/2509.15493v2">FRAUDGUESS: Spotting and Explaining New Types of Fraud in Million-Scale Financial Data</a>, by Robson L. F. Cordeiro, Meng-Chieh Lee and Christos Faloutsos, arXiv v2. Read in full; no text or figure of it is copied here.</li>
           <li><a href="https://github.com/IBM/TabFormer">IBM TabFormer</a> card transactions, synthetic data from a simulator, Apache-2.0. The data are not copied into this site.</li>
@@ -281,6 +287,8 @@
           <li>Type: Red Hat Text and Red Hat Mono by MCKL, SIL Open Font License, served from this site with their license files. Icons: Lucide, ISC license; the download icon comes from Feather, MIT license.</li>
           <li>The design review used Unslop by Damir Sokolovsky, Creative Commons Attribution license; the full notices are in the source archive's THIRD_PARTY_NOTICES.md.</li>
         </ul>
+          </div>
+        </details>
       </div>
     </section>
   </main>
