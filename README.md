@@ -1,5 +1,7 @@
 # Isolation Forest in place of the analyst in FRAUDGUESS
 
+[Study website](https://harsh23kashyap.github.io/fraud-pattern-discovery-in-transactions/)
+
 An independent study of FRAUDGUESS (Cordeiro, Lee and Faloutsos, arXiv 2509.15493v2, https://arxiv.org/abs/2509.15493v2). FRAUDGUESS finds suspicious credit cards with a step done by hand: an analyst marks the top-left corner of three heatmaps of per-card features. Section 3.3 of the paper names Isolation Forest and gen2Out as the planned automation of that step. The paper's code and data are not released, so this repository reimplements the detection step from the text (reproduction mode R2, an independent reimplementation) on IBM's synthetic TabFormer card transactions, and measures Isolation Forest against an automatic version of the analyst's reading. It also holds a static website that replays saved cases from the run.
 
 Sentences in quotation blocks are claims from `claims.json`, shown word for word with their ids.
